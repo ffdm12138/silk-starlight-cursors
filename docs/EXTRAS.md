@@ -8,7 +8,7 @@
 
 - 17 种系统指针和 `ZoomIn`、`ZoomOut` 在每套主题的 `Cursors` 目录中。下列 92 种扩展指针按三种配色共享。加上这两枚放大镜，每套一共能选 111 种图形。
 - 从下载包的 `Extras` 文件夹或本地合集的「扩展指针」文件夹进入。以青绿 48 px 为例，动画是 `Jade/48px/ArrowCrosshair.ani`，静态文件是 `Jade/48px/Static/ArrowCrosshair.cur`。`manifest.json` 给出每个文件的点击位置、帧号和校验值。左上角坐标为 (0, 0)。
-- Windows 安装程序只映射 17 个系统状态。应用程序可自行决定使用哪个光标。PowerPoint 等应用自带的光标可能仍使用原图。如果应用支持自定义指针，可在应用中选取相应文件。想全局使用其中一枚，可在「鼠标属性 → 指针」中选一个系统状态，再点「浏览」。这会影响所有使用该状态的程序。[微软对应用光标的说明](https://learn.microsoft.com/en-us/windows/win32/menurc/using-cursors)
+- Windows 方案设置 17 个系统角色。对 Windows 桌面版 PowerPoint，可另装[自动跟随适配包](https://github.com/ffdm12138/silk-starlight-cursors/releases/latest/download/Silk-Starlight-PowerPoint.zip)。先应用主题，再在独立包里运行 `PowerPoint.cmd`，按 1 启用、C 检查、2 暂停或 R 移除。[适配范围和安装说明](https://github.com/ffdm12138/silk-starlight-cursors/blob/main/docs/POWERPOINT.md)。其他应用若支持自定义指针，可以单独选用文件。
 - 网页可加载同目录下的主题 CSS。保留原目录关系，例如在解压后的根目录放一个页面，加入 `<link rel="stylesheet" href="Extras/02-Firefly-Pure-48px.css">`，对可拖动元素使用 `class="silk-grab"`。样式表以实际尺寸的静态文件和对应热点映射 34 个可见形状。`auto` 和 `none` 保留浏览器语义。若浏览器拒绝图片，使用相应的系统形状。[W3C 光标关键字](https://www.w3.org/TR/css-ui-4/#cursor)
 
 | 目录 | 配色 | 公开主题 |

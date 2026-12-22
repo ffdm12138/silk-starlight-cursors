@@ -2,6 +2,7 @@
 const {roles:systemRoles}=require('./formats.cjs');
 const {extraById}=require('./extra-catalog.cjs');
 const {drawExtra}=require('./extra-tools.cjs');
+const {drawPpt,pptLabels}=require('./powerpoint-tools.cjs');
 const {magnifier,zoomRoles}=require('./magnifier.cjs');
 const {prepare,over}=require('./layers.cjs');
 const {Center}=require('./center.cjs');
@@ -49,7 +50,7 @@ function sym(theme,r){
  // A single dragon has a head and a tail. Averaging opposite pixels would
  // give it two heads and erase the outline of the horns during rotation.
  if(!theme.startsWith('Cyrene')&&(r==='Wait'||r==='AppStarting'))return null;
- if(zoomRoles.includes(r)||extraById.has(r))return null;
+ if(zoomRoles.includes(r)||extraById.has(r)||pptLabels.has(r))return null;
  if(theme.endsWith('Center'))return 'turn';
  if(theme.endsWith('Portrait')&&framed.includes(r))return null;
  if(common.includes(r))return 'turn';
@@ -63,6 +64,7 @@ function sameAsPure(theme,r){
 }
 function draw(a,theme,r,index,lib){
  if(extraById.has(r))return drawExtra(a,r);
+ if(pptLabels.has(r))return drawPpt(a,r);
  if(theme.endsWith('Portrait')&&framed.includes(r))return portrait(a,lib[theme][r],r,index);
  if(zoomRoles.includes(r))return magnifier(a,r,theme.endsWith('Center')?'centre':'pure');
  if(theme.endsWith('Center')&&!common.includes(r)){a.centerRole(r);return center}

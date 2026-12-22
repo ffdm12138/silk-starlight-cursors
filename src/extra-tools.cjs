@@ -497,4 +497,4 @@ class ExtraTool {
  }
 }
 const drawExtra=(a,r)=>new ExtraTool(a).draw(r);
-module.exports={drawExtra};
+module.exports={drawExtra,ExtraTool};

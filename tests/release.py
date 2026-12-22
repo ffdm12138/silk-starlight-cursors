@@ -2,6 +2,7 @@
 from pathlib import Path
 from hashlib import sha256
 import base64
+import io
 import json
 import re
 import struct
@@ -57,7 +58,7 @@ def checksum(data):
 
 
 def check_index():
-    filenames = {PREFIX + str(w) + 'px.zip' for w in WIDTHS} | {PREFIX + 'SVG.zip', PREFIX + 'Preview.html'}
+    filenames = {PREFIX + str(w) + 'px.zip' for w in WIDTHS} | {PREFIX + 'SVG.zip', PREFIX + 'Preview.html', PREFIX + 'PowerPoint.zip'}
     entries = (OUT / 'SHA256SUMS.txt').read_text('ascii').splitlines()
     assert len(filenames) == len(entries)
     assert {p.name for p in OUT.iterdir()} == filenames | {'SHA256SUMS.txt'}
@@ -75,6 +76,77 @@ def verify_zip(stem, paths):
         data = {path: archive.read(folder + path) for path in paths}
         assert data['LICENSE'] == (ROOT / 'LICENSE').read_bytes()
         return data
+
+
+PRESENTATION = (
+    'ArrowPainter TextPainter VerticalPainter ArrowPencil PencilDisabled PointCancel PointInsert '
+    'PointSquare PencilNW PencilNE PencilSW PencilSE BarAbove BarBelow BarBoth'
+).split()
+
+
+def check_powerpoint():
+    sources = ['AddIn.cs', 'Cursors.cs', 'Native.cs', 'Setup.ps1']
+    paths = {'LICENSE', 'PowerPoint.md', 'PowerPoint.cmd', 'PowerPoint/Tools.zip', 'PowerPoint/Tools.sha256'}
+    paths.update('PowerPoint/' + f for f in sources)
+    paths.update(f'Vector/{p}/{r}.svg' for p in PALETTES for r in PRESENTATION)
+    data = verify_zip('PowerPoint', paths)
+
+    def windows_text(name, bom=False):
+        src = (ROOT / 'windows' / name).read_text('utf-8-sig')
+        return (b'\xef\xbb\xbf' if bom else b'') + src.replace('\n', '\r\n').encode()
+
+    assert data['PowerPoint.cmd'] == windows_text('PowerPoint.cmd')
+    assert data['PowerPoint.md'] == (ROOT / 'docs' / 'POWERPOINT.md').read_bytes()
+    for f in sources:
+        assert data['PowerPoint/' + f] == windows_text('powerpoint/' + f, f.endswith('.ps1'))
+    for p in PALETTES:
+        for r in PRESENTATION:
+            svg = data[f'Vector/{p}/{r}.svg']
+            tree = ET.fromstring(svg)
+            assert tree.get('viewBox') == '0 0 32 32' and tree.get('data-frame') == '6'
+            assert tree.get('data-hotspot') and r.encode() in svg
+            assert not re.search(rb'<image|<script|<foreignObject|href=|data:', svg, re.I)
+    tools = data['PowerPoint/Tools.zip']
+    assert data['PowerPoint/Tools.sha256'].strip().decode('ascii') == checksum(tools)
+    assert tools == (DIST / 'PowerPoint' / 'Tools.zip').read_bytes()
+    with zipfile.ZipFile(io.BytesIO(tools)) as bundle:
+        raw = bundle.read('Map.txt')
+        assert raw == windows_text('powerpoint/Map.txt')
+        mapped = {}
+        for line in raw.decode().splitlines():
+            if not line or line.startswith('#'):
+                continue
+            module, role, *ids = line.split()
+            assert module in ('PPINTL.DLL', 'OART.DLL', 'MSORES.DLL', 'MSO99LRES.DLL', 'RICHED20.DLL')
+            assert role in ROLES + TOOLS + PRESENTATION
+            for rid in ids:
+                assert rid.isdecimal() and (module, rid) not in mapped
+                mapped[module, rid] = role
+        assert len(mapped) == 138
+        assert mapped['PPINTL.DLL', '3883'] == mapped['OART.DLL', '2015'] == 'ArrowCrosshair'
+        assert all(('OART.DLL', rid) not in mapped for rid in ('2039','2042','2043','2044','2045'))
+        shared = set(mapped.values()) - set(ROLES)
+        assert set(PRESENTATION) <= shared
+        expected = {f'{p}/{w}/{r}.{e}' for p in PALETTES for w in WIDTHS for r in shared for e in ('cur','ani')}
+        assert sorted(bundle.namelist()) == sorted(expected | {'Map.txt', 'Index.txt'})
+        entries = bundle.read('Index.txt').decode('ascii').splitlines()
+        hashes = dict(s.split(' ') for s in entries)
+        assert set(hashes) == expected and len(entries) == len(expected)
+        for p in PALETTES:
+            for w in WIDTHS:
+                for group, role_list in [('PowerPointTools', shared & set(PRESENTATION)), ('Extras', shared - set(PRESENTATION))]:
+                    path = DIST / group / p / f'{w}px'
+                    info = json.loads((path / 'manifest.json').read_bytes())['roles']
+                    for role in role_list:
+                        spec = info[role]
+                        assert spec['frames'] == 120 and not spec['system']
+                        for ext, key in [('ani', 'sha256'), ('cur', 'curSha256')]:
+                            name = f'{p}/{w}/{role}.{ext}'
+                            b = bundle.read(name)
+                            assert checksum(b) == hashes[name] == spec[key]
+                            offset = 76 if ext == 'ani' else 0
+                            assert struct.unpack_from('<BBxxHH', b, offset + 6) == (w, w, *spec['hotspot'])
+        print('PowerPoint', len(mapped), 'mappings,', len(expected), 'verified cursors,', len(paths), 'public files')
 
 
 def inspect_size(w, archive, folder):
@@ -200,6 +272,7 @@ if __name__ == '__main__':
         raise SystemExit('Run Python without -O to enable assertions')
     check_index()
     check_vectors()
+    check_powerpoint()
     for width in WIDTHS:
         check_size(width)
     check_preview()

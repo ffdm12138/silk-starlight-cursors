@@ -29,7 +29,15 @@ Search for **PPT** in the offline preview. Choose `ArrowCrosshair` for a tip tou
 
 The 92 tools are shared by colour family. Find them in `Extras/Jade`, `Extras/Rose` or `Extras/Frost` in each size package. Each size folder contains the animations and a `Static` folder. [File index and CSS examples](docs/EXTRAS.md) · [Tool SVGs](svg/Extras)
 
-The installer assigns the 17 Windows roles. Apps such as PowerPoint can supply their own cursors and may keep them when you change Windows themes. Where supported, select individual files in the app. [Microsoft’s guide to application cursors](https://learn.microsoft.com/en-us/windows/win32/menurc/using-cursors)
+### PowerPoint for Windows
+
+[Download the optional adapter](https://github.com/ffdm12138/silk-starlight-cursors/releases/latest/download/Silk-Starlight-PowerPoint.zip) · [View the mapping](windows/powerpoint/Map.txt)
+
+![PowerPoint selection, cropping and table controls, with 15 new tools](docs/powerpoint.png)
+
+Apply any Windows package below, extract the adapter, then run `PowerPoint.cmd` and press **1**. The per-user COM add-in follows the installed theme, native pixel size and animation setting. **C** checks its status, **2** pauses it and **R** unregisters it. These controls leave your Windows theme intact. Save and reopen PowerPoint if it still has an old build loaded. Run **R** again with Office closed to clear any locked files.
+
+The package includes C# source, 45 dedicated SVGs and the cursor library for all seven sizes. It compiles locally with Windows PowerShell 5.1, .NET Framework and Office Extensibility. We checked 138 resource IDs mapping to 74 shapes on Windows 11 with 64-bit Chinese PowerPoint 2021. Hidden pointers, ink-size previews and unknown cursors pass through. Other Office versions and separately drawn or threaded slideshow tools can behave differently. No Office artwork is distributed.
 
 ## Pick a size
 

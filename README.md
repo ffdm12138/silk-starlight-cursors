@@ -29,7 +29,15 @@
 
 扩展按青绿、粉紫、冰蓝三种配色共用。在每个 ZIP 的 `Extras` 下找对应配色和尺寸，例如 `Extras/Jade/48px/ArrowCrosshair.ani`。同目录的 `Static` 文件夹放静态版。[完整清单和网页 CSS 用法](docs/EXTRAS.md) · [扩展 SVG](svg/Extras)
 
-安装程序只设置 17 个系统状态。应用可以使用自己的光标，因此 PowerPoint 内置的工具指针可能保持原样。支持自定义光标的程序可单独指定这些文件。[微软的应用光标说明](https://learn.microsoft.com/en-us/windows/win32/menurc/using-cursors)
+### 自动跟随 PowerPoint
+
+[下载 PowerPoint 适配包](https://github.com/ffdm12138/silk-starlight-cursors/releases/latest/download/Silk-Starlight-PowerPoint.zip) · [安装、回退与兼容范围](docs/POWERPOINT.md)
+
+![PowerPoint 的箭头准星、裁剪和列宽示例，以及新增的 15 种专用工具](docs/powerpoint.png)
+
+先应用下面任意一套 Windows 方案，再完整解压独立适配包，双击 `PowerPoint.cmd` 按 **1**。在桌面版 PowerPoint 中会跟随当前主题、像素和动静态。按 **C** 看状态，**2** 暂停，**R** 注销并恢复原生工具指针。这些操作不更改 Windows 的 17 个系统指针。
+
+在 Windows 11 和 PowerPoint 2021 中文 64 位版上核对了 138 个资源编号，对应 74 种图形。激光、墨迹粗细预览、自绘控件和其他版本可能保留原样。适配包随附本机编译的源码和 45 个专用 SVG，普通尺寸包仍可独立使用。
 
 ## 选择尺寸
 

@@ -6,6 +6,7 @@ const {extraRoles,extraPalettes}=require('../src/extra-catalog.cjs');
 const {checkedExtras,styleSheet}=require('./extras.cjs');
 const {root,roles,sizes,publicThemes,dataDir}=require('../src/catalog.cjs');
 const {digest}=require('./build.cjs');
+const {powerpointFiles}=require('./powerpoint.cjs');
 const {preview}=require('./preview.cjs');
 const {vector}=require('./svg.cjs');
 const {checkedFiles,indexFor,setupFiles,writeTree}=require('./setup.cjs');
@@ -71,9 +72,10 @@ async function main(){
  // Regenerate the public preview from the allowlisted themes every time.
  fs.copyFileSync(await preview(),page);
  release.push(page);
+ release.push(await archive(prefix+'PowerPoint',await powerpointFiles()));
  const lines=release.sort().map(file=>digest(fs.readFileSync(file))+'  '+path.basename(file));
  fs.writeFileSync(path.join(output,'SHA256SUMS.txt'),lines.join('\n')+'\n');
  console.log('Ready:',path.relative(root,output));
 }
 if(require.main===module)main().catch(e=>{console.error(e);process.exitCode=1});
-module.exports={approved,perSize,svgFiles};
+module.exports={approved,perSize,svgFiles,archive};

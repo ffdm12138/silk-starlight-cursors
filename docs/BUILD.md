@@ -26,8 +26,8 @@ python -B tests/release.py
 
 - `dist/Extras/` 中的 Jade、Rose、Frost 各有 92 个扩展状态，主题按配色共享。单独生成一套扩展可用 `npm run extras -- --palette Jade --size 48`。每个尺寸包包含 [文件索引](EXTRAS.md) 及五份 CSS。
 - `dist/Apply-or-Restore.cmd` 用于本地多尺寸合集。输入 `8` 或 `S8` 选择默认 48 px，输入 `8-64` 或 `S8-64` 选择 64 px。
-- `dist/release/` 包含七个单尺寸 ZIP、SVG ZIP、离线 HTML 和 `SHA256SUMS.txt`。每个单尺寸包只使用文件名指定的尺寸。
-- `node scripts/gallery.cjs` 重画首页的总览和衔尾龙图。`node scripts/tool-gallery.cjs` 绘制扩展示例。此步会使用本机字体，字体回退可能改变标题字形。五套总览每秒采样 20 帧，青龙与蓝龙对照图每秒采样 30 帧。Windows 文件每秒 60 帧，三者都是两秒一轮。
+- `dist/release/` 包含七个单尺寸 ZIP、SVG ZIP、独立 PowerPoint ZIP、离线 HTML 和 `SHA256SUMS.txt`。每个单尺寸包只使用文件名指定的尺寸。
+- `node scripts/gallery.cjs` 重画首页的总览和衔尾龙图。`node scripts/tool-gallery.cjs` 绘制扩展示例。`node scripts/powerpoint-gallery.cjs` 绘制 PowerPoint 工具示例。此步会使用本机字体，字体回退可能改变标题字形。五套总览每秒采样 20 帧，青龙与蓝龙对照图每秒采样 30 帧。Windows 文件每秒 60 帧，三者都是两秒一轮。
 - 所有构建和测试命令均可在不应用指针的情况下运行。只有主动使用安装菜单或调用应用命令才会修改当前用户设置。
 
 ## 编辑图案或动画
@@ -94,6 +94,22 @@ node tests/dpi.cjs
 ```
 
 测试逐个切换五套主题的 3,885 个尺寸和状态组合，比较像素与热点，核对搜索、直达链接和单个文件下载。在离线页内长按并拖动指针，核对三套衔尾龙主题两种状态的帧和落点，并用 100% 至 200% 的五种缩放核对 08 霜羽的屏幕截图。
+
+## 可选的 PowerPoint 适配
+
+先运行 `npm run build` 和 `npm run extras`，然后用 `npm run powerpoint` 生成独立的 `dist/PowerPoint.cmd`、加载项源码、`Tools.zip` 和 `dist/Vector`。只有发布时才需要运行 `npm run package`，这一步也会重建 PowerPoint 包。
+
+- [映射表](../windows/powerpoint/Map.txt)按模块名、目标图形、资源编号分组。只选择明确识别的 Office 指针。不要在仓库中提交 Office 文件、截图或导出的原图。
+- [专用图稿](../src/powerpoint-tools.cjs)和通用扩展共用画笔与编码器。新增图案后请检查缩放、点击位置、静态第 6 帧，以及所有 120 帧的外轮廓和边界。
+- 在 Windows 上，运行以下命令可检查 168 种主题路径组合，逐个加载本机打包的 CUR / ANI，在深浅两种底色下与公开原件比对。仅加第二条命令所示的参数才会核对本机 Office 资源。该步骤使用 64 位即点即用版的目录示例，其他安装路径请按实际情况调整。两条命令都不会注册加载项或切换系统指针。
+- 缓存检查在离屏环境中比对预载帧与动画的像素和点击点，覆盖快速换工具、加载中释放资源和最多 5 个动画的缓存上限。设置 `-OfficeRoot` 后可选加 `-CheckActive`，用当前用户已应用的指针方案做离屏比对。
+
+```powershell
+powershell.exe -NoProfile -File tests\PowerPointQA.ps1
+powershell.exe -NoProfile -File tests\PowerPointQA.ps1 -OfficeRoot "C:\Program Files\Microsoft Office\root" -Language 2052
+```
+
+测试后可在独立空白文稿中按[使用说明](POWERPOINT.md)验证移动、旋转、裁剪、表格、文字和回退。添加映射时请同步更新测试中的资源清单。
 
 ## 可选的本地人物图
 
