@@ -1,0 +1,14 @@
+/node_modules/
+/dist/
+/private/
+/artwork/
+/out/
+/.env
+*.log
+*.zip
+*.cur
+*.ani
+*.pyc
+__pycache__/
+Thumbs.db
+.DS_Store

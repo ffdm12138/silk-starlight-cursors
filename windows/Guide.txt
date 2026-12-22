@@ -1,0 +1,27 @@
+萤晶与花信  |  Silk & Starlight Cursors
+
+先解压整个 ZIP，在解压后的文件夹里双击 Apply-or-Restore.cmd。
+输入编号，按回车应用动画。编号前加 S 应用静态版。
+
+  01  翠星       中心点选     02  青珀翼     箭尖点选
+  04  绮星       中心点选     05  琉璃花信   箭尖点选
+  08  霜羽       箭尖点选
+
+例如，输入 8 选择霜羽动画，输入 S8 选择霜羽静态版。
+C 仅校验文件。R 恢复首次安装前备份的当前用户指针与尺寸。
+脚本将文件复制到 %LOCALAPPDATA%\AstralCursors\Silk-and-Starlight-V4。
+恢复前请保留其中的 previous.json 和 previous-size.json。
+若系统策略不允许运行脚本，可在鼠标属性的“指针”选项卡中手动浏览文件。
+
+每个下载包按文件名中的像素尺寸独立生成。建议先试 48 px。
+系统显示缩放、辅助功能和应用自身仍可能影响最终显示大小。
+Windows 标准方案含 17 个系统状态。ZoomIn 和 ZoomOut 供支持自定义放大镜的软件使用。
+
+Extract the entire ZIP. Run Apply-or-Restore.cmd and enter a theme number
+for animation, or prefix it with S for static cursors (8 or S8 for Frost).
+C verifies the files without changing settings. R restores the original
+pointer scheme and size saved on first use. Keep both backup files.
+You can also browse for individual .ani or Static/*.cur files in Mouse
+Properties > Pointers. The two zoom cursors are optional app-specific extras.
+
+https://github.com/ffdm12138/silk-starlight-cursors

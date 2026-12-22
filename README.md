@@ -1,0 +1,63 @@
+# 萤晶与花信 · Silk & Starlight Cursors
+
+[English](README.en.md) · [下载 48 px 动态与静态版](https://github.com/ffdm12138/silk-starlight-cursors/releases/latest/download/Silk-Starlight-48px.zip) · [离线试用](https://github.com/ffdm12138/silk-starlight-cursors/releases/latest/download/Silk-Starlight-Preview.html) · [95 个 SVG](https://github.com/ffdm12138/silk-starlight-cursors/releases/latest/download/Silk-Starlight-SVG.zip)
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="docs/overview.png">
+  <img src="docs/motion.webp" alt="五套 Windows 指针从左到右为翠星、青珀翼、绮星、琉璃花信和霜羽。下排展示链接、忙碌、精确选择和放大镜。" width="100%">
+</picture>
+
+五套 Windows 指针，三种配色，两种点击方式。喜欢把星芒对准目标，可以先试 **01 翠星**。习惯用箭尖点选，可以先试 **08 霜羽**。每套含 17 个系统状态和 2 枚放大镜，动画每轮 120 帧，时长 2 秒。
+
+## 选择尺寸
+
+[32 px](https://github.com/ffdm12138/silk-starlight-cursors/releases/latest/download/Silk-Starlight-32px.zip) · [40 px](https://github.com/ffdm12138/silk-starlight-cursors/releases/latest/download/Silk-Starlight-40px.zip) · **[48 px（默认）](https://github.com/ffdm12138/silk-starlight-cursors/releases/latest/download/Silk-Starlight-48px.zip)** · [60 px](https://github.com/ffdm12138/silk-starlight-cursors/releases/latest/download/Silk-Starlight-60px.zip) · [64 px](https://github.com/ffdm12138/silk-starlight-cursors/releases/latest/download/Silk-Starlight-64px.zip) · [72 px](https://github.com/ffdm12138/silk-starlight-cursors/releases/latest/download/Silk-Starlight-72px.zip) · [96 px](https://github.com/ffdm12138/silk-starlight-cursors/releases/latest/download/Silk-Starlight-96px.zip)
+
+每个 ZIP 都有五套主题、动态 `.ani` 和静态 `.cur`。每档从矢量路径单独绘制，按该尺寸计算点击位置。第一次使用建议选 48 px。Windows 的显示缩放、辅助功能和应用自带的指针仍可能影响实际大小。
+
+想先比较尺寸，可以下载 [离线试用页](https://github.com/ffdm12138/silk-starlight-cursors/releases/latest/download/Silk-Starlight-Preview.html)（约 63 MiB），用 Edge 或 Chrome 打开。切换尺寸后把鼠标移到右侧，点击圆心测试落点。点击左侧大图，能同时查看七档动画在深浅底色上的原始帧。试用页不修改系统设置。
+
+## 安装和恢复
+
+1. 完整解压选好的 ZIP，双击 `Apply-or-Restore.cmd`。
+2. 输入下表中的编号并回车。比如输入 `8` 应用霜羽动画，输入 `S8` 应用霜羽静态版。
+3. 以后可重新运行同一入口，输入 `C` 只检查文件，输入 `R` 恢复首次应用前备份的指针和尺寸。
+
+| 主题 | 动画 | 静态 | 常规指针的点击位置 | 图稿 |
+| --- | --- | --- | --- | --- |
+| 01 翠星 | `1` | `S1` | 翠绿星芒的正中心 | [SVG](svg/01-Firefly-Center) |
+| 02 青珀翼 | `2` | `S2` | 青绿色箭尖 | [SVG](svg/02-Firefly-Pure) |
+| 04 绮星 | `4` | `S4` | 粉紫星芒的正中心 | [SVG](svg/04-Cyrene-Center) |
+| 05 琉璃花信 | `5` | `S5` | 花瓣装饰的箭尖 | [SVG](svg/05-Cyrene-Pure) |
+| 08 霜羽 | `8` | `S8` | 冰蓝晶翼的箭尖 | [SVG](svg/08-Frost-Pure) |
+
+安装脚本只修改当前用户的指针设置。它先检查文件，再把本次选择复制到 `%LOCALAPPDATA%\AstralCursors\Silk-and-Starlight-V4`。请保留其中的 `previous.json` 和 `previous-size.json`。换主题或尺寸会沿用首次备份。若本机策略限制脚本，可在「鼠标属性 → 指针」中手动浏览相应文件。
+
+**放大与缩小**使用镜片中央点选。Windows 常规方案没有这两个独立槽位，`ZoomIn` 和 `ZoomOut` 可在预览页或支持自定义缩放指针的软件里使用。
+
+**长按或拖动**时，常规指针的外轮廓保持稳定，高光在轮廓内变化。桌面文件使用独立的透明蒙版，减少应用复制指针后出现杂色的机会。若某个应用仍有异常，欢迎[提交问题](https://github.com/ffdm12138/silk-starlight-cursors/issues)，附上主题编号、尺寸、显示缩放、应用名称和触发动作。
+
+## 修改与构建
+
+使用 Node.js 22.15 或更高版本。只想改一张静态图，可以直接编辑 [svg](svg) 中的文件。要让改动反映到所有动画帧和尺寸，请修改 [src](src) 下的绘制代码，再导出 SVG 和 Windows 文件。
+
+```bash
+npm ci
+npm test
+npm run build -- --theme 08 --size 48
+```
+
+完整发行包可按以下顺序生成。
+
+```bash
+npm run svg
+npm run build
+npm run package
+python -B tests/release.py
+```
+
+[构建与测试说明](docs/BUILD.md) 介绍了路径、渐变、点击点、逐帧导出、Windows 校验和离线试用页。[发布页](https://github.com/ffdm12138/silk-starlight-cursors/releases/latest) 提供预编译文件与 [SHA-256 校验清单](https://github.com/ffdm12138/silk-starlight-cursors/releases/latest/download/SHA256SUMS.txt)。
+
+## 许可与素材
+
+仓库代码和随附的五套矢量图稿按 [MIT 许可证](LICENSE) 发布。主题保留原编号。03、06、07 的人物图、相关成品及外部参考素材均未收录。可选的人物图绘制代码可配合自行准备且有权使用的图稿在本地构建。
