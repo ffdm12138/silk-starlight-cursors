@@ -38,9 +38,16 @@ const fit={
  Cyrene:{size:29.12,Arrow:29.45,IBeam:27.15,Hand:29.34,Crosshair:28.1},
  Frost:{size:27.34,IBeam:25.6,Hand:27.1,Crosshair:26.8}
 };
-// Keep the target visible through the reticle and the openings of the
-// prohibition mark. Clip only the portrait, before drawing the tool itself.
-const openings={Crosshair:[7.47,7.47,2.65],No:[7.22,7.22,4.51]};
+// In a 32 px canvas, aim for a 12 × 15 arrow and a 12 × 14 hand.
+// Keep the click point fixed and allow room for the rotating badge next
+// to each blade. The ice wings reach farther right than the jade blade.
+const portraitTools={
+ Firefly:{arrow:.53,hand:.445,badgeX:16.45},
+ Cyrene:{arrow:.52,hand:.45,badgeX:16.24},
+ Frost:{arrow:.48,hand:.445,badgeX:17.26}
+};
+// The cutout under each tool grows with it so hair stays out of the opening.
+const openings={Crosshair:[7.47,7.47,2.74,.428],No:[7.22,7.22,4.70,.438]};
 function art(a,s,r,index){
  const g=a.g,[l,t,R,B]=s.b,fw=R+1-l,fh=B+1-t;
  const nm=a.p.iceMode?'Frost':a.p.lily?'Cyrene':'Firefly',layout=fit[nm];
@@ -71,30 +78,31 @@ function art(a,s,r,index){
 function portrait(a,s,r,index,onlyArt=false){
  art(a,s,r,index);
  if(onlyArt)return;
- const ice=a.p.iceMode,lily=a.p.lily;
+ const ice=a.p.iceMode;
+ const tools=portraitTools[ice?'Frost':a.p.lily?'Cyrene':'Firefly'];
  const tip=ice?[3.23,2.08]:[2.16,2.12],finger=[5.07,2.14];
  switch(r){
   case 'ZoomIn':case 'ZoomOut':return magnifier(a,r,'portrait');
   case 'Arrow':case 'Help':case 'AppStarting':
-   a.arrow(...tip,ice?.414:lily?.454:.483);
-   if(r==='Help')a.question(26.28,6.05,ice?.622:.604);
-   if(r==='AppStarting')a.busy(ice?14.65:15.73,5.64,.302,true);
+   a.arrow(...tip,tools.arrow);
+   if(r==='Help')a.question(26.28,6.05,ice?.67:.65);
+   if(r==='AppStarting')a.busy(tools.badgeX,5.64,.326,true);
    return tip;
-  case 'Wait':a.busy(7.33,7.33,.41,true);return [7.33,7.33];
+  case 'Wait':a.busy(7.33,7.33,.435,true);return [7.33,7.33];
   case 'Crosshair':case 'No':{
-   const [x,y]=openings[r];
-   if(r==='Crosshair')a.precision(x,y,.414,true);
-   else a.forbidden(x,y,.42);
+   const [x,y,,scale]=openings[r];
+   if(r==='Crosshair')a.precision(x,y,scale,true);
+   else a.forbidden(x,y,scale);
    return [x,y]
   }
   case 'IBeam':
-   a.at(4.44,15.67,0,.54,()=>a.text(0,0),.87);
+   a.at(4.44,15.67,0,.566,()=>a.text(0,0),.968);
    return [4.44,15.67];
-  case 'UpArrow':a.up(6.28,2.21,.508);return [6.28,2.21];
+  case 'UpArrow':a.up(6.28,2.21,.538);return [6.28,2.21];
   case 'Hand':case 'Pin':case 'Person':
-   a.hand(...finger,ice?.392:lily?.41:.39);
-   if(r==='Pin')a.pin(26.34,6.28,.62);
-   if(r==='Person')a.person(26.28,6.28,.64);
+   a.hand(...finger,tools.hand);
+   if(r==='Pin')a.pin(26.34,6.28,.658);
+   if(r==='Person')a.person(26.28,6.28,.67);
    return finger;
   default:throw Error('No portrait overlay '+r)
  }

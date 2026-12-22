@@ -15,12 +15,13 @@ IDS = {
 
 def main():
     parser = ArgumentParser()
-    parser.add_argument('--theme', choices=['01', '02', '04', '05', '08'], default='08')
+    parser.add_argument('--theme', choices=[f'{i:02}' for i in range(1, 9)], default='08')
     parser.add_argument('--size', type=int, default=48)
     parser.add_argument('--static', action='store_true')
     args = parser.parse_args()
     qa.N = args.size
-    root = Path(__file__).resolve().parents[1] / 'dist' / 'Cursors'
+    build = 'private' if args.theme in ('03', '06', '07') else 'dist'
+    root = Path(__file__).resolve().parents[1] / build / 'Cursors'
     paths = list(root.glob(f'{args.theme}-*/{args.size}px/manifest.json'))
     if len(paths) != 1:
         raise SystemExit('Build the selected native theme and size before running this check.')
@@ -43,6 +44,9 @@ def main():
             # Shared handles belong to the system. Only the test copies are released.
             h = qa.u.LoadCursorW(None, resource)
             assert h, role
+            actual = qa.info(h)[:3]
+            expected = (qa.N, *spec['hotspot'])
+            assert actual == expected, (role, 'width, x, y', actual, 'expected', expected)
             qa.check(h, surface, spec, ref[0], role, counts)
             for index, pair in enumerate(ref):
                 for bg, expected in zip((24, 240), pair):

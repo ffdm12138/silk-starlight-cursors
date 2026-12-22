@@ -1,13 +1,13 @@
 # 萤晶与花信 · Silk & Starlight Cursors
 
-[English](README.en.md) · [下载 48 px 动态与静态版](https://github.com/ffdm12138/silk-starlight-cursors/releases/latest/download/Silk-Starlight-48px.zip) · [离线试用](https://github.com/ffdm12138/silk-starlight-cursors/releases/latest/download/Silk-Starlight-Preview.html) · [95 个 SVG](https://github.com/ffdm12138/silk-starlight-cursors/releases/latest/download/Silk-Starlight-SVG.zip)
+[English](README.en.md) · [下载 48 px 动态与静态版](https://github.com/ffdm12138/silk-starlight-cursors/releases/latest/download/Silk-Starlight-48px.zip) · [离线试用](https://github.com/ffdm12138/silk-starlight-cursors/releases/latest/download/Silk-Starlight-Preview.html) · [371 个 SVG](https://github.com/ffdm12138/silk-starlight-cursors/releases/latest/download/Silk-Starlight-SVG.zip)
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="docs/overview.png">
   <img src="docs/motion.webp" alt="五套 Windows 指针从左到右为翠星、青珀翼、绮星、琉璃花信和霜羽。下排展示链接、忙碌、精确选择和放大镜。" width="100%">
 </picture>
 
-五套 Windows 指针，三种配色，两种点击方式。喜欢把星芒对准目标，可以先试 **01 翠星**。习惯用箭尖点选，可以先试 **08 霜羽**。每套含 17 个系统状态和 2 枚放大镜，动画每轮 120 帧，时长 2 秒。
+五套 Windows 指针，三种配色，两种点击方式。喜欢把星芒对准目标，可以先试 **01 翠星**。习惯用箭尖点选，可以先试 **08 霜羽**。每套可选 **111 种状态**，其中 17 种对应 Windows 系统指针，另有 2 枚放大镜和 92 种应用扩展。所有图标都提供静态版和 120 帧、2 秒一轮的动画。
 
 **衔尾龙**在「忙碌」和「后台运行」时出现。01 翠星和 02 青珀翼用青龙，08 霜羽用蓝龙。龙衔着自己的尾尖，绕方形宝石顺时针转动，宝石始终朝上。04 绮星和 05 琉璃花信保留花瓣动画。
 
@@ -21,19 +21,29 @@
 
 </details>
 
+## 演示、绘图和文字工具
+
+![箭头点准星、箭头带精确选择、四向移动、手指点准星，以及激光笔、格式刷等扩展](docs/tools.png)
+
+在试用页搜 **PPT** 或 **准星**。箭尖指着十字中心的是 `ArrowCrosshair`，箭头旁带准星的是 `ArrowPrecision`，旁边带四向移动标记的是 `ArrowMove`。选好尺寸后，可单独保存当前指针。
+
+扩展按青绿、粉紫、冰蓝三种配色共用。在每个 ZIP 的 `Extras` 下找对应配色和尺寸，例如 `Extras/Jade/48px/ArrowCrosshair.ani`。同目录的 `Static` 文件夹放静态版。[完整清单和网页 CSS 用法](docs/EXTRAS.md) · [扩展 SVG](svg/Extras)
+
+安装程序只设置 17 个系统状态。应用可以使用自己的光标，因此 PowerPoint 内置的工具指针可能保持原样。支持自定义光标的程序可单独指定这些文件。[微软的应用光标说明](https://learn.microsoft.com/en-us/windows/win32/menurc/using-cursors)
+
 ## 选择尺寸
 
 [32 px](https://github.com/ffdm12138/silk-starlight-cursors/releases/latest/download/Silk-Starlight-32px.zip) · [40 px](https://github.com/ffdm12138/silk-starlight-cursors/releases/latest/download/Silk-Starlight-40px.zip) · **[48 px（默认）](https://github.com/ffdm12138/silk-starlight-cursors/releases/latest/download/Silk-Starlight-48px.zip)** · [60 px](https://github.com/ffdm12138/silk-starlight-cursors/releases/latest/download/Silk-Starlight-60px.zip) · [64 px](https://github.com/ffdm12138/silk-starlight-cursors/releases/latest/download/Silk-Starlight-64px.zip) · [72 px](https://github.com/ffdm12138/silk-starlight-cursors/releases/latest/download/Silk-Starlight-72px.zip) · [96 px](https://github.com/ffdm12138/silk-starlight-cursors/releases/latest/download/Silk-Starlight-96px.zip)
 
-每个 ZIP 都有五套主题、动态 `.ani` 和静态 `.cur`。每档从矢量路径单独绘制，按该尺寸计算点击位置。第一次使用建议选 48 px。Windows 的显示缩放、辅助功能和应用自带的指针仍可能影响实际大小。
+每个尺寸 ZIP 都有五套主题、动态 `.ani` 和静态 `.cur`。每档从矢量路径单独绘制，按该尺寸计算点击位置。第一次使用建议选 48 px。Windows 的显示缩放、辅助功能和应用自带的指针仍可能影响实际大小。
 
-想先比较尺寸，可以下载 [离线试用页](https://github.com/ffdm12138/silk-starlight-cursors/releases/latest/download/Silk-Starlight-Preview.html)（约 71.5 MiB），用 Edge 或 Chrome 打开。切换尺寸后把鼠标移到右侧，点击圆心测试落点。点击左侧大图，能同时查看七档动画在深浅底色上的原始帧。试用页不修改系统设置。
+想先比较尺寸，可以下载 [离线试用页](https://github.com/ffdm12138/silk-starlight-cursors/releases/latest/download/Silk-Starlight-Preview.html)（约 129 MiB），用 Edge 或 Chrome 打开。切换尺寸后把鼠标移到右侧，点击圆心测试落点。点击左侧大图，能同时查看七档动画在深浅底色上的原始帧。试用页不修改系统设置。
 
 ## 安装和恢复
 
 1. 完整解压选好的 ZIP，双击 `Apply-or-Restore.cmd`。
 2. 输入下表中的编号并回车。比如输入 `2` 应用青珀翼动画，输入 `S2` 应用青珀翼静态版。
-3. 以后可重新运行同一入口，输入 `C` 只检查文件，输入 `R` 恢复首次应用前备份的指针和尺寸。
+3. 以后可重新运行同一入口，输入 `C` 只检查各套的 19 项基础文件，输入 `R` 恢复首次应用前备份的指针和尺寸。
 
 | 主题 | 动画 | 静态 | 常规指针的点击位置 | 图稿 |
 | --- | --- | --- | --- | --- |
@@ -44,6 +54,8 @@
 | 08 霜羽 | `8` | `S8` | 冰蓝晶翼的箭尖 | [SVG](svg/08-Frost-Pure) |
 
 安装脚本只修改当前用户的指针设置。它先检查文件，再把本次选择复制到 `%LOCALAPPDATA%\AstralCursors\Silk-and-Starlight-V4`。请保留其中的 `previous.json` 和 `previous-size.json`。换主题或尺寸会沿用首次备份。若本机策略限制脚本，可在「鼠标属性 → 指针」中手动浏览相应文件。
+
+**切换尺寸**时，安装程序按所选像素重新加载指针，并读回 17 个状态的实际宽高和点击位置。若不符，会尝试恢复切换前的设置。安装程序不常驻后台。Windows 或其他程序日后若重载了另一档尺寸，重新应用对应包即可。
 
 **放大与缩小**使用镜片中央点选。Windows 常规方案没有这两个独立槽位，`ZoomIn` 和 `ZoomOut` 可在预览页或支持自定义缩放指针的软件里使用。
 
@@ -64,6 +76,7 @@ npm run build -- --theme 08 --size 48
 ```bash
 npm run svg
 npm run build
+npm run extras
 npm run package
 python -B tests/release.py
 ```

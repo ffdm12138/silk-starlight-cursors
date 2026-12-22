@@ -8,6 +8,50 @@ document.body.classList.add('count-'+slots.length);
 const allSizes=bundle.sizes;
 const full=['正常选择','帮助选择','后台运行','忙碌','精确选择','文本选择','手写','不可用','垂直调整','水平调整','主对角线调整','副对角线调整','移动','候选选择','链接选择','位置选择','人员选择','放大','缩小'];
 const brief=['常规','帮助','后台','忙碌','精确','文本','手写','禁用','垂直','水平','左斜','右斜','移动','候选','链接','定位','人员','放大','缩小'];
+const base=bundle.core;
+const groups=[{name:'系统与缩放',items:roles.slice(0,base).map((r,i)=>[r,full[i],brief[i]])},...bundle.extraGroups];
+const groupOf=[];
+for(const [index,g] of groups.entries())for(const [r,name,short] of g.items){
+ const i=roles.indexOf(r);
+ groupOf[i]=index;full[i]=name;brief[i]=short;
+}
+const aliases={
+ ArrowCrosshair:'ppt powerpoint 精准选择 精确选择 鼠标点着准星 十字',ArrowPrecision:'ppt powerpoint 精准选择 精确选择 箭头准星 十字',
+ ArrowMove:'ppt powerpoint 拖动 四向',HandCrosshair:'ppt powerpoint 精准选择 精确选择 手指准星 十字',
+ Crosshair:'精准选择 准星 十字',IBeam:'文字',Hand:'手形',ZoomIn:'放大镜 缩放',ZoomOut:'放大镜 缩放'
+};
+const searchKeys=roles.map((r,i)=>[
+ r,full[i],brief[i],groups[groupOf[i]].name,aliases[r]||'',
+ groupOf[i]===2?'ppt powerpoint':groupOf[i]===3?'word excel':''
+].join(' ').toLowerCase());
+function results(){
+ const terms=$('search').value.trim().toLowerCase().replace(/\.(ani|cur|svg)$/,'').split(/\s+/);
+ const search=terms[0]!=='';const group=groupOf[role];
+ const indices=[];
+ for(let i=0;i<roles.length;i++){
+  if(search?terms.every(t=>searchKeys[i].includes(t)):groupOf[i]===group)indices.push(i);
+ }
+ return {search,indices,group};
+}
+let visible=[],viewKey='';
+function selectView(){
+ const {search,indices,group}=results();
+ visible=indices;
+ if(visible.length&&!visible.includes(role))role=visible[0];
+ const next=visible.join();
+ if(next!==viewKey){
+  viewKey=next;shots=null;
+  rc.forEach((c,i)=>{c.parentElement.hidden=!visible.includes(i)});
+ }
+ $('empty').hidden=!!visible.length;
+ pressed('groups',search?-1:group);
+}
+function navigate(step){
+ const order=$('search').value.trim()?visible:roles.map((_,i)=>i);
+ if(!order.length)return;
+ const pos=order.indexOf(role);
+ $('roles').children[order[(pos+step+order.length)%order.length]].click();
+}
 const family=m=>bundle.names[m].split(' · ').at(-1);
 const variant=m=>slots[m]===7?2:slots[m]===8?1:(slots[m]-1)%3;
 const modeLabel=['中心点选','对称箭头','高清角色'];
@@ -59,13 +103,44 @@ const pic=(im,frame,n,canvas)=>{
  g.clearRect(0,0,canvas.width,canvas.height);g.imageSmoothingQuality='high';g.drawImage(im,0,n*frame,frame,frame,0,0,canvas.width,canvas.height)
 };
 let cache=new Map(),largeItems=[],compareKey=0;
+// Invert the time-major WebP representation once per active native size.
+// Every preview frame and single-file export uses the same decoded pixels.
+function unpack(im,w){
+ const n=w*w;
+ if(im.naturalWidth!==120||im.naturalHeight!==n)throw Error('Invalid image strip');
+ const canvas=document.createElement('canvas');
+ canvas.width=120;canvas.height=n;
+ const g=canvas.getContext('2d',{willReadFrequently:true});
+ g.drawImage(im,0,0);
+ const src=new Uint32Array(g.getImageData(0,0,120,n).data.buffer);
+ canvas.width=w;canvas.height=w*120;
+ const frame=g.createImageData(w,w*120),dst=new Uint32Array(frame.data.buffer);
+ for(let f=0;f<120;f++)for(let i=0;i<n;i++)dst[f*n+i]=src[i*120+f];
+ g.putImageData(frame,0,0);
+ return canvas;
+}
+function saveOne(animated){
+ if(!cursors)return;
+ try{
+  const rgba=cursors.getContext('2d').getImageData(0,0,dim,dim*120).data;
+  const bytes=fromStrip(rgba,dim,hs[themes[mode]][role][dim],animated);
+  const link=document.createElement('a');
+  link.download=fmt(slots[mode])+'-'+dim+'px-'+roles[role]+(animated?'.ani':'.cur');
+  const url=URL.createObjectURL(new Blob([bytes],{type:'application/octet-stream'}));
+  link.href=url;document.body.append(link);link.click();link.remove();
+  setTimeout(()=>URL.revokeObjectURL(url),60000);
+  $('saveStatus').textContent=link.download;
+ }catch(e){$('saveStatus').textContent='未能导出，请用包内原文件。';console.error(e)}
+}
+$('ani').addEventListener('click',()=>saveOne(true));
+$('cur').addEventListener('click',()=>saveOne(false));
 function getArt(theme,r,size){
  const id=ids[theme][r],key=id+'-'+size;
  if(!cache.has(key)){
   const im=new Image();
   im.src='data:image/webp;base64,'+imgs[id][allSizes.indexOf(size)];
-  cache.set(key,im.decode().then(()=>im));
-  if(cache.size>49)cache.delete(cache.keys().next().value)
+  cache.set(key,im.decode().then(()=>unpack(im,size)));
+  if(cache.size>38)cache.delete(cache.keys().next().value)
  }
  return cache.get(key)
 }
@@ -104,11 +179,11 @@ function place(x,y){
 function idle(){if(!inside)place(pad.clientWidth*.395,pad.clientHeight*.434)}
 function showTick(){
  $('current').textContent=String(tick+1).padStart(3,'0');seek.value=tick+1;
- if(shots)shots.forEach((im,i)=>pic(im,thumb,tick,rc[i]));
- if(focus&&!paintLarge(hero,themes[mode],roles[role],tick))pic(focus,focus.naturalWidth,tick,hero);
+ if(shots)shots.forEach((im,i)=>pic(im,thumb,tick,rc[visible[i]]));
+ if(focus&&!paintLarge(hero,themes[mode],roles[role],tick))pic(focus,focus.width,tick,hero);
  if(cursors)pic(cursors,dim,tick,mouse);
  if($('compare').open){
-  if(focus&&!paintLarge($('closeup'),themes[mode],roles[role],tick))pic(focus,focus.naturalWidth,tick,$('closeup'));
+  if(focus&&!paintLarge($('closeup'),themes[mode],roles[role],tick))pic(focus,focus.width,tick,$('closeup'));
   for(const row of largeItems)for(const canvas of row.canvases)pic(row.im,row.w,tick,canvas)
  }
 }
@@ -138,13 +213,22 @@ let pending;
 function refresh(reload){return pending=loadSelection(reload)}
 async function loadSelection(reload){
  const key=++tokens,theme=themes[mode];$('fail').hidden=true;
+ selectView();
+ $('cur').disabled=$('ani').disabled=true;$('saveStatus').textContent='';
  if(reload){
   setSizeButtons();document.body.classList.toggle('rose',slots[mode]>=4&&slots[mode]<=6);document.body.classList.toggle('frost',slots[mode]>=7);shots=null;
   rc.forEach(c=>c.getContext('2d').clearRect(0,0,c.width,c.height));
 
   pressed('themes',mode);
  }
- $('scheme-note').textContent=roles[role].startsWith('Zoom')?'用镜片中央点选。放大镜用于本页及支持自定义缩放指针的软件。':notes[variant(mode)];
+ const extra=role>=base,optional=extra||roles[role].startsWith('Zoom');
+ $('scheme-note').textContent=extra?
+  '扩展指针只供支持自定义光标的应用使用。PowerPoint 自带的指针可能不随系统方案切换。':
+  optional?'用镜片中央点选。放大镜用于本页及支持自定义缩放指针的软件。':notes[variant(mode)];
+ const folder=extra?(bundle.local?'扩展指针':'Extras')+'/'+bundle.palettes[theme]:
+  bundle.local?'Cursors':'Cursors/'+fmt(slots[mode])+'-'+theme;
+ $('location').textContent=folder+'/'+dim+'px/'+roles[role]+'.ani  ·  静态版在同目录的 Static 文件夹';
+ $('install').hidden=optional;
  $('pick').textContent=bundle.local?(dim===48?'A':String(dim)):String(slots[mode]);
  if(!bundle.local)$('packageSize').textContent=dim+' px';
  pressed('roles',role);pressed('sizes',allSizes.indexOf(dim));
@@ -156,9 +240,10 @@ async function loadSelection(reload){
  mouse.style.width=mouse.style.height=dim+'px';
  focus=cursors=null;pad.classList.remove('live');spot.hidden=true;
  try{
-  const [tray,big,real]=await Promise.all([shots||Promise.all(roles.map((r,i)=>getArt(theme,i,thumb))),getArt(theme,role,allSizes.at(-1)),getArt(theme,role,dim),zoomPointers(theme,dim,key)]);
+  const [tray,big,real]=await Promise.all([shots||Promise.all(visible.map(i=>getArt(theme,i,thumb))),getArt(theme,role,allSizes.at(-1)),getArt(theme,role,dim),zoomPointers(theme,dim,key)]);
   if(key!==tokens)return;
   shots=tray;focus=big;cursors=real;
+  $('cur').disabled=$('ani').disabled=false;
   if(inside)place(xx,yy);else idle();
   showTick();spot.hidden=!point;pad.classList.add('live');if($('compare').open)showComparison()
  }catch(e){if(key===tokens)showError(e)}
@@ -169,8 +254,20 @@ themes.forEach((id,j)=>{
   if(j!==mode){mode=j;refresh(true)}
  }))
 });
+groups.forEach((g,index)=>{
+ $('groups').append(btn(g.name+' · '+g.items.length+' 种',g.name+'<small>'+g.items.length+'</small>',()=>{
+  $('search').value='';
+  if(groupOf[role]!==index)role=roles.indexOf(g.items[0][0]);
+  refresh(false);
+ }));
+});
+$('search').addEventListener('input',()=>refresh(false));
+$('search').addEventListener('keydown',e=>{
+ if(e.key==='Escape'){$('search').value='';refresh(false)}
+});
 const rc=roles.map((r,i)=>{
  const e=btn(full[i]+' · '+r,'<canvas width="48" height="48"></canvas><span>'+brief[i]+'</span>',()=>{role=i;refresh(false)});
+ if(i<base&&r.startsWith('Zoom'))e.className='lensTool';
  $('roles').append(e);return e.querySelector('canvas')
 });
 [...$('bg').children].forEach((b,i)=>b.addEventListener('click',()=>{pad.dataset.bg=b.dataset.bg;pressed('bg',i)}));
@@ -207,7 +304,7 @@ function watchScale(){
 window.addEventListener('keydown',e=>{
  if(e.ctrlKey||e.altKey||e.metaKey||e.repeat||e.target.tagName==='INPUT')return;
  if(slots.includes(Number(e.key)))$('themes').children[slots.indexOf(Number(e.key))].click();
- else if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();$('roles').children[(role+(e.key==='ArrowLeft'?roles.length-1:1))%roles.length].click()}
+ else if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();navigate(e.key==='ArrowLeft'?-1:1)}
 });
 async function showComparison(){
  const m=mode,r=role,epoch=++compareKey;
@@ -246,7 +343,7 @@ $('compare').addEventListener('click',e=>{if(e.target===$('compare')){
 }});
 $('compare').addEventListener('close',()=>{compareKey++;largeItems=[];$('pixelGrid').replaceChildren()});
 $('modalToggle').addEventListener('click',()=>playing(!go));
-$('prev').addEventListener('click',()=>$('roles').children[(role+roles.length-1)%roles.length].click());
-$('next').addEventListener('click',()=>$('roles').children[(role+1)%roles.length].click());
+$('prev').addEventListener('click',()=>navigate(-1));
+$('next').addEventListener('click',()=>navigate(1));
 setResolution();watchScale();pressed('bg',1);playing(go);refresh(true);
 if(go)requestAnimationFrame(animationStep);

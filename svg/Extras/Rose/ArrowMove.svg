@@ -1,0 +1,397 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 32 32" data-hotspot="2.72 2.64" data-frame="6">
+<title>Cyrene-Pure / ArrowMove · 箭头带四向移动</title>
+<path fill="none" stroke="#FFF9FF" stroke-width="3.1099999" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.94901961" transform="matrix(0.592254 -0.296127 0.332727 0.665454 2.72 2.64)" d="M0 0C1.55 3.9000001 10.95 17.6 10.98 22.620001Q10.94 23.58 10.12 23.24Q6.6999998 22 3.5999999 20.440001Q0 19.299999 -3.5999999 20.440001Q-6.6999998 22 -10.12 23.24Q-10.94 23.58 -10.98 22.620001C-10.95 17.6 -1.55 3.9000001 0 0Z"/>
+<path fill="none" stroke="#40283E" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0.592254 -0.296127 0.332727 0.665454 2.72 2.64)" d="M0 0C1.55 3.9000001 10.95 17.6 10.98 22.620001Q10.94 23.58 10.12 23.24Q6.6999998 22 3.5999999 20.440001Q0 19.299999 -3.5999999 20.440001Q-6.6999998 22 -10.12 23.24Q-10.94 23.58 -10.98 22.620001C-10.95 17.6 -1.55 3.9000001 0 0Z"/>
+<defs>
+<linearGradient id="Cyrene-Pure-ArrowMove-6-0" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="25">
+<stop offset="0" stop-color="#FFFDF3"/>
+<stop offset="0.47999999" stop-color="#FFF9FF"/>
+<stop offset="0.73000002" stop-color="#FFCEE4"/>
+<stop offset="0.85000002" stop-color="#E87FB4"/>
+<stop offset="1" stop-color="#825287"/>
+</linearGradient>
+</defs>
+<path fill="url(#Cyrene-Pure-ArrowMove-6-0)" transform="matrix(0.592254 -0.296127 0.332727 0.665454 2.72 2.64)" d="M0 0C1.55 3.9000001 10.95 17.6 10.98 22.620001Q10.94 23.58 10.12 23.24Q6.6999998 22 3.5999999 20.440001Q0 19.299999 -3.5999999 20.440001Q-6.6999998 22 -10.12 23.24Q-10.94 23.58 -10.98 22.620001C-10.95 17.6 -1.55 3.9000001 0 0Z"/>
+<path fill="none" stroke="#40283E" stroke-width="1.47" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0.592254 -0.296127 0.332727 0.665454 2.72 2.64)" d="M0 0C1.55 3.9000001 10.95 17.6 10.98 22.620001Q10.94 23.58 10.12 23.24Q6.6999998 22 3.5999999 20.440001Q0 19.299999 -3.5999999 20.440001Q-6.6999998 22 -10.12 23.24Q-10.94 23.58 -10.98 22.620001C-10.95 17.6 -1.55 3.9000001 0 0Z"/>
+<clipPath id="Cyrene-Pure-ArrowMove-6-1">
+<path d="M2.72 2.6400001C4.9356289 4.7762737 15.061175 11.109399 16.749231 14.441092Q17.044958 15.091773 16.446182 15.108342Q14.008094 15.295935 11.653053 15.17582Q9.1416302 15.483259 7.3888254 17.307934Q6.0718923 19.264034 4.4589653 21.101952Q4.0864449 21.57103 3.7433369 20.94404C2.0908148 17.594578 3.0996418 5.6942673 2.72 2.6400001Z"/>
+</clipPath>
+<g clip-path="url(#Cyrene-Pure-ArrowMove-6-1)">
+<defs>
+<linearGradient id="Cyrene-Pure-ArrowMove-6-2" gradientUnits="userSpaceOnUse" x1="0" y1="1" x2="0" y2="24">
+<stop offset="0" stop-color="#FFFDF3"/>
+<stop offset="0.31999999" stop-color="#FFF0F8"/>
+<stop offset="0.75999999" stop-color="#FFB7D8"/>
+<stop offset="1" stop-color="#9460A8"/>
+</linearGradient>
+</defs>
+<path fill="url(#Cyrene-Pure-ArrowMove-6-2)" transform="matrix(0.592254 -0.296127 0.332727 0.665454 2.72 2.64)" d="M0 1.8L12.9 23.1L12 25L2 18.860001L4.6999998 16.43L0 1.8Z"/>
+<defs>
+<linearGradient id="Cyrene-Pure-ArrowMove-6-3" gradientUnits="userSpaceOnUse" x1="0" y1="15" x2="0" y2="23">
+<stop offset="0" stop-color="#825287"/>
+<stop offset="0.5" stop-color="#5B365A"/>
+<stop offset="1" stop-color="#40283E"/>
+</linearGradient>
+</defs>
+<path fill="url(#Cyrene-Pure-ArrowMove-6-3)" transform="matrix(0.592254 -0.296127 0.332727 0.665454 2.72 2.64)" d="M0 13L10.4 22.559999L3.4200001 20.200001L0 24L0 13Z"/>
+<defs>
+<linearGradient id="Cyrene-Pure-ArrowMove-6-4" gradientUnits="userSpaceOnUse" x1="4" y1="16" x2="9" y2="22">
+<stop offset="0" stop-color="#FBAED2"/>
+<stop offset="1" stop-color="#825287"/>
+</linearGradient>
+</defs>
+<path fill="url(#Cyrene-Pure-ArrowMove-6-4)" transform="matrix(0.592254 -0.296127 0.332727 0.665454 2.72 2.64)" d="M3 17.200001L10.45 22.42L8.5200005 18.5L4.3400002 15.76L3 17.200001Z"/>
+<path fill="none" stroke="#FFE3B0" stroke-width="0.57999998" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0.592254 -0.296127 0.332727 0.665454 2.72 2.64)" d="M3.7 18.9L10.1 22.35"/>
+<defs>
+<linearGradient id="Cyrene-Pure-ArrowMove-6-5" gradientUnits="userSpaceOnUse" x1="0" y1="5" x2="0" y2="16">
+<stop offset="0" stop-color="#FFF9FF"/>
+<stop offset="0.5" stop-color="#FFFDF3"/>
+<stop offset="1" stop-color="#FFCEE4"/>
+</linearGradient>
+</defs>
+<path fill="url(#Cyrene-Pure-ArrowMove-6-5)" transform="matrix(0.592254 -0.296127 0.332727 0.665454 2.72 2.64)" d="M0 1.8L6.27 16.030001L1.64 14.08L0 15.72L0 1.8Z"/>
+<path fill="none" stroke="#FFF9FF" stroke-width="0.75999999" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.85882354" transform="matrix(0.592254 -0.296127 0.332727 0.665454 2.72 2.64)" d="M1.55 5.4499998Q4.8499999 13.39 7.9499998 17.23"/>
+<defs>
+<linearGradient id="Cyrene-Pure-ArrowMove-6-6" gradientUnits="userSpaceOnUse" x1="1" y1="12" x2="3" y2="16">
+<stop offset="0" stop-color="#FFCEE4"/>
+<stop offset="1" stop-color="#E87FB4"/>
+</linearGradient>
+</defs>
+<path fill="url(#Cyrene-Pure-ArrowMove-6-6)" transform="matrix(0.592254 -0.296127 0.332727 0.665454 2.72 2.64)" d="M0.40000001 14.4Q2.2 10.4 4.1799998 10.65Q5 13 2 15.76L0.40000001 14.4Z"/>
+<defs>
+<linearGradient id="Cyrene-Pure-ArrowMove-6-7" gradientUnits="userSpaceOnUse" x1="0" y1="1" x2="0" y2="24">
+<stop offset="0" stop-color="#FFFDF3"/>
+<stop offset="0.31999999" stop-color="#FFF0F8"/>
+<stop offset="0.75999999" stop-color="#FFB7D8"/>
+<stop offset="1" stop-color="#9460A8"/>
+</linearGradient>
+</defs>
+<path fill="url(#Cyrene-Pure-ArrowMove-6-7)" transform="matrix(-0.592254 0.296127 0.332727 0.665454 2.72 2.64)" d="M0 1.8L12.9 23.1L12 25L2 18.860001L4.6999998 16.43L0 1.8Z"/>
+<defs>
+<linearGradient id="Cyrene-Pure-ArrowMove-6-8" gradientUnits="userSpaceOnUse" x1="0" y1="15" x2="0" y2="23">
+<stop offset="0" stop-color="#825287"/>
+<stop offset="0.5" stop-color="#5B365A"/>
+<stop offset="1" stop-color="#40283E"/>
+</linearGradient>
+</defs>
+<path fill="url(#Cyrene-Pure-ArrowMove-6-8)" transform="matrix(-0.592254 0.296127 0.332727 0.665454 2.72 2.64)" d="M0 13L10.4 22.559999L3.4200001 20.200001L0 24L0 13Z"/>
+<defs>
+<linearGradient id="Cyrene-Pure-ArrowMove-6-9" gradientUnits="userSpaceOnUse" x1="4" y1="16" x2="9" y2="22">
+<stop offset="0" stop-color="#FBAED2"/>
+<stop offset="1" stop-color="#825287"/>
+</linearGradient>
+</defs>
+<path fill="url(#Cyrene-Pure-ArrowMove-6-9)" transform="matrix(-0.592254 0.296127 0.332727 0.665454 2.72 2.64)" d="M3 17.200001L10.45 22.42L8.5200005 18.5L4.3400002 15.76L3 17.200001Z"/>
+<path fill="none" stroke="#FFE3B0" stroke-width="0.57999998" stroke-linecap="round" stroke-linejoin="round" transform="matrix(-0.592254 0.296127 0.332727 0.665454 2.72 2.64)" d="M3.7 18.9L10.1 22.35"/>
+<defs>
+<linearGradient id="Cyrene-Pure-ArrowMove-6-10" gradientUnits="userSpaceOnUse" x1="0" y1="5" x2="0" y2="16">
+<stop offset="0" stop-color="#FFF9FF"/>
+<stop offset="0.5" stop-color="#FFFDF3"/>
+<stop offset="1" stop-color="#FFCEE4"/>
+</linearGradient>
+</defs>
+<path fill="url(#Cyrene-Pure-ArrowMove-6-10)" transform="matrix(-0.592254 0.296127 0.332727 0.665454 2.72 2.64)" d="M0 1.8L6.27 16.030001L1.64 14.08L0 15.72L0 1.8Z"/>
+<path fill="none" stroke="#FFF9FF" stroke-width="0.75999999" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.85882354" transform="matrix(-0.592254 0.296127 0.332727 0.665454 2.72 2.64)" d="M1.55 5.4499998Q4.8499999 13.39 7.9499998 17.23"/>
+<defs>
+<linearGradient id="Cyrene-Pure-ArrowMove-6-11" gradientUnits="userSpaceOnUse" x1="1" y1="12" x2="3" y2="16">
+<stop offset="0" stop-color="#FFCEE4"/>
+<stop offset="1" stop-color="#E87FB4"/>
+</linearGradient>
+</defs>
+<path fill="url(#Cyrene-Pure-ArrowMove-6-11)" transform="matrix(-0.592254 0.296127 0.332727 0.665454 2.72 2.64)" d="M0.40000001 14.4Q2.2 10.4 4.1799998 10.65Q5 13 2 15.76L0.40000001 14.4Z"/>
+<defs>
+<linearGradient id="Cyrene-Pure-ArrowMove-6-12" gradientUnits="userSpaceOnUse" x1="0" y1="3" x2="0" y2="16">
+<stop offset="0" stop-color="#FFFDF3"/>
+<stop offset="0.5" stop-color="#FFF9FF"/>
+<stop offset="1" stop-color="#FBC2DC"/>
+</linearGradient>
+</defs>
+<path fill="url(#Cyrene-Pure-ArrowMove-6-12)" transform="matrix(0.592254 -0.296127 0.332727 0.665454 2.72 2.64)" d="M0 2.4000001L1.05 13.5L0 15.75L-1.05 13.5L0 2.4000001Z"/>
+<defs>
+<linearGradient id="Cyrene-Pure-ArrowMove-6-13" gradientUnits="userSpaceOnUse" x1="0" y1="1.8624001" x2="0" y2="7.3624001">
+<stop offset="0" stop-color="white" stop-opacity="0"/>
+<stop offset="0.38999999" stop-color="white" stop-opacity="0.29019609"/>
+<stop offset="0.56999999" stop-color="white" stop-opacity="0.43921569"/>
+<stop offset="1" stop-color="white" stop-opacity="0"/>
+</linearGradient>
+</defs>
+<path fill="url(#Cyrene-Pure-ArrowMove-6-13)" transform="matrix(0.592254 -0.296127 0.332727 0.665454 2.72 2.64)" d="M0 0C1.55 3.9000001 10.95 17.6 10.98 22.620001Q10.94 23.58 10.12 23.24Q6.6999998 22 3.5999999 20.440001Q0 19.299999 -3.5999999 20.440001Q-6.6999998 22 -10.12 23.24Q-10.94 23.58 -10.98 22.620001C-10.95 17.6 -1.55 3.9000001 0 0Z"/>
+</g>
+<path fill="none" stroke="#40283E" stroke-width="1.47" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0.592254 -0.296127 0.332727 0.665454 2.72 2.64)" d="M0 0C1.55 3.9000001 10.95 17.6 10.98 22.620001Q10.94 23.58 10.12 23.24Q6.6999998 22 3.5999999 20.440001Q0 19.299999 -3.5999999 20.440001Q-6.6999998 22 -10.12 23.24Q-10.94 23.58 -10.98 22.620001C-10.95 17.6 -1.55 3.9000001 0 0Z"/>
+<path fill="none" stroke="#40283E" stroke-width="0.86000001" stroke-linecap="round" stroke-linejoin="round" transform="matrix(2.39563 -1.19782 1.19782 2.39563 8.83552 14.871)" d="M-0.58999997 -0.82999998L0.58999997 -0.82999998L0.82999998 -0.58999997L0.82999998 0.58999997L0.58999997 0.82999998L-0.58999997 0.82999998L-0.82999998 0.58999997L-0.82999998 -0.58999997L-0.58999997 -0.82999998Z"/>
+<path fill="none" stroke="#FFE3B0" stroke-width="0.44999999" stroke-linecap="round" stroke-linejoin="round" transform="matrix(2.39563 -1.19782 1.19782 2.39563 8.83552 14.871)" d="M-0.58999997 -0.82999998L0.58999997 -0.82999998L0.82999998 -0.58999997L0.82999998 0.58999997L0.58999997 0.82999998L-0.58999997 0.82999998L-0.82999998 0.58999997L-0.82999998 -0.58999997L-0.58999997 -0.82999998Z"/>
+<path fill="none" stroke="#5B365A" stroke-width="0.16" stroke-linecap="round" stroke-linejoin="round" transform="matrix(2.39563 -1.19782 1.19782 2.39563 8.83552 14.871)" d="M-0.58999997 -0.82999998L0.58999997 -0.82999998L0.82999998 -0.58999997L0.82999998 0.58999997L0.58999997 0.82999998L-0.58999997 0.82999998L-0.82999998 0.58999997L-0.82999998 -0.58999997L-0.58999997 -0.82999998Z"/>
+<path fill="#A451D4" transform="matrix(2.39563 -1.19782 1.19782 2.39563 8.83552 14.871)" d="M-0.58999997 -0.82999998L0.58999997 -0.82999998L0.82999998 -0.58999997L0.82999998 0.58999997L0.58999997 0.82999998L-0.58999997 0.82999998L-0.82999998 0.58999997L-0.82999998 -0.58999997L-0.58999997 -0.82999998Z"/>
+<path fill="#FFC2FA" transform="matrix(2.39563 -1.19782 1.19782 2.39563 8.83552 14.871)" d="M-0.58999997 -0.82999998L0.58999997 -0.82999998L0.3127 -0.43990001L-0.3127 -0.43990001L-0.58999997 -0.82999998Z"/>
+<path fill="#E8BAF9" transform="matrix(2.39563 -1.19782 1.19782 2.39563 8.83552 14.871)" d="M0.58999997 -0.82999998L0.82999998 -0.58999997L0.43990001 -0.3127L0.3127 -0.43990001L0.58999997 -0.82999998Z"/>
+<path fill="#B273DD" transform="matrix(2.39563 -1.19782 1.19782 2.39563 8.83552 14.871)" d="M0.82999998 -0.58999997L0.82999998 0.58999997L0.43990001 0.3127L0.43990001 -0.3127L0.82999998 -0.58999997Z"/>
+<path fill="#4F2571" transform="matrix(2.39563 -1.19782 1.19782 2.39563 8.83552 14.871)" d="M0.82999998 0.58999997L0.58999997 0.82999998L0.3127 0.43990001L0.43990001 0.3127L0.82999998 0.58999997Z"/>
+<path fill="#CE8DFB" transform="matrix(2.39563 -1.19782 1.19782 2.39563 8.83552 14.871)" d="M0.58999997 0.82999998L-0.58999997 0.82999998L-0.3127 0.43990001L0.3127 0.43990001L0.58999997 0.82999998Z"/>
+<path fill="#4F2571" transform="matrix(2.39563 -1.19782 1.19782 2.39563 8.83552 14.871)" d="M-0.58999997 0.82999998L-0.82999998 0.58999997L-0.43990001 0.3127L-0.3127 0.43990001L-0.58999997 0.82999998Z"/>
+<path fill="#B273DD" transform="matrix(2.39563 -1.19782 1.19782 2.39563 8.83552 14.871)" d="M-0.82999998 0.58999997L-0.82999998 -0.58999997L-0.43990001 -0.3127L-0.43990001 0.3127L-0.82999998 0.58999997Z"/>
+<path fill="#E8BAF9" transform="matrix(2.39563 -1.19782 1.19782 2.39563 8.83552 14.871)" d="M-0.82999998 -0.58999997L-0.58999997 -0.82999998L-0.3127 -0.43990001L-0.43990001 -0.3127L-0.82999998 -0.58999997Z"/>
+<defs>
+<radialGradient id="Cyrene-Pure-ArrowMove-6-14" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="0.69999999">
+<stop offset="0" stop-color="#C784F5"/>
+<stop offset="0.5" stop-color="#D68AE9"/>
+<stop offset="1" stop-color="#6D3394"/>
+</radialGradient>
+</defs>
+<path fill="url(#Cyrene-Pure-ArrowMove-6-14)" transform="matrix(2.39563 -1.19782 1.19782 2.39563 8.83552 14.871)" d="M-0.3127 -0.43990001L0.3127 -0.43990001L0.43990001 -0.3127L0.43990001 0.3127L0.3127 0.43990001L-0.3127 0.43990001L-0.43990001 0.3127L-0.43990001 -0.3127L-0.3127 -0.43990001Z"/>
+<path fill="none" stroke="#FFE2F8" stroke-width="0.066" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.5529412" transform="matrix(2.39563 -1.19782 1.19782 2.39563 8.83552 14.871)" d="M-0.58999997 -0.82999998L0.58999997 -0.82999998L0.82999998 -0.58999997L0.82999998 0.58999997L0.58999997 0.82999998L-0.58999997 0.82999998L-0.82999998 0.58999997L-0.82999998 -0.58999997L-0.58999997 -0.82999998Z"/>
+<defs>
+<radialGradient id="Cyrene-Pure-ArrowMove-6-15" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1.25">
+<stop offset="0" stop-color="white" stop-opacity="0.89019608"/>
+<stop offset="1" stop-color="white" stop-opacity="0"/>
+</radialGradient>
+</defs>
+<path fill="url(#Cyrene-Pure-ArrowMove-6-15)" transform="matrix(1.03398 -0.51699 0.51699 1.03398 8.45709 14.1142)" d="M1.25 0Q1.2500001 0.061408564 1.243981 0.12252143Q1.2379619 0.1836343 1.2259816 0.2438629Q1.2140014 0.30409151 1.1961755 0.36285585Q1.1783495 0.42162019 1.1548494 0.47835428Q1.1313494 0.53508842 1.1024016 0.58924592Q1.0734539 0.64340341 1.039337 0.69446278Q1.0052203 0.74552214 0.96626318 0.79299164Q0.92730594 0.84046108 0.88388348 0.88388348Q0.84046108 0.92730594 0.79299164 0.96626306Q0.74552214 1.0052202 0.69446278 1.0393369Q0.64340341 1.0734538 0.58924592 1.1024016Q0.53508842 1.1313493 0.47835428 1.1548493Q0.42162019 1.1783495 0.36285585 1.1961755Q0.30409151 1.2140014 0.2438629 1.2259815Q0.1836343 1.2379618 0.12252143 1.243981Q0.061408564 1.25 0 1.25Q-0.061408564 1.25 -0.12252143 1.243981Q-0.1836343 1.2379619 -0.2438629 1.2259816Q-0.30409151 1.2140014 -0.36285585 1.1961755Q-0.42162019 1.1783495 -0.47835428 1.1548494Q-0.53508842 1.1313494 -0.58924592 1.1024016Q-0.64340341 1.0734539 -0.69446278 1.039337Q-0.74552214 1.0052203 -0.79299164 0.96626318Q-0.84046108 0.92730594 -0.88388348 0.88388348Q-0.92730594 0.84046108 -0.96626306 0.79299164Q-1.0052202 0.74552214 -1.0393369 0.69446278Q-1.0734538 0.64340341 -1.1024016 0.58924592Q-1.1313493 0.53508842 -1.1548493 0.47835428Q-1.1783495 0.42162019 -1.1961755 0.36285585Q-1.2140014 0.30409151 -1.2259815 0.2438629Q-1.2379618 0.1836343 -1.243981 0.12252143Q-1.2500001 0.061408564 -1.25 0Q-1.2500001 -0.061408564 -1.243981 -0.12252143Q-1.2379619 -0.1836343 -1.2259816 -0.2438629Q-1.2140014 -0.30409151 -1.1961755 -0.36285585Q-1.1783495 -0.42162019 -1.1548494 -0.47835428Q-1.1313494 -0.53508842 -1.1024016 -0.58924592Q-1.0734539 -0.64340341 -1.039337 -0.69446278Q-1.0052203 -0.74552214 -0.96626318 -0.79299164Q-0.92730594 -0.84046108 -0.88388348 -0.88388348Q-0.84046108 -0.92730594 -0.79299164 -0.96626306Q-0.74552214 -1.0052202 -0.69446278 -1.0393369Q-0.64340341 -1.0734538 -0.58924592 -1.1024016Q-0.53508842 -1.1313493 -0.47835428 -1.1548493Q-0.42162019 -1.1783495 -0.36285585 -1.1961755Q-0.30409151 -1.2140014 -0.2438629 -1.2259815Q-0.1836343 -1.2379618 -0.12252143 -1.243981Q-0.061408564 -1.25 0 -1.25Q0.061408564 -1.25 0.12252143 -1.243981Q0.1836343 -1.2379619 0.2438629 -1.2259816Q0.30409151 -1.2140014 0.36285585 -1.1961755Q0.42162019 -1.1783495 0.47835428 -1.1548494Q0.53508842 -1.1313494 0.58924592 -1.1024016Q0.64340341 -1.0734539 0.69446278 -1.039337Q0.74552214 -1.0052203 0.79299164 -0.96626318Q0.84046108 -0.92730594 0.88388348 -0.88388348Q0.92730594 -0.84046108 0.96626306 -0.79299164Q1.0052202 -0.74552214 1.0393369 -0.69446278Q1.0734538 -0.64340341 1.1024016 -0.58924592Q1.1313493 -0.53508842 1.1548493 -0.47835428Q1.1783495 -0.42162019 1.1961755 -0.36285585Q1.2140014 -0.30409151 1.2259815 -0.2438629Q1.2379618 -0.1836343 1.243981 -0.12252143Q1.2500001 -0.061408564 1.25 0Z"/>
+<path fill="white" fill-opacity="0.98823529" transform="matrix(1.03398 -0.51699 0.51699 1.03398 8.45709 14.1142)" d="M0 -1Q0.1118 -0.1118 0.80000001 0Q0.1118 0.1118 0 1Q-0.1118 0.1118 -0.80000001 0Q-0.1118 -0.1118 0 -1Z"/>
+<defs>
+<radialGradient id="Cyrene-Pure-ArrowMove-6-16" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1.25">
+<stop offset="0" stop-color="white" stop-opacity="0.84313726"/>
+<stop offset="1" stop-color="white" stop-opacity="0"/>
+</radialGradient>
+</defs>
+<path fill="url(#Cyrene-Pure-ArrowMove-6-16)" transform="matrix(0.768039 -0.384019 0.431482 0.862965 11.1257 11.4836)" d="M1.25 0Q1.2500001 0.061408564 1.243981 0.12252143Q1.2379619 0.1836343 1.2259816 0.2438629Q1.2140014 0.30409151 1.1961755 0.36285585Q1.1783495 0.42162019 1.1548494 0.47835428Q1.1313494 0.53508842 1.1024016 0.58924592Q1.0734539 0.64340341 1.039337 0.69446278Q1.0052203 0.74552214 0.96626318 0.79299164Q0.92730594 0.84046108 0.88388348 0.88388348Q0.84046108 0.92730594 0.79299164 0.96626306Q0.74552214 1.0052202 0.69446278 1.0393369Q0.64340341 1.0734538 0.58924592 1.1024016Q0.53508842 1.1313493 0.47835428 1.1548493Q0.42162019 1.1783495 0.36285585 1.1961755Q0.30409151 1.2140014 0.2438629 1.2259815Q0.1836343 1.2379618 0.12252143 1.243981Q0.061408564 1.25 0 1.25Q-0.061408564 1.25 -0.12252143 1.243981Q-0.1836343 1.2379619 -0.2438629 1.2259816Q-0.30409151 1.2140014 -0.36285585 1.1961755Q-0.42162019 1.1783495 -0.47835428 1.1548494Q-0.53508842 1.1313494 -0.58924592 1.1024016Q-0.64340341 1.0734539 -0.69446278 1.039337Q-0.74552214 1.0052203 -0.79299164 0.96626318Q-0.84046108 0.92730594 -0.88388348 0.88388348Q-0.92730594 0.84046108 -0.96626306 0.79299164Q-1.0052202 0.74552214 -1.0393369 0.69446278Q-1.0734538 0.64340341 -1.1024016 0.58924592Q-1.1313493 0.53508842 -1.1548493 0.47835428Q-1.1783495 0.42162019 -1.1961755 0.36285585Q-1.2140014 0.30409151 -1.2259815 0.2438629Q-1.2379618 0.1836343 -1.243981 0.12252143Q-1.2500001 0.061408564 -1.25 0Q-1.2500001 -0.061408564 -1.243981 -0.12252143Q-1.2379619 -0.1836343 -1.2259816 -0.2438629Q-1.2140014 -0.30409151 -1.1961755 -0.36285585Q-1.1783495 -0.42162019 -1.1548494 -0.47835428Q-1.1313494 -0.53508842 -1.1024016 -0.58924592Q-1.0734539 -0.64340341 -1.039337 -0.69446278Q-1.0052203 -0.74552214 -0.96626318 -0.79299164Q-0.92730594 -0.84046108 -0.88388348 -0.88388348Q-0.84046108 -0.92730594 -0.79299164 -0.96626306Q-0.74552214 -1.0052202 -0.69446278 -1.0393369Q-0.64340341 -1.0734538 -0.58924592 -1.1024016Q-0.53508842 -1.1313493 -0.47835428 -1.1548493Q-0.42162019 -1.1783495 -0.36285585 -1.1961755Q-0.30409151 -1.2140014 -0.2438629 -1.2259815Q-0.1836343 -1.2379618 -0.12252143 -1.243981Q-0.061408564 -1.25 0 -1.25Q0.061408564 -1.25 0.12252143 -1.243981Q0.1836343 -1.2379619 0.2438629 -1.2259816Q0.30409151 -1.2140014 0.36285585 -1.1961755Q0.42162019 -1.1783495 0.47835428 -1.1548494Q0.53508842 -1.1313494 0.58924592 -1.1024016Q0.64340341 -1.0734539 0.69446278 -1.039337Q0.74552214 -1.0052203 0.79299164 -0.96626318Q0.84046108 -0.92730594 0.88388348 -0.88388348Q0.92730594 -0.84046108 0.96626306 -0.79299164Q1.0052202 -0.74552214 1.0393369 -0.69446278Q1.0734538 -0.64340341 1.1024016 -0.58924592Q1.1313493 -0.53508842 1.1548493 -0.47835428Q1.1783495 -0.42162019 1.1961755 -0.36285585Q1.2140014 -0.30409151 1.2259815 -0.2438629Q1.2379618 -0.1836343 1.243981 -0.12252143Q1.2500001 -0.061408564 1.25 0Z"/>
+<path fill="white" fill-opacity="0.93725491" transform="matrix(0.768039 -0.384019 0.431482 0.862965 11.1257 11.4836)" d="M0 -1Q0.1118 -0.1118 0.80000001 0Q0.1118 0.1118 0 1Q-0.1118 0.1118 -0.80000001 0Q-0.1118 -0.1118 0 -1Z"/>
+<defs>
+<radialGradient id="Cyrene-Pure-ArrowMove-6-17" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1.25">
+<stop offset="0" stop-color="white" stop-opacity="0.84313726"/>
+<stop offset="1" stop-color="white" stop-opacity="0"/>
+</radialGradient>
+</defs>
+<path fill="url(#Cyrene-Pure-ArrowMove-6-17)" transform="matrix(-0.768039 0.384019 0.431482 0.862965 4.75145 14.6708)" d="M1.25 0Q1.2500001 0.061408564 1.243981 0.12252143Q1.2379619 0.1836343 1.2259816 0.2438629Q1.2140014 0.30409151 1.1961755 0.36285585Q1.1783495 0.42162019 1.1548494 0.47835428Q1.1313494 0.53508842 1.1024016 0.58924592Q1.0734539 0.64340341 1.039337 0.69446278Q1.0052203 0.74552214 0.96626318 0.79299164Q0.92730594 0.84046108 0.88388348 0.88388348Q0.84046108 0.92730594 0.79299164 0.96626306Q0.74552214 1.0052202 0.69446278 1.0393369Q0.64340341 1.0734538 0.58924592 1.1024016Q0.53508842 1.1313493 0.47835428 1.1548493Q0.42162019 1.1783495 0.36285585 1.1961755Q0.30409151 1.2140014 0.2438629 1.2259815Q0.1836343 1.2379618 0.12252143 1.243981Q0.061408564 1.25 0 1.25Q-0.061408564 1.25 -0.12252143 1.243981Q-0.1836343 1.2379619 -0.2438629 1.2259816Q-0.30409151 1.2140014 -0.36285585 1.1961755Q-0.42162019 1.1783495 -0.47835428 1.1548494Q-0.53508842 1.1313494 -0.58924592 1.1024016Q-0.64340341 1.0734539 -0.69446278 1.039337Q-0.74552214 1.0052203 -0.79299164 0.96626318Q-0.84046108 0.92730594 -0.88388348 0.88388348Q-0.92730594 0.84046108 -0.96626306 0.79299164Q-1.0052202 0.74552214 -1.0393369 0.69446278Q-1.0734538 0.64340341 -1.1024016 0.58924592Q-1.1313493 0.53508842 -1.1548493 0.47835428Q-1.1783495 0.42162019 -1.1961755 0.36285585Q-1.2140014 0.30409151 -1.2259815 0.2438629Q-1.2379618 0.1836343 -1.243981 0.12252143Q-1.2500001 0.061408564 -1.25 0Q-1.2500001 -0.061408564 -1.243981 -0.12252143Q-1.2379619 -0.1836343 -1.2259816 -0.2438629Q-1.2140014 -0.30409151 -1.1961755 -0.36285585Q-1.1783495 -0.42162019 -1.1548494 -0.47835428Q-1.1313494 -0.53508842 -1.1024016 -0.58924592Q-1.0734539 -0.64340341 -1.039337 -0.69446278Q-1.0052203 -0.74552214 -0.96626318 -0.79299164Q-0.92730594 -0.84046108 -0.88388348 -0.88388348Q-0.84046108 -0.92730594 -0.79299164 -0.96626306Q-0.74552214 -1.0052202 -0.69446278 -1.0393369Q-0.64340341 -1.0734538 -0.58924592 -1.1024016Q-0.53508842 -1.1313493 -0.47835428 -1.1548493Q-0.42162019 -1.1783495 -0.36285585 -1.1961755Q-0.30409151 -1.2140014 -0.2438629 -1.2259815Q-0.1836343 -1.2379618 -0.12252143 -1.243981Q-0.061408564 -1.25 0 -1.25Q0.061408564 -1.25 0.12252143 -1.243981Q0.1836343 -1.2379619 0.2438629 -1.2259816Q0.30409151 -1.2140014 0.36285585 -1.1961755Q0.42162019 -1.1783495 0.47835428 -1.1548494Q0.53508842 -1.1313494 0.58924592 -1.1024016Q0.64340341 -1.0734539 0.69446278 -1.039337Q0.74552214 -1.0052203 0.79299164 -0.96626318Q0.84046108 -0.92730594 0.88388348 -0.88388348Q0.92730594 -0.84046108 0.96626306 -0.79299164Q1.0052202 -0.74552214 1.0393369 -0.69446278Q1.0734538 -0.64340341 1.1024016 -0.58924592Q1.1313493 -0.53508842 1.1548493 -0.47835428Q1.1783495 -0.42162019 1.1961755 -0.36285585Q1.2140014 -0.30409151 1.2259815 -0.2438629Q1.2379618 -0.1836343 1.243981 -0.12252143Q1.2500001 -0.061408564 1.25 0Z"/>
+<path fill="white" fill-opacity="0.93725491" transform="matrix(-0.768039 0.384019 0.431482 0.862965 4.75145 14.6708)" d="M0 -1Q0.1118 -0.1118 0.80000001 0Q0.1118 0.1118 0 1Q-0.1118 0.1118 -0.80000001 0Q-0.1118 -0.1118 0 -1Z"/>
+<path fill="none" stroke="#FFF9FF" stroke-width="5.1900001" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.94901961" transform="matrix(0.543781 0 0 0.543781 22.6 22.78)" d="M0 -8L0 8M-8 0L8 0"/>
+<path fill="none" stroke="#40283E" stroke-width="4.0500002" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0.543781 0 0 0.543781 22.6 22.78)" d="M0 -8L0 8M-8 0L8 0"/>
+<defs>
+<radialGradient id="Cyrene-Pure-ArrowMove-6-18" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="9">
+<stop offset="0" stop-color="#825287"/>
+<stop offset="0.5" stop-color="#FFB7D8"/>
+<stop offset="1" stop-color="#FFF9FF"/>
+</radialGradient>
+</defs>
+<path fill="none" stroke="url(#Cyrene-Pure-ArrowMove-6-18)" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0.543781 0 0 0.543781 22.6 22.78)" d="M0 -8L0 8M-8 0L8 0"/>
+<path fill="none" stroke="#FFF9FF" stroke-width="2.52" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.94901961" transform="matrix(0.543781 0 0 0.543781 22.6 22.78)" d="M0 -13.65L4.21 -6.9400001Q4.71 -6.0300002 3.8299999 -6.02L0 -7.1700001L-3.8299999 -6.02Q-4.71 -6.0300002 -4.21 -6.9400001L0 -13.65Z"/>
+<path fill="none" stroke="#40283E" stroke-width="1.46" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0.543781 0 0 0.543781 22.6 22.78)" d="M0 -13.65L4.21 -6.9400001Q4.71 -6.0300002 3.8299999 -6.02L0 -7.1700001L-3.8299999 -6.02Q-4.71 -6.0300002 -4.21 -6.9400001L0 -13.65Z"/>
+<defs>
+<linearGradient id="Cyrene-Pure-ArrowMove-6-19" gradientUnits="userSpaceOnUse" x1="0" y1="-13.65" x2="0" y2="-5.6999998">
+<stop offset="0" stop-color="#FFFDF3"/>
+<stop offset="0.5" stop-color="#FFF0F8"/>
+<stop offset="1" stop-color="#E87FB4"/>
+</linearGradient>
+</defs>
+<path fill="url(#Cyrene-Pure-ArrowMove-6-19)" transform="matrix(0.543781 0 0 0.543781 22.6 22.78)" d="M0 -13.65L4.21 -6.9400001Q4.71 -6.0300002 3.8299999 -6.02L0 -7.1700001L-3.8299999 -6.02Q-4.71 -6.0300002 -4.21 -6.9400001L0 -13.65Z"/>
+<path fill="none" stroke="#40283E" stroke-width="1.2264" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0.543781 0 0 0.543781 22.6 22.78)" d="M0 -13.65L4.21 -6.9400001Q4.71 -6.0300002 3.8299999 -6.02L0 -7.1700001L-3.8299999 -6.02Q-4.71 -6.0300002 -4.21 -6.9400001L0 -13.65Z"/>
+<clipPath id="Cyrene-Pure-ArrowMove-6-20">
+<path d="M22.6 15.35739L24.889318 19.006161Q25.161209 19.501001 24.682682 19.506439L22.6 18.881092L20.517319 19.506439Q20.038792 19.501001 20.310682 19.006161L22.6 15.35739Z"/>
+</clipPath>
+<g clip-path="url(#Cyrene-Pure-ArrowMove-6-20)">
+<defs>
+<linearGradient id="Cyrene-Pure-ArrowMove-6-21" gradientUnits="userSpaceOnUse" x1="0" y1="-12.4" x2="3" y2="-6.4000001">
+<stop offset="0" stop-color="#FFF9FF"/>
+<stop offset="0.5" stop-color="#FFCEE4"/>
+<stop offset="1" stop-color="#9460A8"/>
+</linearGradient>
+</defs>
+<path fill="url(#Cyrene-Pure-ArrowMove-6-21)" transform="matrix(0.543781 0 0 0.543781 22.6 22.78)" d="M0 -13.1L0.02 -7.1999998L4.21 -6.1799998L0 -13.1Z"/>
+<defs>
+<linearGradient id="Cyrene-Pure-ArrowMove-6-22" gradientUnits="userSpaceOnUse" x1="0" y1="-10" x2="0" y2="-6">
+<stop offset="0" stop-color="#FFFDF3"/>
+<stop offset="1" stop-color="#FFB7D8"/>
+</linearGradient>
+</defs>
+<path fill="url(#Cyrene-Pure-ArrowMove-6-22)" transform="matrix(0.543781 0 0 0.543781 22.6 22.78)" d="M0 -12.33L-0.0099999998 -7.1999998L-4.21 -6.25L0 -12.33Z"/>
+<path fill="#FFFCF5" transform="matrix(0.543781 0 0 0.543781 22.6 22.78)" d="M0 -12.25L1.35 -8.9099998L0 -8.2299995L-1.35 -8.9099998L0 -12.25Z"/>
+<defs>
+<linearGradient id="Cyrene-Pure-ArrowMove-6-23" gradientUnits="userSpaceOnUse" x1="0" y1="-11.7036" x2="0" y2="-9.9535999">
+<stop offset="0" stop-color="white" stop-opacity="0"/>
+<stop offset="0.38999999" stop-color="white" stop-opacity="0.61176473"/>
+<stop offset="0.56999999" stop-color="white" stop-opacity="0.92941177"/>
+<stop offset="1" stop-color="white" stop-opacity="0"/>
+</linearGradient>
+</defs>
+<path fill="url(#Cyrene-Pure-ArrowMove-6-23)" transform="matrix(0.543781 0 0 0.543781 22.6 22.78)" d="M0 -13.65L4.21 -6.9400001Q4.71 -6.0300002 3.8299999 -6.02L0 -7.1700001L-3.8299999 -6.02Q-4.71 -6.0300002 -4.21 -6.9400001L0 -13.65Z"/>
+</g>
+<path fill="none" stroke="#40283E" stroke-width="1.22" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0.543781 0 0 0.543781 22.6 22.78)" d="M0 -13.65L4.21 -6.9400001Q4.71 -6.0300002 3.8299999 -6.02L0 -7.1700001L-3.8299999 -6.02Q-4.71 -6.0300002 -4.21 -6.9400001L0 -13.65Z"/>
+<path fill="none" stroke="#5B365A" stroke-width="1.61" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0.543781 0 0 0.543781 22.6 22.78)" d="M-1.1799999 -6.1700001L1.1799999 -6.1700001"/>
+<path fill="none" stroke="#FFB7D8" stroke-width="0.79000002" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0.543781 0 0 0.543781 22.6 22.78)" d="M-0.76999998 -6.4200001L0.76999998 -6.4200001"/>
+<path fill="none" stroke="#FFEDC7" stroke-width="0.74000001" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0.543781 0 0 0.543781 22.6 22.78)" d="M-0.86000001 -5.4000001L0.86000001 -5.4000001"/>
+<path fill="none" stroke="#FFF9FF" stroke-width="0.66000003" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.57254905" transform="matrix(0.543781 0 0 0.543781 22.6 22.78)" d="M0 -5.0799999L0 -4.04"/>
+<path fill="none" stroke="#FFF9FF" stroke-width="2.52" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.94901961" transform="matrix(0 0.543781 -0.543781 0 22.6 22.78)" d="M0 -13.65L4.21 -6.9400001Q4.71 -6.0300002 3.8299999 -6.02L0 -7.1700001L-3.8299999 -6.02Q-4.71 -6.0300002 -4.21 -6.9400001L0 -13.65Z"/>
+<path fill="none" stroke="#40283E" stroke-width="1.46" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0 0.543781 -0.543781 0 22.6 22.78)" d="M0 -13.65L4.21 -6.9400001Q4.71 -6.0300002 3.8299999 -6.02L0 -7.1700001L-3.8299999 -6.02Q-4.71 -6.0300002 -4.21 -6.9400001L0 -13.65Z"/>
+<defs>
+<linearGradient id="Cyrene-Pure-ArrowMove-6-24" gradientUnits="userSpaceOnUse" x1="0" y1="-13.65" x2="0" y2="-5.6999998">
+<stop offset="0" stop-color="#FFFDF3"/>
+<stop offset="0.5" stop-color="#FFF0F8"/>
+<stop offset="1" stop-color="#E87FB4"/>
+</linearGradient>
+</defs>
+<path fill="url(#Cyrene-Pure-ArrowMove-6-24)" transform="matrix(0 0.543781 -0.543781 0 22.6 22.78)" d="M0 -13.65L4.21 -6.9400001Q4.71 -6.0300002 3.8299999 -6.02L0 -7.1700001L-3.8299999 -6.02Q-4.71 -6.0300002 -4.21 -6.9400001L0 -13.65Z"/>
+<path fill="none" stroke="#40283E" stroke-width="1.2264" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0 0.543781 -0.543781 0 22.6 22.78)" d="M0 -13.65L4.21 -6.9400001Q4.71 -6.0300002 3.8299999 -6.02L0 -7.1700001L-3.8299999 -6.02Q-4.71 -6.0300002 -4.21 -6.9400001L0 -13.65Z"/>
+<clipPath id="Cyrene-Pure-ArrowMove-6-25">
+<path d="M30.02261 22.780001L26.37384 25.069319Q25.879 25.341209 25.873562 24.862682L26.498909 22.780001L25.873562 20.697319Q25.879 20.218792 26.37384 20.490683L30.02261 22.780001Z"/>
+</clipPath>
+<g clip-path="url(#Cyrene-Pure-ArrowMove-6-25)">
+<defs>
+<linearGradient id="Cyrene-Pure-ArrowMove-6-26" gradientUnits="userSpaceOnUse" x1="0" y1="-12.4" x2="3" y2="-6.4000001">
+<stop offset="0" stop-color="#FFF9FF"/>
+<stop offset="0.5" stop-color="#FFCEE4"/>
+<stop offset="1" stop-color="#9460A8"/>
+</linearGradient>
+</defs>
+<path fill="url(#Cyrene-Pure-ArrowMove-6-26)" transform="matrix(0 0.543781 -0.543781 0 22.6 22.78)" d="M0 -13.1L0.02 -7.1999998L4.21 -6.1799998L0 -13.1Z"/>
+<defs>
+<linearGradient id="Cyrene-Pure-ArrowMove-6-27" gradientUnits="userSpaceOnUse" x1="0" y1="-10" x2="0" y2="-6">
+<stop offset="0" stop-color="#FFFDF3"/>
+<stop offset="1" stop-color="#FFB7D8"/>
+</linearGradient>
+</defs>
+<path fill="url(#Cyrene-Pure-ArrowMove-6-27)" transform="matrix(0 0.543781 -0.543781 0 22.6 22.78)" d="M0 -12.33L-0.0099999998 -7.1999998L-4.21 -6.25L0 -12.33Z"/>
+<path fill="#FFFCF5" transform="matrix(0 0.543781 -0.543781 0 22.6 22.78)" d="M0 -12.25L1.35 -8.9099998L0 -8.2299995L-1.35 -8.9099998L0 -12.25Z"/>
+<defs>
+<linearGradient id="Cyrene-Pure-ArrowMove-6-28" gradientUnits="userSpaceOnUse" x1="0" y1="-11.7036" x2="0" y2="-9.9535999">
+<stop offset="0" stop-color="white" stop-opacity="0"/>
+<stop offset="0.38999999" stop-color="white" stop-opacity="0.61176473"/>
+<stop offset="0.56999999" stop-color="white" stop-opacity="0.92941177"/>
+<stop offset="1" stop-color="white" stop-opacity="0"/>
+</linearGradient>
+</defs>
+<path fill="url(#Cyrene-Pure-ArrowMove-6-28)" transform="matrix(0 0.543781 -0.543781 0 22.6 22.78)" d="M0 -13.65L4.21 -6.9400001Q4.71 -6.0300002 3.8299999 -6.02L0 -7.1700001L-3.8299999 -6.02Q-4.71 -6.0300002 -4.21 -6.9400001L0 -13.65Z"/>
+</g>
+<path fill="none" stroke="#40283E" stroke-width="1.22" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0 0.543781 -0.543781 0 22.6 22.78)" d="M0 -13.65L4.21 -6.9400001Q4.71 -6.0300002 3.8299999 -6.02L0 -7.1700001L-3.8299999 -6.02Q-4.71 -6.0300002 -4.21 -6.9400001L0 -13.65Z"/>
+<path fill="none" stroke="#5B365A" stroke-width="1.61" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0 0.543781 -0.543781 0 22.6 22.78)" d="M-1.1799999 -6.1700001L1.1799999 -6.1700001"/>
+<path fill="none" stroke="#FFB7D8" stroke-width="0.79000002" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0 0.543781 -0.543781 0 22.6 22.78)" d="M-0.76999998 -6.4200001L0.76999998 -6.4200001"/>
+<path fill="none" stroke="#FFEDC7" stroke-width="0.74000001" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0 0.543781 -0.543781 0 22.6 22.78)" d="M-0.86000001 -5.4000001L0.86000001 -5.4000001"/>
+<path fill="none" stroke="#FFF9FF" stroke-width="0.66000003" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.57254905" transform="matrix(0 0.543781 -0.543781 0 22.6 22.78)" d="M0 -5.0799999L0 -4.04"/>
+<path fill="none" stroke="#FFF9FF" stroke-width="2.52" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.94901961" transform="matrix(-0.543781 0 0 -0.543781 22.6 22.78)" d="M0 -13.65L4.21 -6.9400001Q4.71 -6.0300002 3.8299999 -6.02L0 -7.1700001L-3.8299999 -6.02Q-4.71 -6.0300002 -4.21 -6.9400001L0 -13.65Z"/>
+<path fill="none" stroke="#40283E" stroke-width="1.46" stroke-linecap="round" stroke-linejoin="round" transform="matrix(-0.543781 0 0 -0.543781 22.6 22.78)" d="M0 -13.65L4.21 -6.9400001Q4.71 -6.0300002 3.8299999 -6.02L0 -7.1700001L-3.8299999 -6.02Q-4.71 -6.0300002 -4.21 -6.9400001L0 -13.65Z"/>
+<defs>
+<linearGradient id="Cyrene-Pure-ArrowMove-6-29" gradientUnits="userSpaceOnUse" x1="0" y1="-13.65" x2="0" y2="-5.6999998">
+<stop offset="0" stop-color="#FFFDF3"/>
+<stop offset="0.5" stop-color="#FFF0F8"/>
+<stop offset="1" stop-color="#E87FB4"/>
+</linearGradient>
+</defs>
+<path fill="url(#Cyrene-Pure-ArrowMove-6-29)" transform="matrix(-0.543781 0 0 -0.543781 22.6 22.78)" d="M0 -13.65L4.21 -6.9400001Q4.71 -6.0300002 3.8299999 -6.02L0 -7.1700001L-3.8299999 -6.02Q-4.71 -6.0300002 -4.21 -6.9400001L0 -13.65Z"/>
+<path fill="none" stroke="#40283E" stroke-width="1.2264" stroke-linecap="round" stroke-linejoin="round" transform="matrix(-0.543781 0 0 -0.543781 22.6 22.78)" d="M0 -13.65L4.21 -6.9400001Q4.71 -6.0300002 3.8299999 -6.02L0 -7.1700001L-3.8299999 -6.02Q-4.71 -6.0300002 -4.21 -6.9400001L0 -13.65Z"/>
+<clipPath id="Cyrene-Pure-ArrowMove-6-30">
+<path d="M22.6 30.20261L20.310682 26.553841Q20.038792 26.059 20.517319 26.053562L22.6 26.678909L24.682682 26.053562Q25.161209 26.059 24.889318 26.553841L22.6 30.20261Z"/>
+</clipPath>
+<g clip-path="url(#Cyrene-Pure-ArrowMove-6-30)">
+<defs>
+<linearGradient id="Cyrene-Pure-ArrowMove-6-31" gradientUnits="userSpaceOnUse" x1="0" y1="-12.4" x2="3" y2="-6.4000001">
+<stop offset="0" stop-color="#FFF9FF"/>
+<stop offset="0.5" stop-color="#FFCEE4"/>
+<stop offset="1" stop-color="#9460A8"/>
+</linearGradient>
+</defs>
+<path fill="url(#Cyrene-Pure-ArrowMove-6-31)" transform="matrix(-0.543781 0 0 -0.543781 22.6 22.78)" d="M0 -13.1L0.02 -7.1999998L4.21 -6.1799998L0 -13.1Z"/>
+<defs>
+<linearGradient id="Cyrene-Pure-ArrowMove-6-32" gradientUnits="userSpaceOnUse" x1="0" y1="-10" x2="0" y2="-6">
+<stop offset="0" stop-color="#FFFDF3"/>
+<stop offset="1" stop-color="#FFB7D8"/>
+</linearGradient>
+</defs>
+<path fill="url(#Cyrene-Pure-ArrowMove-6-32)" transform="matrix(-0.543781 0 0 -0.543781 22.6 22.78)" d="M0 -12.33L-0.0099999998 -7.1999998L-4.21 -6.25L0 -12.33Z"/>
+<path fill="#FFFCF5" transform="matrix(-0.543781 0 0 -0.543781 22.6 22.78)" d="M0 -12.25L1.35 -8.9099998L0 -8.2299995L-1.35 -8.9099998L0 -12.25Z"/>
+<defs>
+<linearGradient id="Cyrene-Pure-ArrowMove-6-33" gradientUnits="userSpaceOnUse" x1="0" y1="-11.7036" x2="0" y2="-9.9535999">
+<stop offset="0" stop-color="white" stop-opacity="0"/>
+<stop offset="0.38999999" stop-color="white" stop-opacity="0.61176473"/>
+<stop offset="0.56999999" stop-color="white" stop-opacity="0.92941177"/>
+<stop offset="1" stop-color="white" stop-opacity="0"/>
+</linearGradient>
+</defs>
+<path fill="url(#Cyrene-Pure-ArrowMove-6-33)" transform="matrix(-0.543781 0 0 -0.543781 22.6 22.78)" d="M0 -13.65L4.21 -6.9400001Q4.71 -6.0300002 3.8299999 -6.02L0 -7.1700001L-3.8299999 -6.02Q-4.71 -6.0300002 -4.21 -6.9400001L0 -13.65Z"/>
+</g>
+<path fill="none" stroke="#40283E" stroke-width="1.22" stroke-linecap="round" stroke-linejoin="round" transform="matrix(-0.543781 0 0 -0.543781 22.6 22.78)" d="M0 -13.65L4.21 -6.9400001Q4.71 -6.0300002 3.8299999 -6.02L0 -7.1700001L-3.8299999 -6.02Q-4.71 -6.0300002 -4.21 -6.9400001L0 -13.65Z"/>
+<path fill="none" stroke="#5B365A" stroke-width="1.61" stroke-linecap="round" stroke-linejoin="round" transform="matrix(-0.543781 0 0 -0.543781 22.6 22.78)" d="M-1.1799999 -6.1700001L1.1799999 -6.1700001"/>
+<path fill="none" stroke="#FFB7D8" stroke-width="0.79000002" stroke-linecap="round" stroke-linejoin="round" transform="matrix(-0.543781 0 0 -0.543781 22.6 22.78)" d="M-0.76999998 -6.4200001L0.76999998 -6.4200001"/>
+<path fill="none" stroke="#FFEDC7" stroke-width="0.74000001" stroke-linecap="round" stroke-linejoin="round" transform="matrix(-0.543781 0 0 -0.543781 22.6 22.78)" d="M-0.86000001 -5.4000001L0.86000001 -5.4000001"/>
+<path fill="none" stroke="#FFF9FF" stroke-width="0.66000003" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.57254905" transform="matrix(-0.543781 0 0 -0.543781 22.6 22.78)" d="M0 -5.0799999L0 -4.04"/>
+<path fill="none" stroke="#FFF9FF" stroke-width="2.52" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.94901961" transform="matrix(0 -0.543781 0.543781 0 22.6 22.78)" d="M0 -13.65L4.21 -6.9400001Q4.71 -6.0300002 3.8299999 -6.02L0 -7.1700001L-3.8299999 -6.02Q-4.71 -6.0300002 -4.21 -6.9400001L0 -13.65Z"/>
+<path fill="none" stroke="#40283E" stroke-width="1.46" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0 -0.543781 0.543781 0 22.6 22.78)" d="M0 -13.65L4.21 -6.9400001Q4.71 -6.0300002 3.8299999 -6.02L0 -7.1700001L-3.8299999 -6.02Q-4.71 -6.0300002 -4.21 -6.9400001L0 -13.65Z"/>
+<defs>
+<linearGradient id="Cyrene-Pure-ArrowMove-6-34" gradientUnits="userSpaceOnUse" x1="0" y1="-13.65" x2="0" y2="-5.6999998">
+<stop offset="0" stop-color="#FFFDF3"/>
+<stop offset="0.5" stop-color="#FFF0F8"/>
+<stop offset="1" stop-color="#E87FB4"/>
+</linearGradient>
+</defs>
+<path fill="url(#Cyrene-Pure-ArrowMove-6-34)" transform="matrix(0 -0.543781 0.543781 0 22.6 22.78)" d="M0 -13.65L4.21 -6.9400001Q4.71 -6.0300002 3.8299999 -6.02L0 -7.1700001L-3.8299999 -6.02Q-4.71 -6.0300002 -4.21 -6.9400001L0 -13.65Z"/>
+<path fill="none" stroke="#40283E" stroke-width="1.2264" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0 -0.543781 0.543781 0 22.6 22.78)" d="M0 -13.65L4.21 -6.9400001Q4.71 -6.0300002 3.8299999 -6.02L0 -7.1700001L-3.8299999 -6.02Q-4.71 -6.0300002 -4.21 -6.9400001L0 -13.65Z"/>
+<clipPath id="Cyrene-Pure-ArrowMove-6-35">
+<path d="M15.17739 22.780001L18.82616 20.490683Q19.321001 20.218792 19.326439 20.697319L18.701092 22.780001L19.326439 24.862682Q19.321001 25.341209 18.82616 25.069319L15.17739 22.780001Z"/>
+</clipPath>
+<g clip-path="url(#Cyrene-Pure-ArrowMove-6-35)">
+<defs>
+<linearGradient id="Cyrene-Pure-ArrowMove-6-36" gradientUnits="userSpaceOnUse" x1="0" y1="-12.4" x2="3" y2="-6.4000001">
+<stop offset="0" stop-color="#FFF9FF"/>
+<stop offset="0.5" stop-color="#FFCEE4"/>
+<stop offset="1" stop-color="#9460A8"/>
+</linearGradient>
+</defs>
+<path fill="url(#Cyrene-Pure-ArrowMove-6-36)" transform="matrix(0 -0.543781 0.543781 0 22.6 22.78)" d="M0 -13.1L0.02 -7.1999998L4.21 -6.1799998L0 -13.1Z"/>
+<defs>
+<linearGradient id="Cyrene-Pure-ArrowMove-6-37" gradientUnits="userSpaceOnUse" x1="0" y1="-10" x2="0" y2="-6">
+<stop offset="0" stop-color="#FFFDF3"/>
+<stop offset="1" stop-color="#FFB7D8"/>
+</linearGradient>
+</defs>
+<path fill="url(#Cyrene-Pure-ArrowMove-6-37)" transform="matrix(0 -0.543781 0.543781 0 22.6 22.78)" d="M0 -12.33L-0.0099999998 -7.1999998L-4.21 -6.25L0 -12.33Z"/>
+<path fill="#FFFCF5" transform="matrix(0 -0.543781 0.543781 0 22.6 22.78)" d="M0 -12.25L1.35 -8.9099998L0 -8.2299995L-1.35 -8.9099998L0 -12.25Z"/>
+<defs>
+<linearGradient id="Cyrene-Pure-ArrowMove-6-38" gradientUnits="userSpaceOnUse" x1="0" y1="-11.7036" x2="0" y2="-9.9535999">
+<stop offset="0" stop-color="white" stop-opacity="0"/>
+<stop offset="0.38999999" stop-color="white" stop-opacity="0.61176473"/>
+<stop offset="0.56999999" stop-color="white" stop-opacity="0.92941177"/>
+<stop offset="1" stop-color="white" stop-opacity="0"/>
+</linearGradient>
+</defs>
+<path fill="url(#Cyrene-Pure-ArrowMove-6-38)" transform="matrix(0 -0.543781 0.543781 0 22.6 22.78)" d="M0 -13.65L4.21 -6.9400001Q4.71 -6.0300002 3.8299999 -6.02L0 -7.1700001L-3.8299999 -6.02Q-4.71 -6.0300002 -4.21 -6.9400001L0 -13.65Z"/>
+</g>
+<path fill="none" stroke="#40283E" stroke-width="1.22" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0 -0.543781 0.543781 0 22.6 22.78)" d="M0 -13.65L4.21 -6.9400001Q4.71 -6.0300002 3.8299999 -6.02L0 -7.1700001L-3.8299999 -6.02Q-4.71 -6.0300002 -4.21 -6.9400001L0 -13.65Z"/>
+<path fill="none" stroke="#5B365A" stroke-width="1.61" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0 -0.543781 0.543781 0 22.6 22.78)" d="M-1.1799999 -6.1700001L1.1799999 -6.1700001"/>
+<path fill="none" stroke="#FFB7D8" stroke-width="0.79000002" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0 -0.543781 0.543781 0 22.6 22.78)" d="M-0.76999998 -6.4200001L0.76999998 -6.4200001"/>
+<path fill="none" stroke="#FFEDC7" stroke-width="0.74000001" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0 -0.543781 0.543781 0 22.6 22.78)" d="M-0.86000001 -5.4000001L0.86000001 -5.4000001"/>
+<path fill="none" stroke="#FFF9FF" stroke-width="0.66000003" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.57254905" transform="matrix(0 -0.543781 0.543781 0 22.6 22.78)" d="M0 -5.0799999L0 -4.04"/>
+<path fill="none" stroke="#40283E" stroke-width="0.86000001" stroke-linecap="round" stroke-linejoin="round" transform="matrix(1.62047 0 0 1.62047 22.6 22.78)" d="M-0.12 -1L0.12 -1L1 -0.12L1 0.12L0.12 1L-0.12 1L-1 0.12L-1 -0.12L-0.12 -1Z"/>
+<path fill="none" stroke="#FFE3B0" stroke-width="0.44999999" stroke-linecap="round" stroke-linejoin="round" transform="matrix(1.62047 0 0 1.62047 22.6 22.78)" d="M-0.12 -1L0.12 -1L1 -0.12L1 0.12L0.12 1L-0.12 1L-1 0.12L-1 -0.12L-0.12 -1Z"/>
+<path fill="none" stroke="#5B365A" stroke-width="0.16" stroke-linecap="round" stroke-linejoin="round" transform="matrix(1.62047 0 0 1.62047 22.6 22.78)" d="M-0.12 -1L0.12 -1L1 -0.12L1 0.12L0.12 1L-0.12 1L-1 0.12L-1 -0.12L-0.12 -1Z"/>
+<path fill="#A451D4" transform="matrix(1.62047 0 0 1.62047 22.6 22.78)" d="M-0.12 -1L0.12 -1L1 -0.12L1 0.12L0.12 1L-0.12 1L-1 0.12L-1 -0.12L-0.12 -1Z"/>
+<path fill="#B273DD" transform="matrix(1.62047 0 0 1.62047 22.6 22.78)" d="M-0.12 -1L0.12 -1L0.063600004 -0.52999997L-0.063600004 -0.52999997L-0.12 -1Z"/>
+<path fill="#E8BAF9" transform="matrix(1.62047 0 0 1.62047 22.6 22.78)" d="M0.12 -1L1 -0.12L0.52999997 -0.063600004L0.063600004 -0.52999997L0.12 -1Z"/>
+<path fill="#4F2571" transform="matrix(1.62047 0 0 1.62047 22.6 22.78)" d="M1 -0.12L1 0.12L0.52999997 0.063600004L0.52999997 -0.063600004L1 -0.12Z"/>
+<path fill="#A451D4" transform="matrix(1.62047 0 0 1.62047 22.6 22.78)" d="M1 0.12L0.12 1L0.063600004 0.52999997L0.52999997 0.063600004L1 0.12Z"/>
+<path fill="#B273DD" transform="matrix(1.62047 0 0 1.62047 22.6 22.78)" d="M0.12 1L-0.12 1L-0.063600004 0.52999997L0.063600004 0.52999997L0.12 1Z"/>
+<path fill="#E8BAF9" transform="matrix(1.62047 0 0 1.62047 22.6 22.78)" d="M-0.12 1L-1 0.12L-0.52999997 0.063600004L-0.063600004 0.52999997L-0.12 1Z"/>
+<path fill="#4F2571" transform="matrix(1.62047 0 0 1.62047 22.6 22.78)" d="M-1 0.12L-1 -0.12L-0.52999997 -0.063600004L-0.52999997 0.063600004L-1 0.12Z"/>
+<path fill="#A451D4" transform="matrix(1.62047 0 0 1.62047 22.6 22.78)" d="M-1 -0.12L-0.12 -1L-0.063600004 -0.52999997L-0.52999997 -0.063600004L-1 -0.12Z"/>
+<defs>
+<radialGradient id="Cyrene-Pure-ArrowMove-6-39" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="0.69999999">
+<stop offset="0" stop-color="#C784F5"/>
+<stop offset="0.5" stop-color="#D68AE9"/>
+<stop offset="1" stop-color="#6D3394"/>
+</radialGradient>
+</defs>
+<path fill="url(#Cyrene-Pure-ArrowMove-6-39)" transform="matrix(1.62047 0 0 1.62047 22.6 22.78)" d="M-0.063600004 -0.52999997L0.063600004 -0.52999997L0.52999997 -0.063600004L0.52999997 0.063600004L0.063600004 0.52999997L-0.063600004 0.52999997L-0.52999997 0.063600004L-0.52999997 -0.063600004L-0.063600004 -0.52999997Z"/>
+<path fill="none" stroke="#FFE2F8" stroke-width="0.066" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.5529412" transform="matrix(1.62047 0 0 1.62047 22.6 22.78)" d="M-0.12 -1L0.12 -1L1 -0.12L1 0.12L0.12 1L-0.12 1L-1 0.12L-1 -0.12L-0.12 -1Z"/>
+<defs>
+<radialGradient id="Cyrene-Pure-ArrowMove-6-40" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1.25">
+<stop offset="0" stop-color="white" stop-opacity="0.89019608"/>
+<stop offset="1" stop-color="white" stop-opacity="0"/>
+</radialGradient>
+</defs>
+<path fill="url(#Cyrene-Pure-ArrowMove-6-40)" transform="matrix(0.392233 0.392233 -0.392233 0.392233 22.1463 22.148)" d="M1.25 0Q1.2500001 0.061408564 1.243981 0.12252143Q1.2379619 0.1836343 1.2259816 0.2438629Q1.2140014 0.30409151 1.1961755 0.36285585Q1.1783495 0.42162019 1.1548494 0.47835428Q1.1313494 0.53508842 1.1024016 0.58924592Q1.0734539 0.64340341 1.039337 0.69446278Q1.0052203 0.74552214 0.96626318 0.79299164Q0.92730594 0.84046108 0.88388348 0.88388348Q0.84046108 0.92730594 0.79299164 0.96626306Q0.74552214 1.0052202 0.69446278 1.0393369Q0.64340341 1.0734538 0.58924592 1.1024016Q0.53508842 1.1313493 0.47835428 1.1548493Q0.42162019 1.1783495 0.36285585 1.1961755Q0.30409151 1.2140014 0.2438629 1.2259815Q0.1836343 1.2379618 0.12252143 1.243981Q0.061408564 1.25 0 1.25Q-0.061408564 1.25 -0.12252143 1.243981Q-0.1836343 1.2379619 -0.2438629 1.2259816Q-0.30409151 1.2140014 -0.36285585 1.1961755Q-0.42162019 1.1783495 -0.47835428 1.1548494Q-0.53508842 1.1313494 -0.58924592 1.1024016Q-0.64340341 1.0734539 -0.69446278 1.039337Q-0.74552214 1.0052203 -0.79299164 0.96626318Q-0.84046108 0.92730594 -0.88388348 0.88388348Q-0.92730594 0.84046108 -0.96626306 0.79299164Q-1.0052202 0.74552214 -1.0393369 0.69446278Q-1.0734538 0.64340341 -1.1024016 0.58924592Q-1.1313493 0.53508842 -1.1548493 0.47835428Q-1.1783495 0.42162019 -1.1961755 0.36285585Q-1.2140014 0.30409151 -1.2259815 0.2438629Q-1.2379618 0.1836343 -1.243981 0.12252143Q-1.2500001 0.061408564 -1.25 0Q-1.2500001 -0.061408564 -1.243981 -0.12252143Q-1.2379619 -0.1836343 -1.2259816 -0.2438629Q-1.2140014 -0.30409151 -1.1961755 -0.36285585Q-1.1783495 -0.42162019 -1.1548494 -0.47835428Q-1.1313494 -0.53508842 -1.1024016 -0.58924592Q-1.0734539 -0.64340341 -1.039337 -0.69446278Q-1.0052203 -0.74552214 -0.96626318 -0.79299164Q-0.92730594 -0.84046108 -0.88388348 -0.88388348Q-0.84046108 -0.92730594 -0.79299164 -0.96626306Q-0.74552214 -1.0052202 -0.69446278 -1.0393369Q-0.64340341 -1.0734538 -0.58924592 -1.1024016Q-0.53508842 -1.1313493 -0.47835428 -1.1548493Q-0.42162019 -1.1783495 -0.36285585 -1.1961755Q-0.30409151 -1.2140014 -0.2438629 -1.2259815Q-0.1836343 -1.2379618 -0.12252143 -1.243981Q-0.061408564 -1.25 0 -1.25Q0.061408564 -1.25 0.12252143 -1.243981Q0.1836343 -1.2379619 0.2438629 -1.2259816Q0.30409151 -1.2140014 0.36285585 -1.1961755Q0.42162019 -1.1783495 0.47835428 -1.1548494Q0.53508842 -1.1313494 0.58924592 -1.1024016Q0.64340341 -1.0734539 0.69446278 -1.039337Q0.74552214 -1.0052203 0.79299164 -0.96626318Q0.84046108 -0.92730594 0.88388348 -0.88388348Q0.92730594 -0.84046108 0.96626306 -0.79299164Q1.0052202 -0.74552214 1.0393369 -0.69446278Q1.0734538 -0.64340341 1.1024016 -0.58924592Q1.1313493 -0.53508842 1.1548493 -0.47835428Q1.1783495 -0.42162019 1.1961755 -0.36285585Q1.2140014 -0.30409151 1.2259815 -0.2438629Q1.2379618 -0.1836343 1.243981 -0.12252143Q1.2500001 -0.061408564 1.25 0Z"/>
+<path fill="white" fill-opacity="0.98823529" transform="matrix(0.392233 0.392233 -0.392233 0.392233 22.1463 22.148)" d="M0 -1Q0.1118 -0.1118 0.80000001 0Q0.1118 0.1118 0 1Q-0.1118 0.1118 -0.80000001 0Q-0.1118 -0.1118 0 -1Z"/>
+<defs>
+<radialGradient id="Cyrene-Pure-ArrowMove-6-41" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1.25">
+<stop offset="0" stop-color="white" stop-opacity="0.89019608"/>
+<stop offset="1" stop-color="white" stop-opacity="0"/>
+</radialGradient>
+</defs>
+<path fill="url(#Cyrene-Pure-ArrowMove-6-41)" transform="matrix(-0.392233 -0.392233 0.392233 -0.392233 23.0537 23.412)" d="M1.25 0Q1.2500001 0.061408564 1.243981 0.12252143Q1.2379619 0.1836343 1.2259816 0.2438629Q1.2140014 0.30409151 1.1961755 0.36285585Q1.1783495 0.42162019 1.1548494 0.47835428Q1.1313494 0.53508842 1.1024016 0.58924592Q1.0734539 0.64340341 1.039337 0.69446278Q1.0052203 0.74552214 0.96626318 0.79299164Q0.92730594 0.84046108 0.88388348 0.88388348Q0.84046108 0.92730594 0.79299164 0.96626306Q0.74552214 1.0052202 0.69446278 1.0393369Q0.64340341 1.0734538 0.58924592 1.1024016Q0.53508842 1.1313493 0.47835428 1.1548493Q0.42162019 1.1783495 0.36285585 1.1961755Q0.30409151 1.2140014 0.2438629 1.2259815Q0.1836343 1.2379618 0.12252143 1.243981Q0.061408564 1.25 0 1.25Q-0.061408564 1.25 -0.12252143 1.243981Q-0.1836343 1.2379619 -0.2438629 1.2259816Q-0.30409151 1.2140014 -0.36285585 1.1961755Q-0.42162019 1.1783495 -0.47835428 1.1548494Q-0.53508842 1.1313494 -0.58924592 1.1024016Q-0.64340341 1.0734539 -0.69446278 1.039337Q-0.74552214 1.0052203 -0.79299164 0.96626318Q-0.84046108 0.92730594 -0.88388348 0.88388348Q-0.92730594 0.84046108 -0.96626306 0.79299164Q-1.0052202 0.74552214 -1.0393369 0.69446278Q-1.0734538 0.64340341 -1.1024016 0.58924592Q-1.1313493 0.53508842 -1.1548493 0.47835428Q-1.1783495 0.42162019 -1.1961755 0.36285585Q-1.2140014 0.30409151 -1.2259815 0.2438629Q-1.2379618 0.1836343 -1.243981 0.12252143Q-1.2500001 0.061408564 -1.25 0Q-1.2500001 -0.061408564 -1.243981 -0.12252143Q-1.2379619 -0.1836343 -1.2259816 -0.2438629Q-1.2140014 -0.30409151 -1.1961755 -0.36285585Q-1.1783495 -0.42162019 -1.1548494 -0.47835428Q-1.1313494 -0.53508842 -1.1024016 -0.58924592Q-1.0734539 -0.64340341 -1.039337 -0.69446278Q-1.0052203 -0.74552214 -0.96626318 -0.79299164Q-0.92730594 -0.84046108 -0.88388348 -0.88388348Q-0.84046108 -0.92730594 -0.79299164 -0.96626306Q-0.74552214 -1.0052202 -0.69446278 -1.0393369Q-0.64340341 -1.0734538 -0.58924592 -1.1024016Q-0.53508842 -1.1313493 -0.47835428 -1.1548493Q-0.42162019 -1.1783495 -0.36285585 -1.1961755Q-0.30409151 -1.2140014 -0.2438629 -1.2259815Q-0.1836343 -1.2379618 -0.12252143 -1.243981Q-0.061408564 -1.25 0 -1.25Q0.061408564 -1.25 0.12252143 -1.243981Q0.1836343 -1.2379619 0.2438629 -1.2259816Q0.30409151 -1.2140014 0.36285585 -1.1961755Q0.42162019 -1.1783495 0.47835428 -1.1548494Q0.53508842 -1.1313494 0.58924592 -1.1024016Q0.64340341 -1.0734539 0.69446278 -1.039337Q0.74552214 -1.0052203 0.79299164 -0.96626318Q0.84046108 -0.92730594 0.88388348 -0.88388348Q0.92730594 -0.84046108 0.96626306 -0.79299164Q1.0052202 -0.74552214 1.0393369 -0.69446278Q1.0734538 -0.64340341 1.1024016 -0.58924592Q1.1313493 -0.53508842 1.1548493 -0.47835428Q1.1783495 -0.42162019 1.1961755 -0.36285585Q1.2140014 -0.30409151 1.2259815 -0.2438629Q1.2379618 -0.1836343 1.243981 -0.12252143Q1.2500001 -0.061408564 1.25 0Z"/>
+<path fill="white" fill-opacity="0.98823529" transform="matrix(-0.392233 -0.392233 0.392233 -0.392233 23.0537 23.412)" d="M0 -1Q0.1118 -0.1118 0.80000001 0Q0.1118 0.1118 0 1Q-0.1118 0.1118 -0.80000001 0Q-0.1118 -0.1118 0 -1Z"/>
+</svg>

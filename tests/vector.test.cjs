@@ -9,6 +9,7 @@ const {vector}=require('../scripts/svg.cjs');
 const {produce}=require('../scripts/build.cjs');
 const {readani,readcur}=require('../src/formats.cjs');
 const {svgFiles}=require('../scripts/package.cjs');
+const {extraRoles,extraPalettes}=require('../src/extra-catalog.cjs');
 
 test('the public catalog and SVG archive contain only the five vector sets',()=>{
  assert.deepEqual(publicThemes.map(t=>t.slot),['01','02','04','05','08']);
@@ -22,8 +23,12 @@ test('the public catalog and SVG archive contain only the five vector sets',()=>
   assert.throws(()=>vector(t.id,'Arrow'));
  }
  const entries=svgFiles();
- assert.equal(entries.size,96);
- assert.deepEqual(fs.readdirSync(path.join(root,'svg')).sort(),publicThemes.map(t=>t.folder));
+ assert.equal(entries.size,372);
+ assert.deepEqual(fs.readdirSync(path.join(root,'svg')).sort(),[...publicThemes.map(t=>t.folder),'Extras']);
+ assert.deepEqual(fs.readdirSync(path.join(root,'svg','Extras')).sort(),['Frost','Jade','Rose']);
+ for(const {id} of extraPalettes){
+  assert.deepEqual(fs.readdirSync(path.join(root,'svg','Extras',id)).sort(),extraRoles.map(r=>r+'.svg').sort());
+ }
  for(const t of publicThemes){
   assert.deepEqual(fs.readdirSync(path.join(root,'svg',t.folder)).sort(),roles.map(r=>r+'.svg').sort());
  }
@@ -31,7 +36,8 @@ test('the public catalog and SVG archive contain only the five vector sets',()=>
 
 test('SVG paint and clipping match a direct drawing, with stable per-icon IDs',async()=>{
  const w=192;
- for(const {id} of [...publicThemes].reverse())for(const r of roles){
+ const sets=[...publicThemes.map(t=>[t.id,roles]),...extraPalettes.map(p=>[p.theme,extraRoles])];
+ for(const [id,list] of sets.reverse())for(const r of list){
   const svg=vector(id,r);
   assert.doesNotMatch(svg,/<(?:image|script|foreignObject|text)\b|data:|href=|@import|\bon[a-z]+=/i);
   assert.match(svg,/viewBox="0 0 32 32"/);

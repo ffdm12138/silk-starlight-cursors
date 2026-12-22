@@ -87,14 +87,11 @@ body.rose #pad[data-bg=day] .aim,body.rose #pad[data-bg=split] .aim.right{color:
 @keyframes pulse{0%{scale:.4;opacity:1}100%{scale:5;opacity:0}}
 .padfoot{padding:12px 19px;display:flex;justify-content:space-between;gap:12px;color:var(--muted);font-size:13px}
 #result{color:var(--tone);font-variant-numeric:tabular-nums}
-.subhead{display:flex;align-items:center;gap:13px;margin:25px 0 14px 1px}
-.subhead span{font-size:14px;letter-spacing:.13em;color:var(--air)}
-.subhead:after{content:"";background:var(--line);height:1px;flex:1}
 #roles{display:grid;grid-template-columns:repeat(19,minmax(0,1fr));gap:5px}
 #roles button{min-width:0;padding:10px 0 9px;border:1px solid transparent;border-radius:10px;display:flex;align-items:center;flex-direction:column;gap:8px;color:var(--muted);font-size:13px}
 #roles button[aria-pressed=true]{color:var(--tone);border-color:rgba(var(--t),.44)}
 #roles canvas{width:min(48px,100%);height:auto;aspect-ratio:1;display:block}
-#roles button:nth-last-child(-n+2){color:var(--tone);background:rgba(var(--t),.04)}
+#roles button.lensTool{color:var(--tone);background:rgba(var(--t),.04)}
 #roles button[aria-pressed=true]{background:rgba(var(--t),.10)}
 #pointer,#hero,#closeup,#roles canvas{-webkit-user-drag:none;user-select:none;pointer-events:none}
 #pad{-webkit-touch-callout:none}
@@ -108,7 +105,7 @@ footer b{font-weight:500;color:var(--ink)}
 @media(max-width:1140px){.modes{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}.modes button{justify-content:flex-start;padding:10px 16px;gap:16px}.modes button small{font-size:12px}}
 @media(max-width:1130px){.modes button{gap:7px;padding:10px 7px}.modes button img{width:37px;height:37px}.modes button strong{font-size:14px}.bar{gap:10px;padding:13px 14px}.stage-controls{gap:8px}.switch button{padding:5px 9px}#roles{grid-template-columns:repeat(10,minmax(0,1fr))}.inspect{padding:18px}}
 @media(max-width:960px){.modes{display:grid;grid-template-columns:repeat(4,1fr)}.modes button{gap:14px;padding-left:16px}.modes button img{width:42px;height:42px}.info span:first-child{display:none}.info span+span{border:0;padding-left:0}.layout{grid-template-columns:35% 1fr}.switch button{padding:5px 7px}.padfoot{flex-wrap:wrap;gap:2px}.bar{justify-content:space-between}#roles{grid-template-columns:repeat(10,minmax(0,1fr))}}
-@media(max-width:720px){main{width:min(94vw,560px);padding:17px 0}header{margin-bottom:16px}.brand{gap:11px}h1{font-size:24px}.sigil{width:37px}.smallcaps{font-size:11px}.info{font-size:12px;gap:0}.modes{margin-bottom:14px;gap:6px}.modes button{gap:5px;padding:7px 1px;justify-content:center;flex-direction:column;text-align:center}.modes button img{width:32px;height:32px}.modes button strong{font-size:13px}.modes button small{font-size:11px}.modes button em{font-size:11px;margin-right:3px}.layout{display:flex;flex-direction:column;gap:12px}.inspect{display:grid;grid-template-columns:118px 1fr;grid-template-rows:auto auto auto;column-gap:15px;padding:12px 16px}.lens{grid-column:1;grid-row:1/4;min-height:117px}.line{grid-column:2}h2{font-size:20px}#hero{width:100px;height:100px}.lens:before{width:103px;height:103px}.lens:after,.lens .star{display:none}.caption{margin:0 0 7px 0;gap:7px}.playbar{padding-top:7px;gap:10px}.caption,.playbar span,#hot,.tag{font-size:12px}.space{min-height:316px}.bar{gap:8px;padding:11px 12px}.switch button{padding:5px 9px}#pad{min-height:196px}.padfoot{font-size:12px;padding:10px 12px}#roles{grid-template-columns:repeat(5,minmax(0,1fr));gap:3px}#roles button{padding:7px 0}#roles canvas{width:32px;height:32px}.subhead{margin:14px 0 8px}.info span:last-child{max-width:85px;text-align:right}footer{font-size:12px;gap:8px;line-height:1.8}}
+@media(max-width:720px){main{width:min(94vw,560px);padding:17px 0}header{margin-bottom:16px}.brand{gap:11px}h1{font-size:24px}.sigil{width:37px}.smallcaps{font-size:11px}.info{font-size:12px;gap:0}.modes{margin-bottom:14px;gap:6px}.modes button{gap:5px;padding:7px 1px;justify-content:center;flex-direction:column;text-align:center}.modes button img{width:32px;height:32px}.modes button strong{font-size:13px}.modes button small{font-size:11px}.modes button em{font-size:11px;margin-right:3px}.layout{display:flex;flex-direction:column;gap:12px}.inspect{display:grid;grid-template-columns:118px 1fr;grid-template-rows:auto auto auto;column-gap:15px;padding:12px 16px}.lens{grid-column:1;grid-row:1/4;min-height:117px}.line{grid-column:2}h2{font-size:20px}#hero{width:100px;height:100px}.lens:before{width:103px;height:103px}.lens:after,.lens .star{display:none}.caption{margin:0 0 7px 0;gap:7px}.playbar{padding-top:7px;gap:10px}.caption,.playbar span,#hot,.tag{font-size:12px}.space{min-height:316px}.bar{gap:8px;padding:11px 12px}.switch button{padding:5px 9px}#pad{min-height:196px}.padfoot{font-size:12px;padding:10px 12px}#roles{grid-template-columns:repeat(5,minmax(0,1fr));gap:3px}#roles button{padding:7px 0}#roles canvas{width:32px;height:32px}.info span:last-child{max-width:85px;text-align:right}footer{font-size:12px;gap:8px;line-height:1.8}}
 @media(max-width:425px){.modes button{flex-direction:column;text-align:center}.inspect{grid-template-columns:94px 1fr;column-gap:10px;padding:11px}.lens:before{width:91px;height:91px}#hero{width:86px;height:86px}.caption{font-size:11px}.tag{display:none}.padfoot{min-height:53px}.stage-controls{width:100%;justify-content:space-between}.bar{justify-content:center}#roles{grid-template-columns:repeat(5,1fr)}#counter{font-size:11px}.info span:last-child{max-width:60px}.switch button{font-size:12px}.brand{gap:9px}#point{font-size:12px}}
 .brand,.switch button,#point,.info span{white-space:nowrap}
 @media(max-width:720px){.info span:nth-child(3){display:none}.info{font-size:11px}.smallcaps{font-size:10px}.stage-controls{gap:6px}}
@@ -160,6 +157,30 @@ body.count-5 .modes button small{font-size:13px}
 #pointer,.native canvas{position:fixed;left:0;top:0;transform-origin:0 0;will-change:transform;pointer-events:none}
 #scale{color:var(--muted)}
 @media(max-width:520px){#scale{display:block}}
+#categories{display:flex;align-items:center;gap:14px;margin:23px 0 14px}
+#groups{display:flex;align-items:center;flex:1;gap:4px;flex-wrap:wrap}
+#groups button{font-size:14px;padding:7px 12px;border-radius:8px;color:var(--muted);white-space:nowrap}
+#groups button[aria-pressed=true]{color:var(--tone);box-shadow:inset 0 0 0 1px rgba(var(--t),.22)}
+#groups small{font:12px "Segoe UI",sans-serif;margin-left:6px;opacity:.78}
+#search{width:178px;background:transparent;border:1px solid var(--line);border-radius:8px;font-size:13px;padding:7px 11px;color:var(--air);min-width:0}
+#search::placeholder{color:var(--muted)}
+#roles button[hidden],#empty[hidden],#install[hidden]{display:none}
+#roles span{text-align:center;font-size:12px;line-height:1.45;overflow-wrap:anywhere}
+#empty{color:var(--muted);padding:20px 0}
+#downloads{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+#downloads button{border:1px solid var(--line);padding:6px 10px;color:var(--tone);border-radius:8px;white-space:nowrap}
+#downloads button:disabled{opacity:.48}
+#location{color:var(--muted);font:13px/1.55 "Segoe UI","Microsoft YaHei",sans-serif;word-break:break-word}
+#saveStatus{color:var(--gold)}
+#file{letter-spacing:.015em;overflow-wrap:anywhere;text-align:right}
+#title{white-space:normal;letter-spacing:.045em;text-wrap:balance}
+footer{justify-content:flex-start;column-gap:18px;row-gap:10px;margin-top:18px}
+#scheme-note{flex:1 1 350px}
+#install,#location{flex-basis:100%}
+@media(max-width:1120px){#groups button{font-size:13px;padding:6px 8px}#categories{align-items:flex-start;gap:8px}}
+@media(max-width:960px){#groups{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}#groups button{padding:6px 3px}#categories{align-items:center}#search{width:156px}}
+@media(max-width:650px){#categories{display:block;margin:13px 0 9px}#groups{gap:2px}#groups button{font-size:12px}#groups small{margin-left:4px;font-size:11px}#search{width:100%;margin-top:8px}#roles span{font-size:11px}#title{font-size:17px}#downloads{gap:7px}#location{font-size:12px}}
+@media(max-width:379px){#groups small{display:none}#downloads button{padding:5px 7px}}
 </style>
 </head>
 <body>
@@ -178,7 +199,7 @@ body.count-5 .modes button small{font-size:13px}
  <section class="inspect" aria-label="查看动画">
   <div class="line"><h2 id="title">正常选择</h2><span class="tag" id="file">Arrow.ani</span></div>
   <div class="lens"><i class="star">✦</i><i class="star s">✦</i><button id="zoom" type="button" aria-label="放大并比较各档实际尺寸" title="放大并比较各档实际尺寸"><canvas width="320" height="320" id="hero"></canvas></button></div>
-  <div class="caption"><span>点击放大对照</span><span id="hot"></span></div>
+  <div class="caption"><span>放大示意 · 点开对照</span><span id="hot"></span></div>
   <div class="playbar">
    <button type="button" id="toggle" aria-label="暂停动画" title="暂停动画"></button>
    <input type="range" id="seek" min="1" max="120" step="1" value="1" aria-label="拖动查看第 1 到 120 帧">
@@ -201,9 +222,17 @@ body.count-5 .modes button small{font-size:13px}
   <div class="padfoot"><span>点圆心检查落点　<span id="scale"></span></span><span id="result" aria-live="polite">仅在试用区生效</span></div>
  </section>
 </div>
-<div class="subhead"><span>切换状态　·　17 种系统指针和 2 枚放大镜</span></div>
-<div id="roles" role="group" aria-label="17 种系统指针和放大、缩小"></div>
-<footer><span id="scheme-note"></span><span>%%INSTALL%%</span></footer>
+<div id="categories">
+ <div id="groups" role="group" aria-label="指针用途"></div>
+ <input type="search" id="search" aria-label="搜索全部 111 种指针" placeholder="搜 111 种 · 准星、PPT…" autocomplete="off" spellcheck="false">
+</div>
+<div id="roles" role="group" aria-label="选择要试用的指针"></div>
+<div id="empty" role="status" hidden>没有匹配的指针。试试“准星”、“文字”或文件名。</div>
+<footer>
+ <span id="scheme-note"></span>
+ <div id="downloads"><span>保存当前指针</span><button type="button" id="ani" disabled>动态 .ani</button><button type="button" id="cur" disabled>静态 .cur</button><span id="saveStatus" role="status"></span></div>
+ <span id="location"></span><span id="install">%%INSTALL%%</span>
+</footer>
 </main>
 <dialog id="compare" aria-labelledby="compareTitle">
  <header><h2 id="compareTitle">尺寸对照</h2><button type="button" id="closeView" aria-label="关闭对照">×</button></header>

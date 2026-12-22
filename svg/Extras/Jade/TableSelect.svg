@@ -1,0 +1,264 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 32 32" data-hotspot="10.26 10.26" data-frame="6">
+<title>Firefly-Pure / TableSelect · 选择整表</title>
+<path fill="none" stroke="#F6FFFF" stroke-width="3.1900001" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.93725491" transform="matrix(0.945 0 0 0.945 18.35 18.71)" d="M-10.55 -9.5200005L10.55 -9.5200005L10.55 9.5200005L-10.55 9.5200005L-10.55 -9.5200005Z"/>
+<path fill="none" stroke="#102E37" stroke-width="1.91" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0.945 0 0 0.945 18.35 18.71)" d="M-10.55 -9.5200005L10.55 -9.5200005L10.55 9.5200005L-10.55 9.5200005L-10.55 -9.5200005Z"/>
+<defs>
+<linearGradient id="Firefly-Pure-TableSelect-6-0" gradientUnits="userSpaceOnUse" x1="-4" y1="-10" x2="4" y2="10">
+<stop offset="0" stop-color="#FFFDF3"/>
+<stop offset="0.25" stop-color="#DCFFF9"/>
+<stop offset="0.5" stop-color="#B6F9EC"/>
+<stop offset="0.75" stop-color="#59F6D5"/>
+<stop offset="1" stop-color="#107F79"/>
+</linearGradient>
+</defs>
+<path fill="url(#Firefly-Pure-TableSelect-6-0)" transform="matrix(0.945 0 0 0.945 18.35 18.71)" d="M-10.55 -9.5200005L10.55 -9.5200005L10.55 9.5200005L-10.55 9.5200005L-10.55 -9.5200005Z"/>
+<path fill="none" stroke="#102E37" stroke-width="1.6044" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0.945 0 0 0.945 18.35 18.71)" d="M-10.55 -9.5200005L10.55 -9.5200005L10.55 9.5200005L-10.55 9.5200005L-10.55 -9.5200005Z"/>
+<clipPath id="Firefly-Pure-TableSelect-6-1">
+<rect x="8.38025" y="9.7135983" width="19.939503" height="17.992802"/>
+</clipPath>
+<g clip-path="url(#Firefly-Pure-TableSelect-6-1)">
+<defs>
+<linearGradient id="Firefly-Pure-TableSelect-6-2" gradientUnits="userSpaceOnUse" x1="0" y1="-9.2159996" x2="0" y2="-4.2160001">
+<stop offset="0" stop-color="white" stop-opacity="0"/>
+<stop offset="0.38999999" stop-color="white" stop-opacity="0.3764706"/>
+<stop offset="0.56999999" stop-color="white" stop-opacity="0.57254905"/>
+<stop offset="1" stop-color="white" stop-opacity="0"/>
+</linearGradient>
+</defs>
+<path fill="url(#Firefly-Pure-TableSelect-6-2)" transform="matrix(0.945 0 0 0.945 18.35 18.71)" d="M-10.55 -9.5200005L10.55 -9.5200005L10.55 9.5200005L-10.55 9.5200005L-10.55 -9.5200005Z"/>
+</g>
+<path fill="none" stroke="#102E37" stroke-width="1.5662" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0.945 0 0 0.945 18.35 18.71)" d="M-10.55 -9.5200005L10.55 -9.5200005L10.55 9.5200005L-10.55 9.5200005L-10.55 -9.5200005Z"/>
+<path fill="none" stroke="#102E37" stroke-width="1.37" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0.945 0 0 0.945 18.35 18.71)" d="M-10.55 -3.1300001L10.55 -3.1300001M-10.55 3.1300001L10.55 3.1300001M-3.51 -9.5200005L-3.51 9.5200005M3.51 -9.5200005L3.51 9.5200005"/>
+<path fill="none" stroke="#FFFDF3" stroke-width="0.88" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0.945 0 0 0.945 18.35 18.71)" d="M-9.1599998 -7.8299999L-5.3099999 -7.8299999"/>
+<path fill="none" stroke="#F6FFFF" stroke-width="5.1900001" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.93725491" transform="matrix(0.595 0 0 0.595 10.26 10.26)" d="M0 -8L0 8M-8 0L8 0"/>
+<path fill="none" stroke="#102E37" stroke-width="4.0500002" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0.595 0 0 0.595 10.26 10.26)" d="M0 -8L0 8M-8 0L8 0"/>
+<defs>
+<radialGradient id="Firefly-Pure-TableSelect-6-3" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="9">
+<stop offset="0" stop-color="#126660"/>
+<stop offset="0.5" stop-color="#65FFE0"/>
+<stop offset="1" stop-color="#F1FFFD"/>
+</radialGradient>
+</defs>
+<path fill="none" stroke="url(#Firefly-Pure-TableSelect-6-3)" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0.595 0 0 0.595 10.26 10.26)" d="M0 -8L0 8M-8 0L8 0"/>
+<path fill="none" stroke="#F6FFFF" stroke-width="2.52" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.93725491" transform="matrix(0.595 0 0 0.595 10.26 10.26)" d="M0 -13.65L4.21 -6.9400001Q4.71 -6.0300002 3.8299999 -6.02L0 -7.1700001L-3.8299999 -6.02Q-4.71 -6.0300002 -4.21 -6.9400001L0 -13.65Z"/>
+<path fill="none" stroke="#102E37" stroke-width="1.46" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0.595 0 0 0.595 10.26 10.26)" d="M0 -13.65L4.21 -6.9400001Q4.71 -6.0300002 3.8299999 -6.02L0 -7.1700001L-3.8299999 -6.02Q-4.71 -6.0300002 -4.21 -6.9400001L0 -13.65Z"/>
+<defs>
+<linearGradient id="Firefly-Pure-TableSelect-6-4" gradientUnits="userSpaceOnUse" x1="0" y1="-13.65" x2="0" y2="-5.6999998">
+<stop offset="0" stop-color="#FFFDF3"/>
+<stop offset="0.5" stop-color="#DCFFF9"/>
+<stop offset="1" stop-color="#16C799"/>
+</linearGradient>
+</defs>
+<path fill="url(#Firefly-Pure-TableSelect-6-4)" transform="matrix(0.595 0 0 0.595 10.26 10.26)" d="M0 -13.65L4.21 -6.9400001Q4.71 -6.0300002 3.8299999 -6.02L0 -7.1700001L-3.8299999 -6.02Q-4.71 -6.0300002 -4.21 -6.9400001L0 -13.65Z"/>
+<path fill="none" stroke="#102E37" stroke-width="1.2264" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0.595 0 0 0.595 10.26 10.26)" d="M0 -13.65L4.21 -6.9400001Q4.71 -6.0300002 3.8299999 -6.02L0 -7.1700001L-3.8299999 -6.02Q-4.71 -6.0300002 -4.21 -6.9400001L0 -13.65Z"/>
+<clipPath id="Firefly-Pure-TableSelect-6-5">
+<path d="M10.26 2.1382504L12.76495 6.1307001Q13.06245 6.6721497 12.538851 6.6781001L10.26 5.9938498L7.9811502 6.6781001Q7.45755 6.6721497 7.7550502 6.1307001L10.26 2.1382504Z"/>
+</clipPath>
+<g clip-path="url(#Firefly-Pure-TableSelect-6-5)">
+<defs>
+<linearGradient id="Firefly-Pure-TableSelect-6-6" gradientUnits="userSpaceOnUse" x1="0" y1="-12.4" x2="3" y2="-6.4000001">
+<stop offset="0" stop-color="#F1FFFD"/>
+<stop offset="0.5" stop-color="#B6F9EC"/>
+<stop offset="1" stop-color="#107F79"/>
+</linearGradient>
+</defs>
+<path fill="url(#Firefly-Pure-TableSelect-6-6)" transform="matrix(0.595 0 0 0.595 10.26 10.26)" d="M0 -13.1L0.02 -7.1999998L4.21 -6.1799998L0 -13.1Z"/>
+<defs>
+<linearGradient id="Firefly-Pure-TableSelect-6-7" gradientUnits="userSpaceOnUse" x1="0" y1="-10" x2="0" y2="-6">
+<stop offset="0" stop-color="#FFFDF3"/>
+<stop offset="1" stop-color="#65FFE0"/>
+</linearGradient>
+</defs>
+<path fill="url(#Firefly-Pure-TableSelect-6-7)" transform="matrix(0.595 0 0 0.595 10.26 10.26)" d="M0 -12.33L-0.0099999998 -7.1999998L-4.21 -6.25L0 -12.33Z"/>
+<path fill="#FDFDF5" transform="matrix(0.595 0 0 0.595 10.26 10.26)" d="M0 -12.25L1.35 -8.9099998L0 -8.2299995L-1.35 -8.9099998L0 -12.25Z"/>
+<defs>
+<linearGradient id="Firefly-Pure-TableSelect-6-8" gradientUnits="userSpaceOnUse" x1="0" y1="-11.7036" x2="0" y2="-9.9535999">
+<stop offset="0" stop-color="white" stop-opacity="0"/>
+<stop offset="0.38999999" stop-color="white" stop-opacity="0.61176473"/>
+<stop offset="0.56999999" stop-color="white" stop-opacity="0.92941177"/>
+<stop offset="1" stop-color="white" stop-opacity="0"/>
+</linearGradient>
+</defs>
+<path fill="url(#Firefly-Pure-TableSelect-6-8)" transform="matrix(0.595 0 0 0.595 10.26 10.26)" d="M0 -13.65L4.21 -6.9400001Q4.71 -6.0300002 3.8299999 -6.02L0 -7.1700001L-3.8299999 -6.02Q-4.71 -6.0300002 -4.21 -6.9400001L0 -13.65Z"/>
+</g>
+<path fill="none" stroke="#102E37" stroke-width="1.22" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0.595 0 0 0.595 10.26 10.26)" d="M0 -13.65L4.21 -6.9400001Q4.71 -6.0300002 3.8299999 -6.02L0 -7.1700001L-3.8299999 -6.02Q-4.71 -6.0300002 -4.21 -6.9400001L0 -13.65Z"/>
+<path fill="none" stroke="#0A4248" stroke-width="1.61" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0.595 0 0 0.595 10.26 10.26)" d="M-1.1799999 -6.1700001L1.1799999 -6.1700001"/>
+<path fill="none" stroke="#65FFE0" stroke-width="0.79000002" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0.595 0 0 0.595 10.26 10.26)" d="M-0.76999998 -6.4200001L0.76999998 -6.4200001"/>
+<path fill="none" stroke="#FFEFB8" stroke-width="0.74000001" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0.595 0 0 0.595 10.26 10.26)" d="M-0.86000001 -5.4000001L0.86000001 -5.4000001"/>
+<path fill="none" stroke="#F1FFFD" stroke-width="0.66000003" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.57254905" transform="matrix(0.595 0 0 0.595 10.26 10.26)" d="M0 -5.0799999L0 -4.04"/>
+<path fill="none" stroke="#F6FFFF" stroke-width="2.52" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.93725491" transform="matrix(0 0.595 -0.595 0 10.26 10.26)" d="M0 -13.65L4.21 -6.9400001Q4.71 -6.0300002 3.8299999 -6.02L0 -7.1700001L-3.8299999 -6.02Q-4.71 -6.0300002 -4.21 -6.9400001L0 -13.65Z"/>
+<path fill="none" stroke="#102E37" stroke-width="1.46" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0 0.595 -0.595 0 10.26 10.26)" d="M0 -13.65L4.21 -6.9400001Q4.71 -6.0300002 3.8299999 -6.02L0 -7.1700001L-3.8299999 -6.02Q-4.71 -6.0300002 -4.21 -6.9400001L0 -13.65Z"/>
+<defs>
+<linearGradient id="Firefly-Pure-TableSelect-6-9" gradientUnits="userSpaceOnUse" x1="0" y1="-13.65" x2="0" y2="-5.6999998">
+<stop offset="0" stop-color="#FFFDF3"/>
+<stop offset="0.5" stop-color="#DCFFF9"/>
+<stop offset="1" stop-color="#16C799"/>
+</linearGradient>
+</defs>
+<path fill="url(#Firefly-Pure-TableSelect-6-9)" transform="matrix(0 0.595 -0.595 0 10.26 10.26)" d="M0 -13.65L4.21 -6.9400001Q4.71 -6.0300002 3.8299999 -6.02L0 -7.1700001L-3.8299999 -6.02Q-4.71 -6.0300002 -4.21 -6.9400001L0 -13.65Z"/>
+<path fill="none" stroke="#102E37" stroke-width="1.2264" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0 0.595 -0.595 0 10.26 10.26)" d="M0 -13.65L4.21 -6.9400001Q4.71 -6.0300002 3.8299999 -6.02L0 -7.1700001L-3.8299999 -6.02Q-4.71 -6.0300002 -4.21 -6.9400001L0 -13.65Z"/>
+<clipPath id="Firefly-Pure-TableSelect-6-10">
+<path d="M18.38175 10.26L14.3893 12.76495Q13.847851 13.06245 13.8419 12.538851L14.526151 10.26L13.8419 7.9811502Q13.847851 7.45755 14.3893 7.7550502L18.38175 10.26Z"/>
+</clipPath>
+<g clip-path="url(#Firefly-Pure-TableSelect-6-10)">
+<defs>
+<linearGradient id="Firefly-Pure-TableSelect-6-11" gradientUnits="userSpaceOnUse" x1="0" y1="-12.4" x2="3" y2="-6.4000001">
+<stop offset="0" stop-color="#F1FFFD"/>
+<stop offset="0.5" stop-color="#B6F9EC"/>
+<stop offset="1" stop-color="#107F79"/>
+</linearGradient>
+</defs>
+<path fill="url(#Firefly-Pure-TableSelect-6-11)" transform="matrix(0 0.595 -0.595 0 10.26 10.26)" d="M0 -13.1L0.02 -7.1999998L4.21 -6.1799998L0 -13.1Z"/>
+<defs>
+<linearGradient id="Firefly-Pure-TableSelect-6-12" gradientUnits="userSpaceOnUse" x1="0" y1="-10" x2="0" y2="-6">
+<stop offset="0" stop-color="#FFFDF3"/>
+<stop offset="1" stop-color="#65FFE0"/>
+</linearGradient>
+</defs>
+<path fill="url(#Firefly-Pure-TableSelect-6-12)" transform="matrix(0 0.595 -0.595 0 10.26 10.26)" d="M0 -12.33L-0.0099999998 -7.1999998L-4.21 -6.25L0 -12.33Z"/>
+<path fill="#FDFDF5" transform="matrix(0 0.595 -0.595 0 10.26 10.26)" d="M0 -12.25L1.35 -8.9099998L0 -8.2299995L-1.35 -8.9099998L0 -12.25Z"/>
+<defs>
+<linearGradient id="Firefly-Pure-TableSelect-6-13" gradientUnits="userSpaceOnUse" x1="0" y1="-11.7036" x2="0" y2="-9.9535999">
+<stop offset="0" stop-color="white" stop-opacity="0"/>
+<stop offset="0.38999999" stop-color="white" stop-opacity="0.61176473"/>
+<stop offset="0.56999999" stop-color="white" stop-opacity="0.92941177"/>
+<stop offset="1" stop-color="white" stop-opacity="0"/>
+</linearGradient>
+</defs>
+<path fill="url(#Firefly-Pure-TableSelect-6-13)" transform="matrix(0 0.595 -0.595 0 10.26 10.26)" d="M0 -13.65L4.21 -6.9400001Q4.71 -6.0300002 3.8299999 -6.02L0 -7.1700001L-3.8299999 -6.02Q-4.71 -6.0300002 -4.21 -6.9400001L0 -13.65Z"/>
+</g>
+<path fill="none" stroke="#102E37" stroke-width="1.22" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0 0.595 -0.595 0 10.26 10.26)" d="M0 -13.65L4.21 -6.9400001Q4.71 -6.0300002 3.8299999 -6.02L0 -7.1700001L-3.8299999 -6.02Q-4.71 -6.0300002 -4.21 -6.9400001L0 -13.65Z"/>
+<path fill="none" stroke="#0A4248" stroke-width="1.61" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0 0.595 -0.595 0 10.26 10.26)" d="M-1.1799999 -6.1700001L1.1799999 -6.1700001"/>
+<path fill="none" stroke="#65FFE0" stroke-width="0.79000002" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0 0.595 -0.595 0 10.26 10.26)" d="M-0.76999998 -6.4200001L0.76999998 -6.4200001"/>
+<path fill="none" stroke="#FFEFB8" stroke-width="0.74000001" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0 0.595 -0.595 0 10.26 10.26)" d="M-0.86000001 -5.4000001L0.86000001 -5.4000001"/>
+<path fill="none" stroke="#F1FFFD" stroke-width="0.66000003" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.57254905" transform="matrix(0 0.595 -0.595 0 10.26 10.26)" d="M0 -5.0799999L0 -4.04"/>
+<path fill="none" stroke="#F6FFFF" stroke-width="2.52" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.93725491" transform="matrix(-0.595 0 0 -0.595 10.26 10.26)" d="M0 -13.65L4.21 -6.9400001Q4.71 -6.0300002 3.8299999 -6.02L0 -7.1700001L-3.8299999 -6.02Q-4.71 -6.0300002 -4.21 -6.9400001L0 -13.65Z"/>
+<path fill="none" stroke="#102E37" stroke-width="1.46" stroke-linecap="round" stroke-linejoin="round" transform="matrix(-0.595 0 0 -0.595 10.26 10.26)" d="M0 -13.65L4.21 -6.9400001Q4.71 -6.0300002 3.8299999 -6.02L0 -7.1700001L-3.8299999 -6.02Q-4.71 -6.0300002 -4.21 -6.9400001L0 -13.65Z"/>
+<defs>
+<linearGradient id="Firefly-Pure-TableSelect-6-14" gradientUnits="userSpaceOnUse" x1="0" y1="-13.65" x2="0" y2="-5.6999998">
+<stop offset="0" stop-color="#FFFDF3"/>
+<stop offset="0.5" stop-color="#DCFFF9"/>
+<stop offset="1" stop-color="#16C799"/>
+</linearGradient>
+</defs>
+<path fill="url(#Firefly-Pure-TableSelect-6-14)" transform="matrix(-0.595 0 0 -0.595 10.26 10.26)" d="M0 -13.65L4.21 -6.9400001Q4.71 -6.0300002 3.8299999 -6.02L0 -7.1700001L-3.8299999 -6.02Q-4.71 -6.0300002 -4.21 -6.9400001L0 -13.65Z"/>
+<path fill="none" stroke="#102E37" stroke-width="1.2264" stroke-linecap="round" stroke-linejoin="round" transform="matrix(-0.595 0 0 -0.595 10.26 10.26)" d="M0 -13.65L4.21 -6.9400001Q4.71 -6.0300002 3.8299999 -6.02L0 -7.1700001L-3.8299999 -6.02Q-4.71 -6.0300002 -4.21 -6.9400001L0 -13.65Z"/>
+<clipPath id="Firefly-Pure-TableSelect-6-15">
+<path d="M10.26 18.38175L7.7550502 14.3893Q7.45755 13.847851 7.9811502 13.8419L10.26 14.526151L12.538851 13.8419Q13.06245 13.847851 12.76495 14.3893L10.26 18.38175Z"/>
+</clipPath>
+<g clip-path="url(#Firefly-Pure-TableSelect-6-15)">
+<defs>
+<linearGradient id="Firefly-Pure-TableSelect-6-16" gradientUnits="userSpaceOnUse" x1="0" y1="-12.4" x2="3" y2="-6.4000001">
+<stop offset="0" stop-color="#F1FFFD"/>
+<stop offset="0.5" stop-color="#B6F9EC"/>
+<stop offset="1" stop-color="#107F79"/>
+</linearGradient>
+</defs>
+<path fill="url(#Firefly-Pure-TableSelect-6-16)" transform="matrix(-0.595 0 0 -0.595 10.26 10.26)" d="M0 -13.1L0.02 -7.1999998L4.21 -6.1799998L0 -13.1Z"/>
+<defs>
+<linearGradient id="Firefly-Pure-TableSelect-6-17" gradientUnits="userSpaceOnUse" x1="0" y1="-10" x2="0" y2="-6">
+<stop offset="0" stop-color="#FFFDF3"/>
+<stop offset="1" stop-color="#65FFE0"/>
+</linearGradient>
+</defs>
+<path fill="url(#Firefly-Pure-TableSelect-6-17)" transform="matrix(-0.595 0 0 -0.595 10.26 10.26)" d="M0 -12.33L-0.0099999998 -7.1999998L-4.21 -6.25L0 -12.33Z"/>
+<path fill="#FDFDF5" transform="matrix(-0.595 0 0 -0.595 10.26 10.26)" d="M0 -12.25L1.35 -8.9099998L0 -8.2299995L-1.35 -8.9099998L0 -12.25Z"/>
+<defs>
+<linearGradient id="Firefly-Pure-TableSelect-6-18" gradientUnits="userSpaceOnUse" x1="0" y1="-11.7036" x2="0" y2="-9.9535999">
+<stop offset="0" stop-color="white" stop-opacity="0"/>
+<stop offset="0.38999999" stop-color="white" stop-opacity="0.61176473"/>
+<stop offset="0.56999999" stop-color="white" stop-opacity="0.92941177"/>
+<stop offset="1" stop-color="white" stop-opacity="0"/>
+</linearGradient>
+</defs>
+<path fill="url(#Firefly-Pure-TableSelect-6-18)" transform="matrix(-0.595 0 0 -0.595 10.26 10.26)" d="M0 -13.65L4.21 -6.9400001Q4.71 -6.0300002 3.8299999 -6.02L0 -7.1700001L-3.8299999 -6.02Q-4.71 -6.0300002 -4.21 -6.9400001L0 -13.65Z"/>
+</g>
+<path fill="none" stroke="#102E37" stroke-width="1.22" stroke-linecap="round" stroke-linejoin="round" transform="matrix(-0.595 0 0 -0.595 10.26 10.26)" d="M0 -13.65L4.21 -6.9400001Q4.71 -6.0300002 3.8299999 -6.02L0 -7.1700001L-3.8299999 -6.02Q-4.71 -6.0300002 -4.21 -6.9400001L0 -13.65Z"/>
+<path fill="none" stroke="#0A4248" stroke-width="1.61" stroke-linecap="round" stroke-linejoin="round" transform="matrix(-0.595 0 0 -0.595 10.26 10.26)" d="M-1.1799999 -6.1700001L1.1799999 -6.1700001"/>
+<path fill="none" stroke="#65FFE0" stroke-width="0.79000002" stroke-linecap="round" stroke-linejoin="round" transform="matrix(-0.595 0 0 -0.595 10.26 10.26)" d="M-0.76999998 -6.4200001L0.76999998 -6.4200001"/>
+<path fill="none" stroke="#FFEFB8" stroke-width="0.74000001" stroke-linecap="round" stroke-linejoin="round" transform="matrix(-0.595 0 0 -0.595 10.26 10.26)" d="M-0.86000001 -5.4000001L0.86000001 -5.4000001"/>
+<path fill="none" stroke="#F1FFFD" stroke-width="0.66000003" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.57254905" transform="matrix(-0.595 0 0 -0.595 10.26 10.26)" d="M0 -5.0799999L0 -4.04"/>
+<path fill="none" stroke="#F6FFFF" stroke-width="2.52" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.93725491" transform="matrix(0 -0.595 0.595 0 10.26 10.26)" d="M0 -13.65L4.21 -6.9400001Q4.71 -6.0300002 3.8299999 -6.02L0 -7.1700001L-3.8299999 -6.02Q-4.71 -6.0300002 -4.21 -6.9400001L0 -13.65Z"/>
+<path fill="none" stroke="#102E37" stroke-width="1.46" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0 -0.595 0.595 0 10.26 10.26)" d="M0 -13.65L4.21 -6.9400001Q4.71 -6.0300002 3.8299999 -6.02L0 -7.1700001L-3.8299999 -6.02Q-4.71 -6.0300002 -4.21 -6.9400001L0 -13.65Z"/>
+<defs>
+<linearGradient id="Firefly-Pure-TableSelect-6-19" gradientUnits="userSpaceOnUse" x1="0" y1="-13.65" x2="0" y2="-5.6999998">
+<stop offset="0" stop-color="#FFFDF3"/>
+<stop offset="0.5" stop-color="#DCFFF9"/>
+<stop offset="1" stop-color="#16C799"/>
+</linearGradient>
+</defs>
+<path fill="url(#Firefly-Pure-TableSelect-6-19)" transform="matrix(0 -0.595 0.595 0 10.26 10.26)" d="M0 -13.65L4.21 -6.9400001Q4.71 -6.0300002 3.8299999 -6.02L0 -7.1700001L-3.8299999 -6.02Q-4.71 -6.0300002 -4.21 -6.9400001L0 -13.65Z"/>
+<path fill="none" stroke="#102E37" stroke-width="1.2264" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0 -0.595 0.595 0 10.26 10.26)" d="M0 -13.65L4.21 -6.9400001Q4.71 -6.0300002 3.8299999 -6.02L0 -7.1700001L-3.8299999 -6.02Q-4.71 -6.0300002 -4.21 -6.9400001L0 -13.65Z"/>
+<clipPath id="Firefly-Pure-TableSelect-6-20">
+<path d="M2.1382504 10.26L6.1307001 7.7550502Q6.6721497 7.45755 6.6781001 7.9811502L5.9938498 10.26L6.6781001 12.538851Q6.6721497 13.06245 6.1307001 12.76495L2.1382504 10.26Z"/>
+</clipPath>
+<g clip-path="url(#Firefly-Pure-TableSelect-6-20)">
+<defs>
+<linearGradient id="Firefly-Pure-TableSelect-6-21" gradientUnits="userSpaceOnUse" x1="0" y1="-12.4" x2="3" y2="-6.4000001">
+<stop offset="0" stop-color="#F1FFFD"/>
+<stop offset="0.5" stop-color="#B6F9EC"/>
+<stop offset="1" stop-color="#107F79"/>
+</linearGradient>
+</defs>
+<path fill="url(#Firefly-Pure-TableSelect-6-21)" transform="matrix(0 -0.595 0.595 0 10.26 10.26)" d="M0 -13.1L0.02 -7.1999998L4.21 -6.1799998L0 -13.1Z"/>
+<defs>
+<linearGradient id="Firefly-Pure-TableSelect-6-22" gradientUnits="userSpaceOnUse" x1="0" y1="-10" x2="0" y2="-6">
+<stop offset="0" stop-color="#FFFDF3"/>
+<stop offset="1" stop-color="#65FFE0"/>
+</linearGradient>
+</defs>
+<path fill="url(#Firefly-Pure-TableSelect-6-22)" transform="matrix(0 -0.595 0.595 0 10.26 10.26)" d="M0 -12.33L-0.0099999998 -7.1999998L-4.21 -6.25L0 -12.33Z"/>
+<path fill="#FDFDF5" transform="matrix(0 -0.595 0.595 0 10.26 10.26)" d="M0 -12.25L1.35 -8.9099998L0 -8.2299995L-1.35 -8.9099998L0 -12.25Z"/>
+<defs>
+<linearGradient id="Firefly-Pure-TableSelect-6-23" gradientUnits="userSpaceOnUse" x1="0" y1="-11.7036" x2="0" y2="-9.9535999">
+<stop offset="0" stop-color="white" stop-opacity="0"/>
+<stop offset="0.38999999" stop-color="white" stop-opacity="0.61176473"/>
+<stop offset="0.56999999" stop-color="white" stop-opacity="0.92941177"/>
+<stop offset="1" stop-color="white" stop-opacity="0"/>
+</linearGradient>
+</defs>
+<path fill="url(#Firefly-Pure-TableSelect-6-23)" transform="matrix(0 -0.595 0.595 0 10.26 10.26)" d="M0 -13.65L4.21 -6.9400001Q4.71 -6.0300002 3.8299999 -6.02L0 -7.1700001L-3.8299999 -6.02Q-4.71 -6.0300002 -4.21 -6.9400001L0 -13.65Z"/>
+</g>
+<path fill="none" stroke="#102E37" stroke-width="1.22" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0 -0.595 0.595 0 10.26 10.26)" d="M0 -13.65L4.21 -6.9400001Q4.71 -6.0300002 3.8299999 -6.02L0 -7.1700001L-3.8299999 -6.02Q-4.71 -6.0300002 -4.21 -6.9400001L0 -13.65Z"/>
+<path fill="none" stroke="#0A4248" stroke-width="1.61" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0 -0.595 0.595 0 10.26 10.26)" d="M-1.1799999 -6.1700001L1.1799999 -6.1700001"/>
+<path fill="none" stroke="#65FFE0" stroke-width="0.79000002" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0 -0.595 0.595 0 10.26 10.26)" d="M-0.76999998 -6.4200001L0.76999998 -6.4200001"/>
+<path fill="none" stroke="#FFEFB8" stroke-width="0.74000001" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0 -0.595 0.595 0 10.26 10.26)" d="M-0.86000001 -5.4000001L0.86000001 -5.4000001"/>
+<path fill="none" stroke="#F1FFFD" stroke-width="0.66000003" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.57254905" transform="matrix(0 -0.595 0.595 0 10.26 10.26)" d="M0 -5.0799999L0 -4.04"/>
+<path fill="none" stroke="#102E37" stroke-width="0.86000001" stroke-linecap="round" stroke-linejoin="round" transform="matrix(1.7731 0 0 1.7731 10.26 10.26)" d="M-0.12 -1L0.12 -1L1 -0.12L1 0.12L0.12 1L-0.12 1L-1 0.12L-1 -0.12L-0.12 -1Z"/>
+<path fill="none" stroke="#FFE4A6" stroke-width="0.44999999" stroke-linecap="round" stroke-linejoin="round" transform="matrix(1.7731 0 0 1.7731 10.26 10.26)" d="M-0.12 -1L0.12 -1L1 -0.12L1 0.12L0.12 1L-0.12 1L-1 0.12L-1 -0.12L-0.12 -1Z"/>
+<path fill="none" stroke="#0A4248" stroke-width="0.16" stroke-linecap="round" stroke-linejoin="round" transform="matrix(1.7731 0 0 1.7731 10.26 10.26)" d="M-0.12 -1L0.12 -1L1 -0.12L1 0.12L0.12 1L-0.12 1L-1 0.12L-1 -0.12L-0.12 -1Z"/>
+<path fill="#009964" transform="matrix(1.7731 0 0 1.7731 10.26 10.26)" d="M-0.12 -1L0.12 -1L1 -0.12L1 0.12L0.12 1L-0.12 1L-1 0.12L-1 -0.12L-0.12 -1Z"/>
+<path fill="#00AE63" transform="matrix(1.7731 0 0 1.7731 10.26 10.26)" d="M-0.12 -1L0.12 -1L0.063600004 -0.52999997L-0.063600004 -0.52999997L-0.12 -1Z"/>
+<path fill="#5EE9A2" transform="matrix(1.7731 0 0 1.7731 10.26 10.26)" d="M0.12 -1L1 -0.12L0.52999997 -0.063600004L0.063600004 -0.52999997L0.12 -1Z"/>
+<path fill="#003E37" transform="matrix(1.7731 0 0 1.7731 10.26 10.26)" d="M1 -0.12L1 0.12L0.52999997 0.063600004L0.52999997 -0.063600004L1 -0.12Z"/>
+<path fill="#009964" transform="matrix(1.7731 0 0 1.7731 10.26 10.26)" d="M1 0.12L0.12 1L0.063600004 0.52999997L0.52999997 0.063600004L1 0.12Z"/>
+<path fill="#00AE63" transform="matrix(1.7731 0 0 1.7731 10.26 10.26)" d="M0.12 1L-0.12 1L-0.063600004 0.52999997L0.063600004 0.52999997L0.12 1Z"/>
+<path fill="#5EE9A2" transform="matrix(1.7731 0 0 1.7731 10.26 10.26)" d="M-0.12 1L-1 0.12L-0.52999997 0.063600004L-0.063600004 0.52999997L-0.12 1Z"/>
+<path fill="#003E37" transform="matrix(1.7731 0 0 1.7731 10.26 10.26)" d="M-1 0.12L-1 -0.12L-0.52999997 -0.063600004L-0.52999997 0.063600004L-1 0.12Z"/>
+<path fill="#009964" transform="matrix(1.7731 0 0 1.7731 10.26 10.26)" d="M-1 -0.12L-0.12 -1L-0.063600004 -0.52999997L-0.52999997 -0.063600004L-1 -0.12Z"/>
+<defs>
+<radialGradient id="Firefly-Pure-TableSelect-6-24" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="0.69999999">
+<stop offset="0" stop-color="#00C66E"/>
+<stop offset="0.5" stop-color="#25D17D"/>
+<stop offset="1" stop-color="#005C43"/>
+</radialGradient>
+</defs>
+<path fill="url(#Firefly-Pure-TableSelect-6-24)" transform="matrix(1.7731 0 0 1.7731 10.26 10.26)" d="M-0.063600004 -0.52999997L0.063600004 -0.52999997L0.52999997 -0.063600004L0.52999997 0.063600004L0.063600004 0.52999997L-0.063600004 0.52999997L-0.52999997 0.063600004L-0.52999997 -0.063600004L-0.063600004 -0.52999997Z"/>
+<path fill="none" stroke="#B1FFCE" stroke-width="0.066" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.5529412" transform="matrix(1.7731 0 0 1.7731 10.26 10.26)" d="M-0.12 -1L0.12 -1L1 -0.12L1 0.12L0.12 1L-0.12 1L-1 0.12L-1 -0.12L-0.12 -1Z"/>
+<defs>
+<radialGradient id="Firefly-Pure-TableSelect-6-25" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1.25">
+<stop offset="0" stop-color="white" stop-opacity="0.89019608"/>
+<stop offset="1" stop-color="white" stop-opacity="0"/>
+</radialGradient>
+</defs>
+<path fill="url(#Firefly-Pure-TableSelect-6-25)" transform="matrix(0.429178 0.429178 -0.429178 0.429178 9.76353 9.56849)" d="M1.25 0Q1.2500001 0.061408564 1.243981 0.12252143Q1.2379619 0.1836343 1.2259816 0.2438629Q1.2140014 0.30409151 1.1961755 0.36285585Q1.1783495 0.42162019 1.1548494 0.47835428Q1.1313494 0.53508842 1.1024016 0.58924592Q1.0734539 0.64340341 1.039337 0.69446278Q1.0052203 0.74552214 0.96626318 0.79299164Q0.92730594 0.84046108 0.88388348 0.88388348Q0.84046108 0.92730594 0.79299164 0.96626306Q0.74552214 1.0052202 0.69446278 1.0393369Q0.64340341 1.0734538 0.58924592 1.1024016Q0.53508842 1.1313493 0.47835428 1.1548493Q0.42162019 1.1783495 0.36285585 1.1961755Q0.30409151 1.2140014 0.2438629 1.2259815Q0.1836343 1.2379618 0.12252143 1.243981Q0.061408564 1.25 0 1.25Q-0.061408564 1.25 -0.12252143 1.243981Q-0.1836343 1.2379619 -0.2438629 1.2259816Q-0.30409151 1.2140014 -0.36285585 1.1961755Q-0.42162019 1.1783495 -0.47835428 1.1548494Q-0.53508842 1.1313494 -0.58924592 1.1024016Q-0.64340341 1.0734539 -0.69446278 1.039337Q-0.74552214 1.0052203 -0.79299164 0.96626318Q-0.84046108 0.92730594 -0.88388348 0.88388348Q-0.92730594 0.84046108 -0.96626306 0.79299164Q-1.0052202 0.74552214 -1.0393369 0.69446278Q-1.0734538 0.64340341 -1.1024016 0.58924592Q-1.1313493 0.53508842 -1.1548493 0.47835428Q-1.1783495 0.42162019 -1.1961755 0.36285585Q-1.2140014 0.30409151 -1.2259815 0.2438629Q-1.2379618 0.1836343 -1.243981 0.12252143Q-1.2500001 0.061408564 -1.25 0Q-1.2500001 -0.061408564 -1.243981 -0.12252143Q-1.2379619 -0.1836343 -1.2259816 -0.2438629Q-1.2140014 -0.30409151 -1.1961755 -0.36285585Q-1.1783495 -0.42162019 -1.1548494 -0.47835428Q-1.1313494 -0.53508842 -1.1024016 -0.58924592Q-1.0734539 -0.64340341 -1.039337 -0.69446278Q-1.0052203 -0.74552214 -0.96626318 -0.79299164Q-0.92730594 -0.84046108 -0.88388348 -0.88388348Q-0.84046108 -0.92730594 -0.79299164 -0.96626306Q-0.74552214 -1.0052202 -0.69446278 -1.0393369Q-0.64340341 -1.0734538 -0.58924592 -1.1024016Q-0.53508842 -1.1313493 -0.47835428 -1.1548493Q-0.42162019 -1.1783495 -0.36285585 -1.1961755Q-0.30409151 -1.2140014 -0.2438629 -1.2259815Q-0.1836343 -1.2379618 -0.12252143 -1.243981Q-0.061408564 -1.25 0 -1.25Q0.061408564 -1.25 0.12252143 -1.243981Q0.1836343 -1.2379619 0.2438629 -1.2259816Q0.30409151 -1.2140014 0.36285585 -1.1961755Q0.42162019 -1.1783495 0.47835428 -1.1548494Q0.53508842 -1.1313494 0.58924592 -1.1024016Q0.64340341 -1.0734539 0.69446278 -1.039337Q0.74552214 -1.0052203 0.79299164 -0.96626318Q0.84046108 -0.92730594 0.88388348 -0.88388348Q0.92730594 -0.84046108 0.96626306 -0.79299164Q1.0052202 -0.74552214 1.0393369 -0.69446278Q1.0734538 -0.64340341 1.1024016 -0.58924592Q1.1313493 -0.53508842 1.1548493 -0.47835428Q1.1783495 -0.42162019 1.1961755 -0.36285585Q1.2140014 -0.30409151 1.2259815 -0.2438629Q1.2379618 -0.1836343 1.243981 -0.12252143Q1.2500001 -0.061408564 1.25 0Z"/>
+<path fill="white" fill-opacity="0.98823529" transform="matrix(0.429178 0.429178 -0.429178 0.429178 9.76353 9.56849)" d="M0 -1Q0.1118 -0.1118 0.80000001 0Q0.1118 0.1118 0 1Q-0.1118 0.1118 -0.80000001 0Q-0.1118 -0.1118 0 -1Z"/>
+<defs>
+<radialGradient id="Firefly-Pure-TableSelect-6-26" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1.25">
+<stop offset="0" stop-color="white" stop-opacity="0.89019608"/>
+<stop offset="1" stop-color="white" stop-opacity="0"/>
+</radialGradient>
+</defs>
+<path fill="url(#Firefly-Pure-TableSelect-6-26)" transform="matrix(-0.429178 -0.429178 0.429178 -0.429178 10.7565 10.9515)" d="M1.25 0Q1.2500001 0.061408564 1.243981 0.12252143Q1.2379619 0.1836343 1.2259816 0.2438629Q1.2140014 0.30409151 1.1961755 0.36285585Q1.1783495 0.42162019 1.1548494 0.47835428Q1.1313494 0.53508842 1.1024016 0.58924592Q1.0734539 0.64340341 1.039337 0.69446278Q1.0052203 0.74552214 0.96626318 0.79299164Q0.92730594 0.84046108 0.88388348 0.88388348Q0.84046108 0.92730594 0.79299164 0.96626306Q0.74552214 1.0052202 0.69446278 1.0393369Q0.64340341 1.0734538 0.58924592 1.1024016Q0.53508842 1.1313493 0.47835428 1.1548493Q0.42162019 1.1783495 0.36285585 1.1961755Q0.30409151 1.2140014 0.2438629 1.2259815Q0.1836343 1.2379618 0.12252143 1.243981Q0.061408564 1.25 0 1.25Q-0.061408564 1.25 -0.12252143 1.243981Q-0.1836343 1.2379619 -0.2438629 1.2259816Q-0.30409151 1.2140014 -0.36285585 1.1961755Q-0.42162019 1.1783495 -0.47835428 1.1548494Q-0.53508842 1.1313494 -0.58924592 1.1024016Q-0.64340341 1.0734539 -0.69446278 1.039337Q-0.74552214 1.0052203 -0.79299164 0.96626318Q-0.84046108 0.92730594 -0.88388348 0.88388348Q-0.92730594 0.84046108 -0.96626306 0.79299164Q-1.0052202 0.74552214 -1.0393369 0.69446278Q-1.0734538 0.64340341 -1.1024016 0.58924592Q-1.1313493 0.53508842 -1.1548493 0.47835428Q-1.1783495 0.42162019 -1.1961755 0.36285585Q-1.2140014 0.30409151 -1.2259815 0.2438629Q-1.2379618 0.1836343 -1.243981 0.12252143Q-1.2500001 0.061408564 -1.25 0Q-1.2500001 -0.061408564 -1.243981 -0.12252143Q-1.2379619 -0.1836343 -1.2259816 -0.2438629Q-1.2140014 -0.30409151 -1.1961755 -0.36285585Q-1.1783495 -0.42162019 -1.1548494 -0.47835428Q-1.1313494 -0.53508842 -1.1024016 -0.58924592Q-1.0734539 -0.64340341 -1.039337 -0.69446278Q-1.0052203 -0.74552214 -0.96626318 -0.79299164Q-0.92730594 -0.84046108 -0.88388348 -0.88388348Q-0.84046108 -0.92730594 -0.79299164 -0.96626306Q-0.74552214 -1.0052202 -0.69446278 -1.0393369Q-0.64340341 -1.0734538 -0.58924592 -1.1024016Q-0.53508842 -1.1313493 -0.47835428 -1.1548493Q-0.42162019 -1.1783495 -0.36285585 -1.1961755Q-0.30409151 -1.2140014 -0.2438629 -1.2259815Q-0.1836343 -1.2379618 -0.12252143 -1.243981Q-0.061408564 -1.25 0 -1.25Q0.061408564 -1.25 0.12252143 -1.243981Q0.1836343 -1.2379619 0.2438629 -1.2259816Q0.30409151 -1.2140014 0.36285585 -1.1961755Q0.42162019 -1.1783495 0.47835428 -1.1548494Q0.53508842 -1.1313494 0.58924592 -1.1024016Q0.64340341 -1.0734539 0.69446278 -1.039337Q0.74552214 -1.0052203 0.79299164 -0.96626318Q0.84046108 -0.92730594 0.88388348 -0.88388348Q0.92730594 -0.84046108 0.96626306 -0.79299164Q1.0052202 -0.74552214 1.0393369 -0.69446278Q1.0734538 -0.64340341 1.1024016 -0.58924592Q1.1313493 -0.53508842 1.1548493 -0.47835428Q1.1783495 -0.42162019 1.1961755 -0.36285585Q1.2140014 -0.30409151 1.2259815 -0.2438629Q1.2379618 -0.1836343 1.243981 -0.12252143Q1.2500001 -0.061408564 1.25 0Z"/>
+<path fill="white" fill-opacity="0.98823529" transform="matrix(-0.429178 -0.429178 0.429178 -0.429178 10.7565 10.9515)" d="M0 -1Q0.1118 -0.1118 0.80000001 0Q0.1118 0.1118 0 1Q-0.1118 0.1118 -0.80000001 0Q-0.1118 -0.1118 0 -1Z"/>
+</svg>

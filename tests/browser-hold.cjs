@@ -5,7 +5,9 @@ const {chromium}=require('playwright');
 const {pathToFileURL}=require('url');
 const assert=require('node:assert/strict');
 const {fs,path,readani}=require('../src/formats.cjs');
-const {dataDir,directory,catalog}=require('../src/catalog.cjs');
+const {dataDir,directory,catalog,personal}=require('../src/catalog.cjs');
+const {extraPath}=require('../scripts/extras.cjs');
+const {extraById,paletteFor}=require('../src/extra-catalog.cjs');
 const local=process.argv.includes('--local');
 const url=pathToFileURL(path.join(dataDir(local),local?'studio':'','Preview.html')).href;
 const exe=process.env.CHROMIUM_PATH;
@@ -35,7 +37,9 @@ async function main(){
   const dragonThemes=['Firefly-Center','Firefly-Pure','Frost-Pure'];
   if(local)dragonThemes.push('Firefly-Portrait','Frost-Portrait');
   const cycles=[
+   ...(local?personal.flatMap(t=>['Arrow','Hand'].map(role=>[t.id,role,2200])):[]),
    ...dragonThemes.flatMap(theme=>['Wait','AppStarting'].map(role=>[theme,role,2200])),
+   ['Firefly-Pure','ArrowCrosshair',4300],['Cyrene-Pure','ArrowMove',2200],['Frost-Pure','Grabbing',2200],
    ['Frost-Pure','SizeNWSE',6200],['Frost-Pure','SizeWE',2200],['Frost-Pure','Arrow',2200],
    ['Frost-Pure','Hand',2200],[local?'Frost-Portrait':'Firefly-Center','ZoomIn',2200],[local?'Cyrene-Portrait':'Cyrene-Pure','ZoomOut',2200],
   ];
@@ -44,7 +48,8 @@ async function main(){
     $('themes').children[themes.indexOf(theme)].click();
     $('roles').children[roles.indexOf(r)].click();await pending;
    },[theme,r]);
-   const ani=readani(fs.readFileSync(path.join(directory(catalog.find(t=>t.id===theme),48),r+'.ani')));
+   const root=extraById.has(r)?extraPath(paletteFor(theme),48):directory(catalog.find(t=>t.id===theme),48);
+   const ani=readani(fs.readFileSync(path.join(root,r+'.ani')));
    const refs=ani.frames.map(f=>digest(f.data));
    const y=box.y+box.height*.5,x=box.x+box.width*.23;
    await page.mouse.move(x,y);

@@ -1,13 +1,13 @@
 # Silk & Starlight Cursors
 
-[简体中文](README.md) · [Download 48 px](https://github.com/ffdm12138/silk-starlight-cursors/releases/latest/download/Silk-Starlight-48px.zip) · [Offline preview](https://github.com/ffdm12138/silk-starlight-cursors/releases/latest/download/Silk-Starlight-Preview.html) · [SVG collection](https://github.com/ffdm12138/silk-starlight-cursors/releases/latest/download/Silk-Starlight-SVG.zip)
+[简体中文](README.md) · [Download 48 px](https://github.com/ffdm12138/silk-starlight-cursors/releases/latest/download/Silk-Starlight-48px.zip) · [Offline preview](https://github.com/ffdm12138/silk-starlight-cursors/releases/latest/download/Silk-Starlight-Preview.html) · [371 SVGs](https://github.com/ffdm12138/silk-starlight-cursors/releases/latest/download/Silk-Starlight-SVG.zip)
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="docs/overview.png">
   <img src="docs/motion.webp" alt="Five Windows cursor sets in jade, rose and ice blue. Each column shows the pointer, link, wait, precision and zoom icons." width="100%">
 </picture>
 
-Use the centre of a star or the tip of a faceted arrow to point and click. Each theme includes 17 Windows cursor roles, two additional magnifiers, 120-frame loops lasting two seconds and a complete static set.
+Use the centre of a star or the tip of a faceted arrow to point and click. Each theme offers **111 shapes** across 17 Windows cursor roles, two magnifiers and 92 optional application cursors. Every shape has a static version and a two-second, 120-frame loop.
 
 **Coiled dragons** mark the Busy and Working in Background states. The jade dragon in 01 and 02 and the blue dragon in 08 each clasp their tail and circle a stationary square gem clockwise. Themes 04 and 05 keep their petal animations.
 
@@ -21,13 +21,23 @@ Use the centre of a star or the tip of a faceted arrow to point and click. Each 
 
 </details>
 
+## Presentation, drawing and text tools
+
+![Four pointers with targets, followed by laser pointer, paint roller, eyedropper, eraser, comment, resize, grab, crop and zoom tools](docs/tools.png)
+
+Search for **PPT** in the offline preview. Choose `ArrowCrosshair` for a tip touching the target, `ArrowPrecision` for a separate crosshair or `ArrowMove` for the four-way move badge. Select a size and save the individual ANI or CUR.
+
+The 92 tools are shared by colour family. Find them in `Extras/Jade`, `Extras/Rose` or `Extras/Frost` in each size package. Each size folder contains the animations and a `Static` folder. [File index and CSS examples](docs/EXTRAS.md) · [Tool SVGs](svg/Extras)
+
+The installer assigns the 17 Windows roles. Apps such as PowerPoint can supply their own cursors and may keep them when you change Windows themes. Where supported, select individual files in the app. [Microsoft’s guide to application cursors](https://learn.microsoft.com/en-us/windows/win32/menurc/using-cursors)
+
 ## Pick a size
 
 [32 px](https://github.com/ffdm12138/silk-starlight-cursors/releases/latest/download/Silk-Starlight-32px.zip) · [40 px](https://github.com/ffdm12138/silk-starlight-cursors/releases/latest/download/Silk-Starlight-40px.zip) · **[48 px (default)](https://github.com/ffdm12138/silk-starlight-cursors/releases/latest/download/Silk-Starlight-48px.zip)** · [60 px](https://github.com/ffdm12138/silk-starlight-cursors/releases/latest/download/Silk-Starlight-60px.zip) · [64 px](https://github.com/ffdm12138/silk-starlight-cursors/releases/latest/download/Silk-Starlight-64px.zip) · [72 px](https://github.com/ffdm12138/silk-starlight-cursors/releases/latest/download/Silk-Starlight-72px.zip) · [96 px](https://github.com/ffdm12138/silk-starlight-cursors/releases/latest/download/Silk-Starlight-96px.zip)
 
 Every ZIP contains all five themes at one size. Each size is rendered separately from vector geometry with its own hotspots. Display scaling, accessibility settings and app-specific cursors can affect the final size.
 
-To compare before installing, open the [offline preview](https://github.com/ffdm12138/silk-starlight-cursors/releases/latest/download/Silk-Starlight-Preview.html) (about 71.5 MiB) in Edge or Chrome. Choose a theme, move over the test area and click a target. Select the large illustration to compare actual frames on dark and light backgrounds. The preview runs locally and makes no system changes.
+To compare before installing, open the [offline preview](https://github.com/ffdm12138/silk-starlight-cursors/releases/latest/download/Silk-Starlight-Preview.html) (about 129 MiB) in Edge or Chrome. Choose a theme, move over the test area and click a target. Select the large illustration to compare actual frames on dark and light backgrounds. The preview runs locally and makes no system changes.
 
 ## Install or restore
 
@@ -41,10 +51,12 @@ Extract the entire ZIP. Run `Apply-or-Restore.cmd`, type one of the commands bel
 | 05 琉璃花信 | `5` | `S5` | Rose arrow, tip | [SVG](svg/05-Cyrene-Pure) |
 | 08 霜羽 | `8` | `S8` | Frost arrow, tip | [SVG](svg/08-Frost-Pure) |
 
-- **C** checks the files and exits without changing your settings.
+- **C** checks the 19 core roles in each theme and exits without changing your settings.
 - **R** restores the pointer settings and size backed up on first use. Keep `previous.json` and `previous-size.json` in `%LOCALAPPDATA%\AstralCursors\Silk-and-Starlight-V4`.
 - The installer copies the selected files to this per-user folder. To install manually, open Mouse Properties → Pointers and browse for the `.ani` or `Static/*.cur` files.
 - `ZoomIn` and `ZoomOut` are optional cursors for apps that support custom zoom controls. They are also used in the offline preview.
+
+The installer loads each cursor at your chosen size and reads back the width, height and hotspot of all 17 live roles. On a mismatch it attempts to restore your previous selection. No background service runs. If Windows subsequently reloads the scheme at a different size, reapply the package.
 
 If a cursor breaks up during a click or drag, [open an issue](https://github.com/ffdm12138/silk-starlight-cursors/issues) with the theme, size, display scale, application and steps to reproduce.
 
@@ -57,6 +69,7 @@ npm ci
 npm test
 npm run svg
 npm run build
+npm run extras
 npm run package
 python -B tests/release.py
 ```

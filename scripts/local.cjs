@@ -6,6 +6,8 @@ const {catalog,roles,sizes,dataDir,directory}=require('../src/catalog.cjs');
 const {ani,cur}=require('../src/encoder.cjs');
 const {readani}=require('../src/formats.cjs');
 const {digest}=require('./build.cjs');
+const {extraPalettes}=require('../src/extra-catalog.cjs');
+const {styleSheet,checkedExtras}=require('./extras.cjs');
 const {checkedFiles,indexFor,setupFiles,writeTree,windowText}=require('./setup.cjs');
 function file(dir,rel){
  const dst=path.join(dir,rel);
@@ -116,6 +118,16 @@ function main(){
   if(!values.update)write(path.join(dest,'应用或恢复.cmd'),Buffer.from(launcher));
   write(path.join(dest,'动态预览.html'),fs.readFileSync(path.join(studio,preview)));
   console.log('OK',t.folder,sizes.join('/'));
+ }
+ write('扩展指针/README.md',fs.readFileSync(path.join(__dirname,'..','docs','EXTRAS.md')));
+ for(const w of sizes){
+  for(const pal of extraPalettes)for(const [name,bytes] of checkedExtras(pal,w)){
+   write(path.join('扩展指针',pal.id,w+'px',name),bytes);
+  }
+  for(const {t,dest} of plan){
+   const base='../'+encodeURIComponent(dest)+'/Cursors';
+   write('扩展指针/'+t.folder+'-'+w+'px.css',styleSheet(t,w,base));
+  }
  }
  write('00 全套预览.html',fs.readFileSync(path.join(studio,'Preview.html')));
 }

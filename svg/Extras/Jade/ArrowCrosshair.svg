@@ -1,0 +1,244 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 32 32" data-hotspot="9.49 9.49" data-frame="6">
+<title>Firefly-Pure / ArrowCrosshair · 箭头点准星</title>
+<path fill="none" stroke="#F6FFFF" stroke-width="3.96" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.93725491" transform="matrix(0.84 0 0 0.84 9.49 9.49)" d="M-2.5599999 -6.1999998Q-5.6199999 -5.2199998 -6.1999998 -2.5599999"/>
+<path fill="none" stroke="#102E37" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0.84 0 0 0.84 9.49 9.49)" d="M-2.5599999 -6.1999998Q-5.6199999 -5.2199998 -6.1999998 -2.5599999"/>
+<defs>
+<linearGradient id="Firefly-Pure-ArrowCrosshair-6-0" gradientUnits="userSpaceOnUse" x1="-7" y1="-7" x2="7" y2="7">
+<stop offset="0" stop-color="#F1FFFD"/>
+<stop offset="0.33333334" stop-color="#72FEE2"/>
+<stop offset="0.66666669" stop-color="#F1FFFD"/>
+<stop offset="1" stop-color="#1CC99C"/>
+</linearGradient>
+</defs>
+<path fill="none" stroke="url(#Firefly-Pure-ArrowCrosshair-6-0)" stroke-width="1.16" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0.84 0 0 0.84 9.49 9.49)" d="M-2.5599999 -6.1999998Q-5.6199999 -5.2199998 -6.1999998 -2.5599999"/>
+<path fill="none" stroke="#F6FFFF" stroke-width="4.3400002" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.93725491" transform="matrix(0.84 0 0 0.84 9.49 9.49)" d="M0 -8.3500004L0 -2.21"/>
+<path fill="none" stroke="#102E37" stroke-width="3.1800001" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0.84 0 0 0.84 9.49 9.49)" d="M0 -8.3500004L0 -2.21"/>
+<defs>
+<linearGradient id="Firefly-Pure-ArrowCrosshair-6-1" gradientUnits="userSpaceOnUse" x1="-7" y1="-7" x2="7" y2="7">
+<stop offset="0" stop-color="#F1FFFD"/>
+<stop offset="0.33333334" stop-color="#72FEE2"/>
+<stop offset="0.66666669" stop-color="#F1FFFD"/>
+<stop offset="1" stop-color="#1CC99C"/>
+</linearGradient>
+</defs>
+<path fill="none" stroke="url(#Firefly-Pure-ArrowCrosshair-6-1)" stroke-width="1.42" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0.84 0 0 0.84 9.49 9.49)" d="M0 -8.3500004L0 -2.21"/>
+<path fill="none" stroke="#F9FCF1" stroke-width="1.04" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0.84 0 0 0.84 9.49 9.49)" d="M0 -7.96L0 -4.5100002"/>
+<path fill="none" stroke="#F6FFFF" stroke-width="3.96" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.93725491" transform="matrix(0 0.84 -0.84 0 9.49 9.49)" d="M-2.5599999 -6.1999998Q-5.6199999 -5.2199998 -6.1999998 -2.5599999"/>
+<path fill="none" stroke="#102E37" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0 0.84 -0.84 0 9.49 9.49)" d="M-2.5599999 -6.1999998Q-5.6199999 -5.2199998 -6.1999998 -2.5599999"/>
+<defs>
+<linearGradient id="Firefly-Pure-ArrowCrosshair-6-2" gradientUnits="userSpaceOnUse" x1="-7" y1="-7" x2="7" y2="7">
+<stop offset="0" stop-color="#F1FFFD"/>
+<stop offset="0.33333334" stop-color="#72FEE2"/>
+<stop offset="0.66666669" stop-color="#F1FFFD"/>
+<stop offset="1" stop-color="#1CC99C"/>
+</linearGradient>
+</defs>
+<path fill="none" stroke="url(#Firefly-Pure-ArrowCrosshair-6-2)" stroke-width="1.16" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0 0.84 -0.84 0 9.49 9.49)" d="M-2.5599999 -6.1999998Q-5.6199999 -5.2199998 -6.1999998 -2.5599999"/>
+<path fill="none" stroke="#F6FFFF" stroke-width="4.3400002" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.93725491" transform="matrix(0 0.84 -0.84 0 9.49 9.49)" d="M0 -8.3500004L0 -2.21"/>
+<path fill="none" stroke="#102E37" stroke-width="3.1800001" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0 0.84 -0.84 0 9.49 9.49)" d="M0 -8.3500004L0 -2.21"/>
+<defs>
+<linearGradient id="Firefly-Pure-ArrowCrosshair-6-3" gradientUnits="userSpaceOnUse" x1="-7" y1="-7" x2="7" y2="7">
+<stop offset="0" stop-color="#F1FFFD"/>
+<stop offset="0.33333334" stop-color="#72FEE2"/>
+<stop offset="0.66666669" stop-color="#F1FFFD"/>
+<stop offset="1" stop-color="#1CC99C"/>
+</linearGradient>
+</defs>
+<path fill="none" stroke="url(#Firefly-Pure-ArrowCrosshair-6-3)" stroke-width="1.42" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0 0.84 -0.84 0 9.49 9.49)" d="M0 -8.3500004L0 -2.21"/>
+<path fill="none" stroke="#66DAB8" stroke-width="1.04" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0 0.84 -0.84 0 9.49 9.49)" d="M0 -7.96L0 -4.5100002"/>
+<path fill="none" stroke="#F6FFFF" stroke-width="3.96" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.93725491" transform="matrix(-0.84 0 0 -0.84 9.49 9.49)" d="M-2.5599999 -6.1999998Q-5.6199999 -5.2199998 -6.1999998 -2.5599999"/>
+<path fill="none" stroke="#102E37" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" transform="matrix(-0.84 0 0 -0.84 9.49 9.49)" d="M-2.5599999 -6.1999998Q-5.6199999 -5.2199998 -6.1999998 -2.5599999"/>
+<defs>
+<linearGradient id="Firefly-Pure-ArrowCrosshair-6-4" gradientUnits="userSpaceOnUse" x1="-7" y1="-7" x2="7" y2="7">
+<stop offset="0" stop-color="#F1FFFD"/>
+<stop offset="0.33333334" stop-color="#72FEE2"/>
+<stop offset="0.66666669" stop-color="#F1FFFD"/>
+<stop offset="1" stop-color="#1CC99C"/>
+</linearGradient>
+</defs>
+<path fill="none" stroke="url(#Firefly-Pure-ArrowCrosshair-6-4)" stroke-width="1.16" stroke-linecap="round" stroke-linejoin="round" transform="matrix(-0.84 0 0 -0.84 9.49 9.49)" d="M-2.5599999 -6.1999998Q-5.6199999 -5.2199998 -6.1999998 -2.5599999"/>
+<path fill="none" stroke="#F6FFFF" stroke-width="4.3400002" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.93725491" transform="matrix(-0.84 0 0 -0.84 9.49 9.49)" d="M0 -8.3500004L0 -2.21"/>
+<path fill="none" stroke="#102E37" stroke-width="3.1800001" stroke-linecap="round" stroke-linejoin="round" transform="matrix(-0.84 0 0 -0.84 9.49 9.49)" d="M0 -8.3500004L0 -2.21"/>
+<defs>
+<linearGradient id="Firefly-Pure-ArrowCrosshair-6-5" gradientUnits="userSpaceOnUse" x1="-7" y1="-7" x2="7" y2="7">
+<stop offset="0" stop-color="#F1FFFD"/>
+<stop offset="0.33333334" stop-color="#72FEE2"/>
+<stop offset="0.66666669" stop-color="#F1FFFD"/>
+<stop offset="1" stop-color="#1CC99C"/>
+</linearGradient>
+</defs>
+<path fill="none" stroke="url(#Firefly-Pure-ArrowCrosshair-6-5)" stroke-width="1.42" stroke-linecap="round" stroke-linejoin="round" transform="matrix(-0.84 0 0 -0.84 9.49 9.49)" d="M0 -8.3500004L0 -2.21"/>
+<path fill="none" stroke="#1CC89B" stroke-width="1.04" stroke-linecap="round" stroke-linejoin="round" transform="matrix(-0.84 0 0 -0.84 9.49 9.49)" d="M0 -7.96L0 -4.5100002"/>
+<path fill="none" stroke="#F6FFFF" stroke-width="3.96" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.93725491" transform="matrix(0 -0.84 0.84 0 9.49 9.49)" d="M-2.5599999 -6.1999998Q-5.6199999 -5.2199998 -6.1999998 -2.5599999"/>
+<path fill="none" stroke="#102E37" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0 -0.84 0.84 0 9.49 9.49)" d="M-2.5599999 -6.1999998Q-5.6199999 -5.2199998 -6.1999998 -2.5599999"/>
+<defs>
+<linearGradient id="Firefly-Pure-ArrowCrosshair-6-6" gradientUnits="userSpaceOnUse" x1="-7" y1="-7" x2="7" y2="7">
+<stop offset="0" stop-color="#F1FFFD"/>
+<stop offset="0.33333334" stop-color="#72FEE2"/>
+<stop offset="0.66666669" stop-color="#F1FFFD"/>
+<stop offset="1" stop-color="#1CC99C"/>
+</linearGradient>
+</defs>
+<path fill="none" stroke="url(#Firefly-Pure-ArrowCrosshair-6-6)" stroke-width="1.16" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0 -0.84 0.84 0 9.49 9.49)" d="M-2.5599999 -6.1999998Q-5.6199999 -5.2199998 -6.1999998 -2.5599999"/>
+<path fill="none" stroke="#F6FFFF" stroke-width="4.3400002" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.93725491" transform="matrix(0 -0.84 0.84 0 9.49 9.49)" d="M0 -8.3500004L0 -2.21"/>
+<path fill="none" stroke="#102E37" stroke-width="3.1800001" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0 -0.84 0.84 0 9.49 9.49)" d="M0 -8.3500004L0 -2.21"/>
+<defs>
+<linearGradient id="Firefly-Pure-ArrowCrosshair-6-7" gradientUnits="userSpaceOnUse" x1="-7" y1="-7" x2="7" y2="7">
+<stop offset="0" stop-color="#F1FFFD"/>
+<stop offset="0.33333334" stop-color="#72FEE2"/>
+<stop offset="0.66666669" stop-color="#F1FFFD"/>
+<stop offset="1" stop-color="#1CC99C"/>
+</linearGradient>
+</defs>
+<path fill="none" stroke="url(#Firefly-Pure-ArrowCrosshair-6-7)" stroke-width="1.42" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0 -0.84 0.84 0 9.49 9.49)" d="M0 -8.3500004L0 -2.21"/>
+<path fill="none" stroke="#AFEAD4" stroke-width="1.04" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0 -0.84 0.84 0 9.49 9.49)" d="M0 -7.96L0 -4.5100002"/>
+<path fill="none" stroke="#F6FFFF" stroke-width="3.1099999" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.93725491" transform="matrix(0.556933 -0.278466 0.317522 0.635043 9.49 9.49)" d="M0 0L9.9499998 17.450001Q10.73 18.860001 11.03 22.540001Q11.1 23.700001 10.08 23.190001L3.5999999 20.440001Q0 19.299999 -3.5999999 20.440001L-10.08 23.190001Q-11.1 23.700001 -11.03 22.540001Q-10.73 18.860001 -9.9499998 17.450001L0 0Z"/>
+<path fill="none" stroke="#102E37" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0.556933 -0.278466 0.317522 0.635043 9.49 9.49)" d="M0 0L9.9499998 17.450001Q10.73 18.860001 11.03 22.540001Q11.1 23.700001 10.08 23.190001L3.5999999 20.440001Q0 19.299999 -3.5999999 20.440001L-10.08 23.190001Q-11.1 23.700001 -11.03 22.540001Q-10.73 18.860001 -9.9499998 17.450001L0 0Z"/>
+<defs>
+<linearGradient id="Firefly-Pure-ArrowCrosshair-6-8" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="25">
+<stop offset="0" stop-color="#FFFDF3"/>
+<stop offset="0.47999999" stop-color="#F1FFFD"/>
+<stop offset="0.73000002" stop-color="#B6F9EC"/>
+<stop offset="0.85000002" stop-color="#16C799"/>
+<stop offset="1" stop-color="#126660"/>
+</linearGradient>
+</defs>
+<path fill="url(#Firefly-Pure-ArrowCrosshair-6-8)" transform="matrix(0.556933 -0.278466 0.317522 0.635043 9.49 9.49)" d="M0 0L9.9499998 17.450001Q10.73 18.860001 11.03 22.540001Q11.1 23.700001 10.08 23.190001L3.5999999 20.440001Q0 19.299999 -3.5999999 20.440001L-10.08 23.190001Q-11.1 23.700001 -11.03 22.540001Q-10.73 18.860001 -9.9499998 17.450001L0 0Z"/>
+<path fill="none" stroke="#102E37" stroke-width="1.47" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0.556933 -0.278466 0.317522 0.635043 9.49 9.49)" d="M0 0L9.9499998 17.450001Q10.73 18.860001 11.03 22.540001Q11.1 23.700001 10.08 23.190001L3.5999999 20.440001Q0 19.299999 -3.5999999 20.440001L-10.08 23.190001Q-11.1 23.700001 -11.03 22.540001Q-10.73 18.860001 -9.9499998 17.450001L0 0Z"/>
+<clipPath id="Firefly-Pure-ArrowCrosshair-6-9">
+<path d="M9.4899998 9.4899998L20.572235 17.800764Q21.45435 18.47897 22.789909 20.732391Q23.19722 21.449547 22.467213 21.409712L17.985102 21.467804Q15.618168 21.746334 13.975183 23.472763L11.239443 27.023596Q10.833307 27.631504 10.503967 26.87536Q9.5025673 24.454861 9.4892702 23.342247L9.4899998 9.4899998Z"/>
+</clipPath>
+<g clip-path="url(#Firefly-Pure-ArrowCrosshair-6-9)">
+<defs>
+<linearGradient id="Firefly-Pure-ArrowCrosshair-6-10" gradientUnits="userSpaceOnUse" x1="0" y1="1" x2="0" y2="24">
+<stop offset="0" stop-color="#FFFDF3"/>
+<stop offset="0.31999999" stop-color="#DCFFF9"/>
+<stop offset="0.75999999" stop-color="#65FFE0"/>
+<stop offset="1" stop-color="#107F79"/>
+</linearGradient>
+</defs>
+<path fill="url(#Firefly-Pure-ArrowCrosshair-6-10)" transform="matrix(0.556933 -0.278466 0.317522 0.635043 9.49 9.49)" d="M0 1.8L12.9 23.1L12 25L2 18.860001L4.6999998 16.43L0 1.8Z"/>
+<defs>
+<linearGradient id="Firefly-Pure-ArrowCrosshair-6-11" gradientUnits="userSpaceOnUse" x1="0" y1="15" x2="0" y2="23">
+<stop offset="0" stop-color="#126660"/>
+<stop offset="0.5" stop-color="#0A4248"/>
+<stop offset="1" stop-color="#102E37"/>
+</linearGradient>
+</defs>
+<path fill="url(#Firefly-Pure-ArrowCrosshair-6-11)" transform="matrix(0.556933 -0.278466 0.317522 0.635043 9.49 9.49)" d="M0 13L10.4 22.559999L3.4200001 20.200001L0 24L0 13Z"/>
+<defs>
+<linearGradient id="Firefly-Pure-ArrowCrosshair-6-12" gradientUnits="userSpaceOnUse" x1="4" y1="16" x2="9" y2="22">
+<stop offset="0" stop-color="#59F6D5"/>
+<stop offset="1" stop-color="#126660"/>
+</linearGradient>
+</defs>
+<path fill="url(#Firefly-Pure-ArrowCrosshair-6-12)" transform="matrix(0.556933 -0.278466 0.317522 0.635043 9.49 9.49)" d="M3 17.200001L10.45 22.42L8.5200005 18.5L4.3400002 15.76L3 17.200001Z"/>
+<path fill="none" stroke="#FFE4A6" stroke-width="0.57999998" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0.556933 -0.278466 0.317522 0.635043 9.49 9.49)" d="M3.7 18.9L10.1 22.35"/>
+<defs>
+<linearGradient id="Firefly-Pure-ArrowCrosshair-6-13" gradientUnits="userSpaceOnUse" x1="0" y1="5" x2="0" y2="16">
+<stop offset="0" stop-color="#F1FFFD"/>
+<stop offset="0.5" stop-color="#FFFDF3"/>
+<stop offset="1" stop-color="#B6F9EC"/>
+</linearGradient>
+</defs>
+<path fill="url(#Firefly-Pure-ArrowCrosshair-6-13)" transform="matrix(0.556933 -0.278466 0.317522 0.635043 9.49 9.49)" d="M0 1.8L6.27 16.030001L1.64 14.08L0 15.72L0 1.8Z"/>
+<path fill="none" stroke="#F1FFFD" stroke-width="0.75999999" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.85882354" transform="matrix(0.556933 -0.278466 0.317522 0.635043 9.49 9.49)" d="M1.55 5.4499998Q4.8499999 13.39 7.9499998 17.23"/>
+<defs>
+<linearGradient id="Firefly-Pure-ArrowCrosshair-6-14" gradientUnits="userSpaceOnUse" x1="0" y1="1" x2="0" y2="24">
+<stop offset="0" stop-color="#FFFDF3"/>
+<stop offset="0.31999999" stop-color="#DCFFF9"/>
+<stop offset="0.75999999" stop-color="#65FFE0"/>
+<stop offset="1" stop-color="#107F79"/>
+</linearGradient>
+</defs>
+<path fill="url(#Firefly-Pure-ArrowCrosshair-6-14)" transform="matrix(-0.556933 0.278466 0.317522 0.635043 9.49 9.49)" d="M0 1.8L12.9 23.1L12 25L2 18.860001L4.6999998 16.43L0 1.8Z"/>
+<defs>
+<linearGradient id="Firefly-Pure-ArrowCrosshair-6-15" gradientUnits="userSpaceOnUse" x1="0" y1="15" x2="0" y2="23">
+<stop offset="0" stop-color="#126660"/>
+<stop offset="0.5" stop-color="#0A4248"/>
+<stop offset="1" stop-color="#102E37"/>
+</linearGradient>
+</defs>
+<path fill="url(#Firefly-Pure-ArrowCrosshair-6-15)" transform="matrix(-0.556933 0.278466 0.317522 0.635043 9.49 9.49)" d="M0 13L10.4 22.559999L3.4200001 20.200001L0 24L0 13Z"/>
+<defs>
+<linearGradient id="Firefly-Pure-ArrowCrosshair-6-16" gradientUnits="userSpaceOnUse" x1="4" y1="16" x2="9" y2="22">
+<stop offset="0" stop-color="#59F6D5"/>
+<stop offset="1" stop-color="#126660"/>
+</linearGradient>
+</defs>
+<path fill="url(#Firefly-Pure-ArrowCrosshair-6-16)" transform="matrix(-0.556933 0.278466 0.317522 0.635043 9.49 9.49)" d="M3 17.200001L10.45 22.42L8.5200005 18.5L4.3400002 15.76L3 17.200001Z"/>
+<path fill="none" stroke="#FFE4A6" stroke-width="0.57999998" stroke-linecap="round" stroke-linejoin="round" transform="matrix(-0.556933 0.278466 0.317522 0.635043 9.49 9.49)" d="M3.7 18.9L10.1 22.35"/>
+<defs>
+<linearGradient id="Firefly-Pure-ArrowCrosshair-6-17" gradientUnits="userSpaceOnUse" x1="0" y1="5" x2="0" y2="16">
+<stop offset="0" stop-color="#F1FFFD"/>
+<stop offset="0.5" stop-color="#FFFDF3"/>
+<stop offset="1" stop-color="#B6F9EC"/>
+</linearGradient>
+</defs>
+<path fill="url(#Firefly-Pure-ArrowCrosshair-6-17)" transform="matrix(-0.556933 0.278466 0.317522 0.635043 9.49 9.49)" d="M0 1.8L6.27 16.030001L1.64 14.08L0 15.72L0 1.8Z"/>
+<path fill="none" stroke="#F1FFFD" stroke-width="0.75999999" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.85882354" transform="matrix(-0.556933 0.278466 0.317522 0.635043 9.49 9.49)" d="M1.55 5.4499998Q4.8499999 13.39 7.9499998 17.23"/>
+<defs>
+<linearGradient id="Firefly-Pure-ArrowCrosshair-6-18" gradientUnits="userSpaceOnUse" x1="0" y1="3" x2="0" y2="16">
+<stop offset="0" stop-color="#FFFDF3"/>
+<stop offset="0.5" stop-color="#F1FFFD"/>
+<stop offset="1" stop-color="#9DF1DF"/>
+</linearGradient>
+</defs>
+<path fill="url(#Firefly-Pure-ArrowCrosshair-6-18)" transform="matrix(0.556933 -0.278466 0.317522 0.635043 9.49 9.49)" d="M0 2.4000001L1.05 13.5L0 15.75L-1.05 13.5L0 2.4000001Z"/>
+<defs>
+<linearGradient id="Firefly-Pure-ArrowCrosshair-6-19" gradientUnits="userSpaceOnUse" x1="0" y1="1.8624001" x2="0" y2="7.3624001">
+<stop offset="0" stop-color="white" stop-opacity="0"/>
+<stop offset="0.38999999" stop-color="white" stop-opacity="0.29019609"/>
+<stop offset="0.56999999" stop-color="white" stop-opacity="0.43921569"/>
+<stop offset="1" stop-color="white" stop-opacity="0"/>
+</linearGradient>
+</defs>
+<path fill="url(#Firefly-Pure-ArrowCrosshair-6-19)" transform="matrix(0.556933 -0.278466 0.317522 0.635043 9.49 9.49)" d="M0 0L9.9499998 17.450001Q10.73 18.860001 11.03 22.540001Q11.1 23.700001 10.08 23.190001L3.5999999 20.440001Q0 19.299999 -3.5999999 20.440001L-10.08 23.190001Q-11.1 23.700001 -11.03 22.540001Q-10.73 18.860001 -9.9499998 17.450001L0 0Z"/>
+</g>
+<path fill="none" stroke="#102E37" stroke-width="1.47" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0.556933 -0.278466 0.317522 0.635043 9.49 9.49)" d="M0 0L9.9499998 17.450001Q10.73 18.860001 11.03 22.540001Q11.1 23.700001 10.08 23.190001L3.5999999 20.440001Q0 19.299999 -3.5999999 20.440001L-10.08 23.190001Q-11.1 23.700001 -11.03 22.540001Q-10.73 18.860001 -9.9499998 17.450001L0 0Z"/>
+<path fill="none" stroke="#102E37" stroke-width="0.86000001" stroke-linecap="round" stroke-linejoin="round" transform="matrix(2.28616 -1.14308 1.14308 2.28616 15.326 21.1621)" d="M-0.58999997 -0.82999998L0.58999997 -0.82999998L0.82999998 -0.58999997L0.82999998 0.58999997L0.58999997 0.82999998L-0.58999997 0.82999998L-0.82999998 0.58999997L-0.82999998 -0.58999997L-0.58999997 -0.82999998Z"/>
+<path fill="none" stroke="#FFE4A6" stroke-width="0.44999999" stroke-linecap="round" stroke-linejoin="round" transform="matrix(2.28616 -1.14308 1.14308 2.28616 15.326 21.1621)" d="M-0.58999997 -0.82999998L0.58999997 -0.82999998L0.82999998 -0.58999997L0.82999998 0.58999997L0.58999997 0.82999998L-0.58999997 0.82999998L-0.82999998 0.58999997L-0.82999998 -0.58999997L-0.58999997 -0.82999998Z"/>
+<path fill="none" stroke="#0A4248" stroke-width="0.16" stroke-linecap="round" stroke-linejoin="round" transform="matrix(2.28616 -1.14308 1.14308 2.28616 15.326 21.1621)" d="M-0.58999997 -0.82999998L0.58999997 -0.82999998L0.82999998 -0.58999997L0.82999998 0.58999997L0.58999997 0.82999998L-0.58999997 0.82999998L-0.82999998 0.58999997L-0.82999998 -0.58999997L-0.58999997 -0.82999998Z"/>
+<path fill="#009964" transform="matrix(2.28616 -1.14308 1.14308 2.28616 15.326 21.1621)" d="M-0.58999997 -0.82999998L0.58999997 -0.82999998L0.82999998 -0.58999997L0.82999998 0.58999997L0.58999997 0.82999998L-0.58999997 0.82999998L-0.82999998 0.58999997L-0.82999998 -0.58999997L-0.58999997 -0.82999998Z"/>
+<path fill="#58FF9C" transform="matrix(2.28616 -1.14308 1.14308 2.28616 15.326 21.1621)" d="M-0.58999997 -0.82999998L0.58999997 -0.82999998L0.3127 -0.43990001L-0.3127 -0.43990001L-0.58999997 -0.82999998Z"/>
+<path fill="#5EE9A2" transform="matrix(2.28616 -1.14308 1.14308 2.28616 15.326 21.1621)" d="M0.58999997 -0.82999998L0.82999998 -0.58999997L0.43990001 -0.3127L0.3127 -0.43990001L0.58999997 -0.82999998Z"/>
+<path fill="#00AE63" transform="matrix(2.28616 -1.14308 1.14308 2.28616 15.326 21.1621)" d="M0.82999998 -0.58999997L0.82999998 0.58999997L0.43990001 0.3127L0.43990001 -0.3127L0.82999998 -0.58999997Z"/>
+<path fill="#003E37" transform="matrix(2.28616 -1.14308 1.14308 2.28616 15.326 21.1621)" d="M0.82999998 0.58999997L0.58999997 0.82999998L0.3127 0.43990001L0.43990001 0.3127L0.82999998 0.58999997Z"/>
+<path fill="#00CF70" transform="matrix(2.28616 -1.14308 1.14308 2.28616 15.326 21.1621)" d="M0.58999997 0.82999998L-0.58999997 0.82999998L-0.3127 0.43990001L0.3127 0.43990001L0.58999997 0.82999998Z"/>
+<path fill="#003E37" transform="matrix(2.28616 -1.14308 1.14308 2.28616 15.326 21.1621)" d="M-0.58999997 0.82999998L-0.82999998 0.58999997L-0.43990001 0.3127L-0.3127 0.43990001L-0.58999997 0.82999998Z"/>
+<path fill="#00AE63" transform="matrix(2.28616 -1.14308 1.14308 2.28616 15.326 21.1621)" d="M-0.82999998 0.58999997L-0.82999998 -0.58999997L-0.43990001 -0.3127L-0.43990001 0.3127L-0.82999998 0.58999997Z"/>
+<path fill="#5EE9A2" transform="matrix(2.28616 -1.14308 1.14308 2.28616 15.326 21.1621)" d="M-0.82999998 -0.58999997L-0.58999997 -0.82999998L-0.3127 -0.43990001L-0.43990001 -0.3127L-0.82999998 -0.58999997Z"/>
+<defs>
+<radialGradient id="Firefly-Pure-ArrowCrosshair-6-20" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="0.69999999">
+<stop offset="0" stop-color="#00C66E"/>
+<stop offset="0.5" stop-color="#25D17D"/>
+<stop offset="1" stop-color="#005C43"/>
+</radialGradient>
+</defs>
+<path fill="url(#Firefly-Pure-ArrowCrosshair-6-20)" transform="matrix(2.28616 -1.14308 1.14308 2.28616 15.326 21.1621)" d="M-0.3127 -0.43990001L0.3127 -0.43990001L0.43990001 -0.3127L0.43990001 0.3127L0.3127 0.43990001L-0.3127 0.43990001L-0.43990001 0.3127L-0.43990001 -0.3127L-0.3127 -0.43990001Z"/>
+<path fill="none" stroke="#B1FFCE" stroke-width="0.066" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.5529412" transform="matrix(2.28616 -1.14308 1.14308 2.28616 15.326 21.1621)" d="M-0.58999997 -0.82999998L0.58999997 -0.82999998L0.82999998 -0.58999997L0.82999998 0.58999997L0.58999997 0.82999998L-0.58999997 0.82999998L-0.82999998 0.58999997L-0.82999998 -0.58999997L-0.58999997 -0.82999998Z"/>
+<defs>
+<radialGradient id="Firefly-Pure-ArrowCrosshair-6-21" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1.25">
+<stop offset="0" stop-color="white" stop-opacity="0.89019608"/>
+<stop offset="1" stop-color="white" stop-opacity="0"/>
+</radialGradient>
+</defs>
+<path fill="url(#Firefly-Pure-ArrowCrosshair-6-21)" transform="matrix(0.986728 -0.493364 0.493364 0.986728 14.9649 20.4398)" d="M1.25 0Q1.2500001 0.061408564 1.243981 0.12252143Q1.2379619 0.1836343 1.2259816 0.2438629Q1.2140014 0.30409151 1.1961755 0.36285585Q1.1783495 0.42162019 1.1548494 0.47835428Q1.1313494 0.53508842 1.1024016 0.58924592Q1.0734539 0.64340341 1.039337 0.69446278Q1.0052203 0.74552214 0.96626318 0.79299164Q0.92730594 0.84046108 0.88388348 0.88388348Q0.84046108 0.92730594 0.79299164 0.96626306Q0.74552214 1.0052202 0.69446278 1.0393369Q0.64340341 1.0734538 0.58924592 1.1024016Q0.53508842 1.1313493 0.47835428 1.1548493Q0.42162019 1.1783495 0.36285585 1.1961755Q0.30409151 1.2140014 0.2438629 1.2259815Q0.1836343 1.2379618 0.12252143 1.243981Q0.061408564 1.25 0 1.25Q-0.061408564 1.25 -0.12252143 1.243981Q-0.1836343 1.2379619 -0.2438629 1.2259816Q-0.30409151 1.2140014 -0.36285585 1.1961755Q-0.42162019 1.1783495 -0.47835428 1.1548494Q-0.53508842 1.1313494 -0.58924592 1.1024016Q-0.64340341 1.0734539 -0.69446278 1.039337Q-0.74552214 1.0052203 -0.79299164 0.96626318Q-0.84046108 0.92730594 -0.88388348 0.88388348Q-0.92730594 0.84046108 -0.96626306 0.79299164Q-1.0052202 0.74552214 -1.0393369 0.69446278Q-1.0734538 0.64340341 -1.1024016 0.58924592Q-1.1313493 0.53508842 -1.1548493 0.47835428Q-1.1783495 0.42162019 -1.1961755 0.36285585Q-1.2140014 0.30409151 -1.2259815 0.2438629Q-1.2379618 0.1836343 -1.243981 0.12252143Q-1.2500001 0.061408564 -1.25 0Q-1.2500001 -0.061408564 -1.243981 -0.12252143Q-1.2379619 -0.1836343 -1.2259816 -0.2438629Q-1.2140014 -0.30409151 -1.1961755 -0.36285585Q-1.1783495 -0.42162019 -1.1548494 -0.47835428Q-1.1313494 -0.53508842 -1.1024016 -0.58924592Q-1.0734539 -0.64340341 -1.039337 -0.69446278Q-1.0052203 -0.74552214 -0.96626318 -0.79299164Q-0.92730594 -0.84046108 -0.88388348 -0.88388348Q-0.84046108 -0.92730594 -0.79299164 -0.96626306Q-0.74552214 -1.0052202 -0.69446278 -1.0393369Q-0.64340341 -1.0734538 -0.58924592 -1.1024016Q-0.53508842 -1.1313493 -0.47835428 -1.1548493Q-0.42162019 -1.1783495 -0.36285585 -1.1961755Q-0.30409151 -1.2140014 -0.2438629 -1.2259815Q-0.1836343 -1.2379618 -0.12252143 -1.243981Q-0.061408564 -1.25 0 -1.25Q0.061408564 -1.25 0.12252143 -1.243981Q0.1836343 -1.2379619 0.2438629 -1.2259816Q0.30409151 -1.2140014 0.36285585 -1.1961755Q0.42162019 -1.1783495 0.47835428 -1.1548494Q0.53508842 -1.1313494 0.58924592 -1.1024016Q0.64340341 -1.0734539 0.69446278 -1.039337Q0.74552214 -1.0052203 0.79299164 -0.96626318Q0.84046108 -0.92730594 0.88388348 -0.88388348Q0.92730594 -0.84046108 0.96626306 -0.79299164Q1.0052202 -0.74552214 1.0393369 -0.69446278Q1.0734538 -0.64340341 1.1024016 -0.58924592Q1.1313493 -0.53508842 1.1548493 -0.47835428Q1.1783495 -0.42162019 1.1961755 -0.36285585Q1.2140014 -0.30409151 1.2259815 -0.2438629Q1.2379618 -0.1836343 1.243981 -0.12252143Q1.2500001 -0.061408564 1.25 0Z"/>
+<path fill="white" fill-opacity="0.98823529" transform="matrix(0.986728 -0.493364 0.493364 0.986728 14.9649 20.4398)" d="M0 -1Q0.1118 -0.1118 0.80000001 0Q0.1118 0.1118 0 1Q-0.1118 0.1118 -0.80000001 0Q-0.1118 -0.1118 0 -1Z"/>
+<defs>
+<radialGradient id="Firefly-Pure-ArrowCrosshair-6-22" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1.25">
+<stop offset="0" stop-color="white" stop-opacity="0.84313726"/>
+<stop offset="1" stop-color="white" stop-opacity="0"/>
+</radialGradient>
+</defs>
+<path fill="url(#Firefly-Pure-ArrowCrosshair-6-22)" transform="matrix(0.722234 -0.361117 0.411764 0.823528 17.4672 17.9517)" d="M1.25 0Q1.2500001 0.061408564 1.243981 0.12252143Q1.2379619 0.1836343 1.2259816 0.2438629Q1.2140014 0.30409151 1.1961755 0.36285585Q1.1783495 0.42162019 1.1548494 0.47835428Q1.1313494 0.53508842 1.1024016 0.58924592Q1.0734539 0.64340341 1.039337 0.69446278Q1.0052203 0.74552214 0.96626318 0.79299164Q0.92730594 0.84046108 0.88388348 0.88388348Q0.84046108 0.92730594 0.79299164 0.96626306Q0.74552214 1.0052202 0.69446278 1.0393369Q0.64340341 1.0734538 0.58924592 1.1024016Q0.53508842 1.1313493 0.47835428 1.1548493Q0.42162019 1.1783495 0.36285585 1.1961755Q0.30409151 1.2140014 0.2438629 1.2259815Q0.1836343 1.2379618 0.12252143 1.243981Q0.061408564 1.25 0 1.25Q-0.061408564 1.25 -0.12252143 1.243981Q-0.1836343 1.2379619 -0.2438629 1.2259816Q-0.30409151 1.2140014 -0.36285585 1.1961755Q-0.42162019 1.1783495 -0.47835428 1.1548494Q-0.53508842 1.1313494 -0.58924592 1.1024016Q-0.64340341 1.0734539 -0.69446278 1.039337Q-0.74552214 1.0052203 -0.79299164 0.96626318Q-0.84046108 0.92730594 -0.88388348 0.88388348Q-0.92730594 0.84046108 -0.96626306 0.79299164Q-1.0052202 0.74552214 -1.0393369 0.69446278Q-1.0734538 0.64340341 -1.1024016 0.58924592Q-1.1313493 0.53508842 -1.1548493 0.47835428Q-1.1783495 0.42162019 -1.1961755 0.36285585Q-1.2140014 0.30409151 -1.2259815 0.2438629Q-1.2379618 0.1836343 -1.243981 0.12252143Q-1.2500001 0.061408564 -1.25 0Q-1.2500001 -0.061408564 -1.243981 -0.12252143Q-1.2379619 -0.1836343 -1.2259816 -0.2438629Q-1.2140014 -0.30409151 -1.1961755 -0.36285585Q-1.1783495 -0.42162019 -1.1548494 -0.47835428Q-1.1313494 -0.53508842 -1.1024016 -0.58924592Q-1.0734539 -0.64340341 -1.039337 -0.69446278Q-1.0052203 -0.74552214 -0.96626318 -0.79299164Q-0.92730594 -0.84046108 -0.88388348 -0.88388348Q-0.84046108 -0.92730594 -0.79299164 -0.96626306Q-0.74552214 -1.0052202 -0.69446278 -1.0393369Q-0.64340341 -1.0734538 -0.58924592 -1.1024016Q-0.53508842 -1.1313493 -0.47835428 -1.1548493Q-0.42162019 -1.1783495 -0.36285585 -1.1961755Q-0.30409151 -1.2140014 -0.2438629 -1.2259815Q-0.1836343 -1.2379618 -0.12252143 -1.243981Q-0.061408564 -1.25 0 -1.25Q0.061408564 -1.25 0.12252143 -1.243981Q0.1836343 -1.2379619 0.2438629 -1.2259816Q0.30409151 -1.2140014 0.36285585 -1.1961755Q0.42162019 -1.1783495 0.47835428 -1.1548494Q0.53508842 -1.1313494 0.58924592 -1.1024016Q0.64340341 -1.0734539 0.69446278 -1.039337Q0.74552214 -1.0052203 0.79299164 -0.96626318Q0.84046108 -0.92730594 0.88388348 -0.88388348Q0.92730594 -0.84046108 0.96626306 -0.79299164Q1.0052202 -0.74552214 1.0393369 -0.69446278Q1.0734538 -0.64340341 1.1024016 -0.58924592Q1.1313493 -0.53508842 1.1548493 -0.47835428Q1.1783495 -0.42162019 1.1961755 -0.36285585Q1.2140014 -0.30409151 1.2259815 -0.2438629Q1.2379618 -0.1836343 1.243981 -0.12252143Q1.2500001 -0.061408564 1.25 0Z"/>
+<path fill="white" fill-opacity="0.93725491" transform="matrix(0.722234 -0.361117 0.411764 0.823528 17.4672 17.9517)" d="M0 -1Q0.1118 -0.1118 0.80000001 0Q0.1118 0.1118 0 1Q-0.1118 0.1118 -0.80000001 0Q-0.1118 -0.1118 0 -1Z"/>
+<defs>
+<radialGradient id="Firefly-Pure-ArrowCrosshair-6-23" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1.25">
+<stop offset="0" stop-color="white" stop-opacity="0.84313726"/>
+<stop offset="1" stop-color="white" stop-opacity="0"/>
+</radialGradient>
+</defs>
+<path fill="url(#Firefly-Pure-ArrowCrosshair-6-23)" transform="matrix(-0.722234 0.361117 0.411764 0.823528 11.473 20.9488)" d="M1.25 0Q1.2500001 0.061408564 1.243981 0.12252143Q1.2379619 0.1836343 1.2259816 0.2438629Q1.2140014 0.30409151 1.1961755 0.36285585Q1.1783495 0.42162019 1.1548494 0.47835428Q1.1313494 0.53508842 1.1024016 0.58924592Q1.0734539 0.64340341 1.039337 0.69446278Q1.0052203 0.74552214 0.96626318 0.79299164Q0.92730594 0.84046108 0.88388348 0.88388348Q0.84046108 0.92730594 0.79299164 0.96626306Q0.74552214 1.0052202 0.69446278 1.0393369Q0.64340341 1.0734538 0.58924592 1.1024016Q0.53508842 1.1313493 0.47835428 1.1548493Q0.42162019 1.1783495 0.36285585 1.1961755Q0.30409151 1.2140014 0.2438629 1.2259815Q0.1836343 1.2379618 0.12252143 1.243981Q0.061408564 1.25 0 1.25Q-0.061408564 1.25 -0.12252143 1.243981Q-0.1836343 1.2379619 -0.2438629 1.2259816Q-0.30409151 1.2140014 -0.36285585 1.1961755Q-0.42162019 1.1783495 -0.47835428 1.1548494Q-0.53508842 1.1313494 -0.58924592 1.1024016Q-0.64340341 1.0734539 -0.69446278 1.039337Q-0.74552214 1.0052203 -0.79299164 0.96626318Q-0.84046108 0.92730594 -0.88388348 0.88388348Q-0.92730594 0.84046108 -0.96626306 0.79299164Q-1.0052202 0.74552214 -1.0393369 0.69446278Q-1.0734538 0.64340341 -1.1024016 0.58924592Q-1.1313493 0.53508842 -1.1548493 0.47835428Q-1.1783495 0.42162019 -1.1961755 0.36285585Q-1.2140014 0.30409151 -1.2259815 0.2438629Q-1.2379618 0.1836343 -1.243981 0.12252143Q-1.2500001 0.061408564 -1.25 0Q-1.2500001 -0.061408564 -1.243981 -0.12252143Q-1.2379619 -0.1836343 -1.2259816 -0.2438629Q-1.2140014 -0.30409151 -1.1961755 -0.36285585Q-1.1783495 -0.42162019 -1.1548494 -0.47835428Q-1.1313494 -0.53508842 -1.1024016 -0.58924592Q-1.0734539 -0.64340341 -1.039337 -0.69446278Q-1.0052203 -0.74552214 -0.96626318 -0.79299164Q-0.92730594 -0.84046108 -0.88388348 -0.88388348Q-0.84046108 -0.92730594 -0.79299164 -0.96626306Q-0.74552214 -1.0052202 -0.69446278 -1.0393369Q-0.64340341 -1.0734538 -0.58924592 -1.1024016Q-0.53508842 -1.1313493 -0.47835428 -1.1548493Q-0.42162019 -1.1783495 -0.36285585 -1.1961755Q-0.30409151 -1.2140014 -0.2438629 -1.2259815Q-0.1836343 -1.2379618 -0.12252143 -1.243981Q-0.061408564 -1.25 0 -1.25Q0.061408564 -1.25 0.12252143 -1.243981Q0.1836343 -1.2379619 0.2438629 -1.2259816Q0.30409151 -1.2140014 0.36285585 -1.1961755Q0.42162019 -1.1783495 0.47835428 -1.1548494Q0.53508842 -1.1313494 0.58924592 -1.1024016Q0.64340341 -1.0734539 0.69446278 -1.039337Q0.74552214 -1.0052203 0.79299164 -0.96626318Q0.84046108 -0.92730594 0.88388348 -0.88388348Q0.92730594 -0.84046108 0.96626306 -0.79299164Q1.0052202 -0.74552214 1.0393369 -0.69446278Q1.0734538 -0.64340341 1.1024016 -0.58924592Q1.1313493 -0.53508842 1.1548493 -0.47835428Q1.1783495 -0.42162019 1.1961755 -0.36285585Q1.2140014 -0.30409151 1.2259815 -0.2438629Q1.2379618 -0.1836343 1.243981 -0.12252143Q1.2500001 -0.061408564 1.25 0Z"/>
+<path fill="white" fill-opacity="0.93725491" transform="matrix(-0.722234 0.361117 0.411764 0.823528 11.473 20.9488)" d="M0 -1Q0.1118 -0.1118 0.80000001 0Q0.1118 0.1118 0 1Q-0.1118 0.1118 -0.80000001 0Q-0.1118 -0.1118 0 -1Z"/>
+</svg>

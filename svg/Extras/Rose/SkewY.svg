@@ -1,0 +1,180 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 32 32" data-hotspot="16 16" data-frame="6">
+<title>Cyrene-Pure / SkewY · 垂直斜切</title>
+<path fill="none" stroke="#FFF9FF" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.94901961" transform="matrix(0 1 -1 0 16 16)" d="M-4.1199999 -5.8699999L9.3500004 -5.8699999L4.1199999 5.8699999L-9.3500004 5.8699999L-4.1199999 -5.8699999Z"/>
+<path fill="none" stroke="#40283E" stroke-width="1.52" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0 1 -1 0 16 16)" d="M-4.1199999 -5.8699999L9.3500004 -5.8699999L4.1199999 5.8699999L-9.3500004 5.8699999L-4.1199999 -5.8699999Z"/>
+<defs>
+<linearGradient id="Cyrene-Pure-SkewY-6-0" gradientUnits="userSpaceOnUse" x1="-4" y1="-6" x2="4" y2="6">
+<stop offset="0" stop-color="#FFFDF3"/>
+<stop offset="0.25" stop-color="#FFF0F8"/>
+<stop offset="0.5" stop-color="#FFCEE4"/>
+<stop offset="0.75" stop-color="#FBAED2"/>
+<stop offset="1" stop-color="#9460A8"/>
+</linearGradient>
+</defs>
+<path fill="url(#Cyrene-Pure-SkewY-6-0)" transform="matrix(0 1 -1 0 16 16)" d="M-4.1199999 -5.8699999L9.3500004 -5.8699999L4.1199999 5.8699999L-9.3500004 5.8699999L-4.1199999 -5.8699999Z"/>
+<path fill="none" stroke="#40283E" stroke-width="1.2768" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0 1 -1 0 16 16)" d="M-4.1199999 -5.8699999L9.3500004 -5.8699999L4.1199999 5.8699999L-9.3500004 5.8699999L-4.1199999 -5.8699999Z"/>
+<clipPath id="Cyrene-Pure-SkewY-6-1">
+<path d="M21.869999 11.88L21.869999 25.35L10.13 20.119999L10.13 6.6499996L21.869999 11.88Z"/>
+</clipPath>
+<g clip-path="url(#Cyrene-Pure-SkewY-6-1)">
+<defs>
+<linearGradient id="Cyrene-Pure-SkewY-6-2" gradientUnits="userSpaceOnUse" x1="0" y1="-5.5296001" x2="0" y2="-2.5295999">
+<stop offset="0" stop-color="white" stop-opacity="0"/>
+<stop offset="0.38999999" stop-color="white" stop-opacity="0.3764706"/>
+<stop offset="0.56999999" stop-color="white" stop-opacity="0.57254905"/>
+<stop offset="1" stop-color="white" stop-opacity="0"/>
+</linearGradient>
+</defs>
+<path fill="url(#Cyrene-Pure-SkewY-6-2)" transform="matrix(0 1 -1 0 16 16)" d="M-4.1199999 -5.8699999L9.3500004 -5.8699999L4.1199999 5.8699999L-9.3500004 5.8699999L-4.1199999 -5.8699999Z"/>
+</g>
+<path fill="none" stroke="#40283E" stroke-width="1.2464" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0 1 -1 0 16 16)" d="M-4.1199999 -5.8699999L9.3500004 -5.8699999L4.1199999 5.8699999L-9.3500004 5.8699999L-4.1199999 -5.8699999Z"/>
+<path fill="none" stroke="#40283E" stroke-width="0.86000001" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0 2.77 -2.77 0 16 16)" d="M-0.12 -1L0.12 -1L1 -0.12L1 0.12L0.12 1L-0.12 1L-1 0.12L-1 -0.12L-0.12 -1Z"/>
+<path fill="none" stroke="#FFE3B0" stroke-width="0.44999999" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0 2.77 -2.77 0 16 16)" d="M-0.12 -1L0.12 -1L1 -0.12L1 0.12L0.12 1L-0.12 1L-1 0.12L-1 -0.12L-0.12 -1Z"/>
+<path fill="none" stroke="#5B365A" stroke-width="0.16" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0 2.77 -2.77 0 16 16)" d="M-0.12 -1L0.12 -1L1 -0.12L1 0.12L0.12 1L-0.12 1L-1 0.12L-1 -0.12L-0.12 -1Z"/>
+<path fill="#A451D4" transform="matrix(0 2.77 -2.77 0 16 16)" d="M-0.12 -1L0.12 -1L1 -0.12L1 0.12L0.12 1L-0.12 1L-1 0.12L-1 -0.12L-0.12 -1Z"/>
+<path fill="#B273DD" transform="matrix(0 2.77 -2.77 0 16 16)" d="M-0.12 -1L0.12 -1L0.063600004 -0.52999997L-0.063600004 -0.52999997L-0.12 -1Z"/>
+<path fill="#E8BAF9" transform="matrix(0 2.77 -2.77 0 16 16)" d="M0.12 -1L1 -0.12L0.52999997 -0.063600004L0.063600004 -0.52999997L0.12 -1Z"/>
+<path fill="#4F2571" transform="matrix(0 2.77 -2.77 0 16 16)" d="M1 -0.12L1 0.12L0.52999997 0.063600004L0.52999997 -0.063600004L1 -0.12Z"/>
+<path fill="#A451D4" transform="matrix(0 2.77 -2.77 0 16 16)" d="M1 0.12L0.12 1L0.063600004 0.52999997L0.52999997 0.063600004L1 0.12Z"/>
+<path fill="#B273DD" transform="matrix(0 2.77 -2.77 0 16 16)" d="M0.12 1L-0.12 1L-0.063600004 0.52999997L0.063600004 0.52999997L0.12 1Z"/>
+<path fill="#E8BAF9" transform="matrix(0 2.77 -2.77 0 16 16)" d="M-0.12 1L-1 0.12L-0.52999997 0.063600004L-0.063600004 0.52999997L-0.12 1Z"/>
+<path fill="#4F2571" transform="matrix(0 2.77 -2.77 0 16 16)" d="M-1 0.12L-1 -0.12L-0.52999997 -0.063600004L-0.52999997 0.063600004L-1 0.12Z"/>
+<path fill="#A451D4" transform="matrix(0 2.77 -2.77 0 16 16)" d="M-1 -0.12L-0.12 -1L-0.063600004 -0.52999997L-0.52999997 -0.063600004L-1 -0.12Z"/>
+<defs>
+<radialGradient id="Cyrene-Pure-SkewY-6-3" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="0.69999999">
+<stop offset="0" stop-color="#C784F5"/>
+<stop offset="0.5" stop-color="#D68AE9"/>
+<stop offset="1" stop-color="#6D3394"/>
+</radialGradient>
+</defs>
+<path fill="url(#Cyrene-Pure-SkewY-6-3)" transform="matrix(0 2.77 -2.77 0 16 16)" d="M-0.063600004 -0.52999997L0.063600004 -0.52999997L0.52999997 -0.063600004L0.52999997 0.063600004L0.063600004 0.52999997L-0.063600004 0.52999997L-0.52999997 0.063600004L-0.52999997 -0.063600004L-0.063600004 -0.52999997Z"/>
+<path fill="none" stroke="#FFE2F8" stroke-width="0.066" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.5529412" transform="matrix(0 2.77 -2.77 0 16 16)" d="M-0.12 -1L0.12 -1L1 -0.12L1 0.12L0.12 1L-0.12 1L-1 0.12L-1 -0.12L-0.12 -1Z"/>
+<defs>
+<radialGradient id="Cyrene-Pure-SkewY-6-4" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1.25">
+<stop offset="0" stop-color="white" stop-opacity="0.89019608"/>
+<stop offset="1" stop-color="white" stop-opacity="0"/>
+</radialGradient>
+</defs>
+<path fill="url(#Cyrene-Pure-SkewY-6-4)" transform="matrix(-0.670476 0.670476 -0.670476 -0.670476 17.0803 15.2244)" d="M1.25 0Q1.2500001 0.061408564 1.243981 0.12252143Q1.2379619 0.1836343 1.2259816 0.2438629Q1.2140014 0.30409151 1.1961755 0.36285585Q1.1783495 0.42162019 1.1548494 0.47835428Q1.1313494 0.53508842 1.1024016 0.58924592Q1.0734539 0.64340341 1.039337 0.69446278Q1.0052203 0.74552214 0.96626318 0.79299164Q0.92730594 0.84046108 0.88388348 0.88388348Q0.84046108 0.92730594 0.79299164 0.96626306Q0.74552214 1.0052202 0.69446278 1.0393369Q0.64340341 1.0734538 0.58924592 1.1024016Q0.53508842 1.1313493 0.47835428 1.1548493Q0.42162019 1.1783495 0.36285585 1.1961755Q0.30409151 1.2140014 0.2438629 1.2259815Q0.1836343 1.2379618 0.12252143 1.243981Q0.061408564 1.25 0 1.25Q-0.061408564 1.25 -0.12252143 1.243981Q-0.1836343 1.2379619 -0.2438629 1.2259816Q-0.30409151 1.2140014 -0.36285585 1.1961755Q-0.42162019 1.1783495 -0.47835428 1.1548494Q-0.53508842 1.1313494 -0.58924592 1.1024016Q-0.64340341 1.0734539 -0.69446278 1.039337Q-0.74552214 1.0052203 -0.79299164 0.96626318Q-0.84046108 0.92730594 -0.88388348 0.88388348Q-0.92730594 0.84046108 -0.96626306 0.79299164Q-1.0052202 0.74552214 -1.0393369 0.69446278Q-1.0734538 0.64340341 -1.1024016 0.58924592Q-1.1313493 0.53508842 -1.1548493 0.47835428Q-1.1783495 0.42162019 -1.1961755 0.36285585Q-1.2140014 0.30409151 -1.2259815 0.2438629Q-1.2379618 0.1836343 -1.243981 0.12252143Q-1.2500001 0.061408564 -1.25 0Q-1.2500001 -0.061408564 -1.243981 -0.12252143Q-1.2379619 -0.1836343 -1.2259816 -0.2438629Q-1.2140014 -0.30409151 -1.1961755 -0.36285585Q-1.1783495 -0.42162019 -1.1548494 -0.47835428Q-1.1313494 -0.53508842 -1.1024016 -0.58924592Q-1.0734539 -0.64340341 -1.039337 -0.69446278Q-1.0052203 -0.74552214 -0.96626318 -0.79299164Q-0.92730594 -0.84046108 -0.88388348 -0.88388348Q-0.84046108 -0.92730594 -0.79299164 -0.96626306Q-0.74552214 -1.0052202 -0.69446278 -1.0393369Q-0.64340341 -1.0734538 -0.58924592 -1.1024016Q-0.53508842 -1.1313493 -0.47835428 -1.1548493Q-0.42162019 -1.1783495 -0.36285585 -1.1961755Q-0.30409151 -1.2140014 -0.2438629 -1.2259815Q-0.1836343 -1.2379618 -0.12252143 -1.243981Q-0.061408564 -1.25 0 -1.25Q0.061408564 -1.25 0.12252143 -1.243981Q0.1836343 -1.2379619 0.2438629 -1.2259816Q0.30409151 -1.2140014 0.36285585 -1.1961755Q0.42162019 -1.1783495 0.47835428 -1.1548494Q0.53508842 -1.1313494 0.58924592 -1.1024016Q0.64340341 -1.0734539 0.69446278 -1.039337Q0.74552214 -1.0052203 0.79299164 -0.96626318Q0.84046108 -0.92730594 0.88388348 -0.88388348Q0.92730594 -0.84046108 0.96626306 -0.79299164Q1.0052202 -0.74552214 1.0393369 -0.69446278Q1.0734538 -0.64340341 1.1024016 -0.58924592Q1.1313493 -0.53508842 1.1548493 -0.47835428Q1.1783495 -0.42162019 1.1961755 -0.36285585Q1.2140014 -0.30409151 1.2259815 -0.2438629Q1.2379618 -0.1836343 1.243981 -0.12252143Q1.2500001 -0.061408564 1.25 0Z"/>
+<path fill="white" fill-opacity="0.98823529" transform="matrix(-0.670476 0.670476 -0.670476 -0.670476 17.0803 15.2244)" d="M0 -1Q0.1118 -0.1118 0.80000001 0Q0.1118 0.1118 0 1Q-0.1118 0.1118 -0.80000001 0Q-0.1118 -0.1118 0 -1Z"/>
+<defs>
+<radialGradient id="Cyrene-Pure-SkewY-6-5" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1.25">
+<stop offset="0" stop-color="white" stop-opacity="0.89019608"/>
+<stop offset="1" stop-color="white" stop-opacity="0"/>
+</radialGradient>
+</defs>
+<path fill="url(#Cyrene-Pure-SkewY-6-5)" transform="matrix(0.670476 -0.670476 0.670476 0.670476 14.9197 16.7756)" d="M1.25 0Q1.2500001 0.061408564 1.243981 0.12252143Q1.2379619 0.1836343 1.2259816 0.2438629Q1.2140014 0.30409151 1.1961755 0.36285585Q1.1783495 0.42162019 1.1548494 0.47835428Q1.1313494 0.53508842 1.1024016 0.58924592Q1.0734539 0.64340341 1.039337 0.69446278Q1.0052203 0.74552214 0.96626318 0.79299164Q0.92730594 0.84046108 0.88388348 0.88388348Q0.84046108 0.92730594 0.79299164 0.96626306Q0.74552214 1.0052202 0.69446278 1.0393369Q0.64340341 1.0734538 0.58924592 1.1024016Q0.53508842 1.1313493 0.47835428 1.1548493Q0.42162019 1.1783495 0.36285585 1.1961755Q0.30409151 1.2140014 0.2438629 1.2259815Q0.1836343 1.2379618 0.12252143 1.243981Q0.061408564 1.25 0 1.25Q-0.061408564 1.25 -0.12252143 1.243981Q-0.1836343 1.2379619 -0.2438629 1.2259816Q-0.30409151 1.2140014 -0.36285585 1.1961755Q-0.42162019 1.1783495 -0.47835428 1.1548494Q-0.53508842 1.1313494 -0.58924592 1.1024016Q-0.64340341 1.0734539 -0.69446278 1.039337Q-0.74552214 1.0052203 -0.79299164 0.96626318Q-0.84046108 0.92730594 -0.88388348 0.88388348Q-0.92730594 0.84046108 -0.96626306 0.79299164Q-1.0052202 0.74552214 -1.0393369 0.69446278Q-1.0734538 0.64340341 -1.1024016 0.58924592Q-1.1313493 0.53508842 -1.1548493 0.47835428Q-1.1783495 0.42162019 -1.1961755 0.36285585Q-1.2140014 0.30409151 -1.2259815 0.2438629Q-1.2379618 0.1836343 -1.243981 0.12252143Q-1.2500001 0.061408564 -1.25 0Q-1.2500001 -0.061408564 -1.243981 -0.12252143Q-1.2379619 -0.1836343 -1.2259816 -0.2438629Q-1.2140014 -0.30409151 -1.1961755 -0.36285585Q-1.1783495 -0.42162019 -1.1548494 -0.47835428Q-1.1313494 -0.53508842 -1.1024016 -0.58924592Q-1.0734539 -0.64340341 -1.039337 -0.69446278Q-1.0052203 -0.74552214 -0.96626318 -0.79299164Q-0.92730594 -0.84046108 -0.88388348 -0.88388348Q-0.84046108 -0.92730594 -0.79299164 -0.96626306Q-0.74552214 -1.0052202 -0.69446278 -1.0393369Q-0.64340341 -1.0734538 -0.58924592 -1.1024016Q-0.53508842 -1.1313493 -0.47835428 -1.1548493Q-0.42162019 -1.1783495 -0.36285585 -1.1961755Q-0.30409151 -1.2140014 -0.2438629 -1.2259815Q-0.1836343 -1.2379618 -0.12252143 -1.243981Q-0.061408564 -1.25 0 -1.25Q0.061408564 -1.25 0.12252143 -1.243981Q0.1836343 -1.2379619 0.2438629 -1.2259816Q0.30409151 -1.2140014 0.36285585 -1.1961755Q0.42162019 -1.1783495 0.47835428 -1.1548494Q0.53508842 -1.1313494 0.58924592 -1.1024016Q0.64340341 -1.0734539 0.69446278 -1.039337Q0.74552214 -1.0052203 0.79299164 -0.96626318Q0.84046108 -0.92730594 0.88388348 -0.88388348Q0.92730594 -0.84046108 0.96626306 -0.79299164Q1.0052202 -0.74552214 1.0393369 -0.69446278Q1.0734538 -0.64340341 1.1024016 -0.58924592Q1.1313493 -0.53508842 1.1548493 -0.47835428Q1.1783495 -0.42162019 1.1961755 -0.36285585Q1.2140014 -0.30409151 1.2259815 -0.2438629Q1.2379618 -0.1836343 1.243981 -0.12252143Q1.2500001 -0.061408564 1.25 0Z"/>
+<path fill="white" fill-opacity="0.98823529" transform="matrix(0.670476 -0.670476 0.670476 0.670476 14.9197 16.7756)" d="M0 -1Q0.1118 -0.1118 0.80000001 0Q0.1118 0.1118 0 1Q-0.1118 0.1118 -0.80000001 0Q-0.1118 -0.1118 0 -1Z"/>
+<path fill="none" stroke="#FFF9FF" stroke-width="4.4299998" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.94901961" transform="matrix(0 1 -1 0 16 16)" d="M-8.9799995 -9.79L6.3200002 -9.79"/>
+<path fill="none" stroke="#40283E" stroke-width="3.27" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0 1 -1 0 16 16)" d="M-8.9799995 -9.79L6.3200002 -9.79"/>
+<defs>
+<linearGradient id="Cyrene-Pure-SkewY-6-6" gradientUnits="userSpaceOnUse" x1="-7" y1="-7" x2="7" y2="7">
+<stop offset="0" stop-color="#FFF9FF"/>
+<stop offset="0.33333334" stop-color="#FFBBDA"/>
+<stop offset="0.66666669" stop-color="#FFF9FF"/>
+<stop offset="1" stop-color="#E982B6"/>
+</linearGradient>
+</defs>
+<path fill="none" stroke="url(#Cyrene-Pure-SkewY-6-6)" stroke-width="1.3099999" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0 1 -1 0 16 16)" d="M-8.9799995 -9.79L6.3200002 -9.79"/>
+<path fill="none" stroke="#FFF9FF" stroke-width="3.1400001" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.94901961" transform="matrix(-0.536 0 0 -0.536 25.79 23.36)" d="M0 -5.9000001L5.7399998 2.3Q6.2199998 3.4400001 5.04 3.0999999L0 1.61L-5.04 3.0999999Q-6.2199998 3.4400001 -5.7399998 2.3L0 -5.9000001Z"/>
+<path fill="none" stroke="#40283E" stroke-width="1.58" stroke-linecap="round" stroke-linejoin="round" transform="matrix(-0.536 0 0 -0.536 25.79 23.36)" d="M0 -5.9000001L5.7399998 2.3Q6.2199998 3.4400001 5.04 3.0999999L0 1.61L-5.04 3.0999999Q-6.2199998 3.4400001 -5.7399998 2.3L0 -5.9000001Z"/>
+<defs>
+<linearGradient id="Cyrene-Pure-SkewY-6-7" gradientUnits="userSpaceOnUse" x1="-4" y1="-5.1999998" x2="4" y2="3.3">
+<stop offset="0" stop-color="#FFFDF3"/>
+<stop offset="0.25" stop-color="#FFF0F8"/>
+<stop offset="0.5" stop-color="#FFCEE4"/>
+<stop offset="0.75" stop-color="#FBAED2"/>
+<stop offset="1" stop-color="#9460A8"/>
+</linearGradient>
+</defs>
+<path fill="url(#Cyrene-Pure-SkewY-6-7)" transform="matrix(-0.536 0 0 -0.536 25.79 23.36)" d="M0 -5.9000001L5.7399998 2.3Q6.2199998 3.4400001 5.04 3.0999999L0 1.61L-5.04 3.0999999Q-6.2199998 3.4400001 -5.7399998 2.3L0 -5.9000001Z"/>
+<path fill="none" stroke="#40283E" stroke-width="1.3272001" stroke-linecap="round" stroke-linejoin="round" transform="matrix(-0.536 0 0 -0.536 25.79 23.36)" d="M0 -5.9000001L5.7399998 2.3Q6.2199998 3.4400001 5.04 3.0999999L0 1.61L-5.04 3.0999999Q-6.2199998 3.4400001 -5.7399998 2.3L0 -5.9000001Z"/>
+<clipPath id="Cyrene-Pure-SkewY-6-8">
+<path d="M25.790001 26.5224L22.713362 22.127201Q22.456081 21.516161 23.08856 21.6984L25.790001 22.49704L28.491442 21.6984Q29.12392 21.516161 28.86664 22.127201L25.790001 26.5224Z"/>
+</clipPath>
+<g clip-path="url(#Cyrene-Pure-SkewY-6-8)">
+<defs>
+<linearGradient id="Cyrene-Pure-SkewY-6-9" gradientUnits="userSpaceOnUse" x1="0" y1="-4.8667998" x2="0" y2="-2.7418001">
+<stop offset="0" stop-color="white" stop-opacity="0"/>
+<stop offset="0.38999999" stop-color="white" stop-opacity="0.3764706"/>
+<stop offset="0.56999999" stop-color="white" stop-opacity="0.57254905"/>
+<stop offset="1" stop-color="white" stop-opacity="0"/>
+</linearGradient>
+</defs>
+<path fill="url(#Cyrene-Pure-SkewY-6-9)" transform="matrix(-0.536 0 0 -0.536 25.79 23.36)" d="M0 -5.9000001L5.7399998 2.3Q6.2199998 3.4400001 5.04 3.0999999L0 1.61L-5.04 3.0999999Q-6.2199998 3.4400001 -5.7399998 2.3L0 -5.9000001Z"/>
+</g>
+<path fill="none" stroke="#40283E" stroke-width="1.2956001" stroke-linecap="round" stroke-linejoin="round" transform="matrix(-0.536 0 0 -0.536 25.79 23.36)" d="M0 -5.9000001L5.7399998 2.3Q6.2199998 3.4400001 5.04 3.0999999L0 1.61L-5.04 3.0999999Q-6.2199998 3.4400001 -5.7399998 2.3L0 -5.9000001Z"/>
+<defs>
+<linearGradient id="Cyrene-Pure-SkewY-6-10" gradientUnits="userSpaceOnUse" x1="0" y1="-4" x2="4" y2="3">
+<stop offset="0" stop-color="#FFF9FF"/>
+<stop offset="0.5" stop-color="#FFB7D8"/>
+<stop offset="1" stop-color="#9460A8"/>
+</linearGradient>
+</defs>
+<path fill="url(#Cyrene-Pure-SkewY-6-10)" transform="matrix(-0.536 0 0 -0.536 25.79 23.36)" d="M0 -4.4400001L4.2399998 1.87L0 0.47L0 -4.4400001Z"/>
+<defs>
+<linearGradient id="Cyrene-Pure-SkewY-6-11" gradientUnits="userSpaceOnUse" x1="0" y1="-4" x2="-2" y2="2">
+<stop offset="0" stop-color="#FFFDF3"/>
+<stop offset="0.5" stop-color="#FFCEE4"/>
+<stop offset="1" stop-color="#E87FB4"/>
+</linearGradient>
+</defs>
+<path fill="url(#Cyrene-Pure-SkewY-6-11)" transform="matrix(-0.536 0 0 -0.536 25.79 23.36)" d="M0 -4.4400001L-4.2399998 1.87L0 0.47L0 -4.4400001Z"/>
+<path fill="none" stroke="#FFFDF3" stroke-width="0.66000003" stroke-linecap="round" stroke-linejoin="round" transform="matrix(-0.536 0 0 -0.536 25.79 23.36)" d="M0 -3.6500001L0 0.15000001"/>
+<path fill="none" stroke="#FFF9FF" stroke-width="4.4299998" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.94901961" transform="matrix(0 -1 1 0 16 16)" d="M-8.9799995 -9.79L6.3200002 -9.79"/>
+<path fill="none" stroke="#40283E" stroke-width="3.27" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0 -1 1 0 16 16)" d="M-8.9799995 -9.79L6.3200002 -9.79"/>
+<defs>
+<linearGradient id="Cyrene-Pure-SkewY-6-12" gradientUnits="userSpaceOnUse" x1="-7" y1="-7" x2="7" y2="7">
+<stop offset="0" stop-color="#FFF9FF"/>
+<stop offset="0.33333334" stop-color="#FFBBDA"/>
+<stop offset="0.66666669" stop-color="#FFF9FF"/>
+<stop offset="1" stop-color="#E982B6"/>
+</linearGradient>
+</defs>
+<path fill="none" stroke="url(#Cyrene-Pure-SkewY-6-12)" stroke-width="1.3099999" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0 -1 1 0 16 16)" d="M-8.9799995 -9.79L6.3200002 -9.79"/>
+<path fill="none" stroke="#FFF9FF" stroke-width="3.1400001" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.94901961" transform="matrix(0.536 0 0 0.536 6.21 8.64)" d="M0 -5.9000001L5.7399998 2.3Q6.2199998 3.4400001 5.04 3.0999999L0 1.61L-5.04 3.0999999Q-6.2199998 3.4400001 -5.7399998 2.3L0 -5.9000001Z"/>
+<path fill="none" stroke="#40283E" stroke-width="1.58" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0.536 0 0 0.536 6.21 8.64)" d="M0 -5.9000001L5.7399998 2.3Q6.2199998 3.4400001 5.04 3.0999999L0 1.61L-5.04 3.0999999Q-6.2199998 3.4400001 -5.7399998 2.3L0 -5.9000001Z"/>
+<defs>
+<linearGradient id="Cyrene-Pure-SkewY-6-13" gradientUnits="userSpaceOnUse" x1="-4" y1="-5.1999998" x2="4" y2="3.3">
+<stop offset="0" stop-color="#FFFDF3"/>
+<stop offset="0.25" stop-color="#FFF0F8"/>
+<stop offset="0.5" stop-color="#FFCEE4"/>
+<stop offset="0.75" stop-color="#FBAED2"/>
+<stop offset="1" stop-color="#9460A8"/>
+</linearGradient>
+</defs>
+<path fill="url(#Cyrene-Pure-SkewY-6-13)" transform="matrix(0.536 0 0 0.536 6.21 8.64)" d="M0 -5.9000001L5.7399998 2.3Q6.2199998 3.4400001 5.04 3.0999999L0 1.61L-5.04 3.0999999Q-6.2199998 3.4400001 -5.7399998 2.3L0 -5.9000001Z"/>
+<path fill="none" stroke="#40283E" stroke-width="1.3272001" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0.536 0 0 0.536 6.21 8.64)" d="M0 -5.9000001L5.7399998 2.3Q6.2199998 3.4400001 5.04 3.0999999L0 1.61L-5.04 3.0999999Q-6.2199998 3.4400001 -5.7399998 2.3L0 -5.9000001Z"/>
+<clipPath id="Cyrene-Pure-SkewY-6-14">
+<path d="M6.21 5.4775991L9.2866402 9.8727989Q9.5439205 10.483839 8.9114399 10.3016L6.21 9.5029593L3.5085599 10.3016Q2.87608 10.483839 3.1333601 9.8727989L6.21 5.4775991Z"/>
+</clipPath>
+<g clip-path="url(#Cyrene-Pure-SkewY-6-14)">
+<defs>
+<linearGradient id="Cyrene-Pure-SkewY-6-15" gradientUnits="userSpaceOnUse" x1="0" y1="-4.8667998" x2="0" y2="-2.7418001">
+<stop offset="0" stop-color="white" stop-opacity="0"/>
+<stop offset="0.38999999" stop-color="white" stop-opacity="0.3764706"/>
+<stop offset="0.56999999" stop-color="white" stop-opacity="0.57254905"/>
+<stop offset="1" stop-color="white" stop-opacity="0"/>
+</linearGradient>
+</defs>
+<path fill="url(#Cyrene-Pure-SkewY-6-15)" transform="matrix(0.536 0 0 0.536 6.21 8.64)" d="M0 -5.9000001L5.7399998 2.3Q6.2199998 3.4400001 5.04 3.0999999L0 1.61L-5.04 3.0999999Q-6.2199998 3.4400001 -5.7399998 2.3L0 -5.9000001Z"/>
+</g>
+<path fill="none" stroke="#40283E" stroke-width="1.2956001" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0.536 0 0 0.536 6.21 8.64)" d="M0 -5.9000001L5.7399998 2.3Q6.2199998 3.4400001 5.04 3.0999999L0 1.61L-5.04 3.0999999Q-6.2199998 3.4400001 -5.7399998 2.3L0 -5.9000001Z"/>
+<defs>
+<linearGradient id="Cyrene-Pure-SkewY-6-16" gradientUnits="userSpaceOnUse" x1="0" y1="-4" x2="4" y2="3">
+<stop offset="0" stop-color="#FFF9FF"/>
+<stop offset="0.5" stop-color="#FFB7D8"/>
+<stop offset="1" stop-color="#9460A8"/>
+</linearGradient>
+</defs>
+<path fill="url(#Cyrene-Pure-SkewY-6-16)" transform="matrix(0.536 0 0 0.536 6.21 8.64)" d="M0 -4.4400001L4.2399998 1.87L0 0.47L0 -4.4400001Z"/>
+<defs>
+<linearGradient id="Cyrene-Pure-SkewY-6-17" gradientUnits="userSpaceOnUse" x1="0" y1="-4" x2="-2" y2="2">
+<stop offset="0" stop-color="#FFFDF3"/>
+<stop offset="0.5" stop-color="#FFCEE4"/>
+<stop offset="1" stop-color="#E87FB4"/>
+</linearGradient>
+</defs>
+<path fill="url(#Cyrene-Pure-SkewY-6-17)" transform="matrix(0.536 0 0 0.536 6.21 8.64)" d="M0 -4.4400001L-4.2399998 1.87L0 0.47L0 -4.4400001Z"/>
+<path fill="none" stroke="#FFFDF3" stroke-width="0.66000003" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0.536 0 0 0.536 6.21 8.64)" d="M0 -3.6500001L0 0.15000001"/>
+</svg>

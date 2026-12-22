@@ -91,11 +91,14 @@ def check(h,s,spec,reference,label,counts):
 def main():
  global N
  parser=ArgumentParser()
- parser.add_argument('--local',action='store_true',help='Check local portrait builds')
+ kind=parser.add_mutually_exclusive_group()
+ kind.add_argument('--local',action='store_true',help='Check local portrait builds')
+ kind.add_argument('--extras',action='store_true',help='Check the optional application cursors')
  parser.add_argument('--size',type=int,nargs='+')
  parser.add_argument('--theme')
  args=parser.parse_args()
- base=Path(__file__).resolve().parents[1]/('private' if args.local else 'dist')/'Cursors'
+ base=Path(__file__).resolve().parents[1]/('private' if args.local else 'dist')/('Extras' if args.extras else 'Cursors')
+ drag=['ArrowCrosshair','ArrowPrecision','ArrowMove','Grab','Grabbing','RowResize','CropNE','PanSE'] if args.extras else DRAG
  sources=sorted(base.glob('*/*px/manifest.json'))
  if args.size:sources=[p for p in sources if int(p.parent.name[:-2]) in args.size]
  if args.theme:sources=[p for p in sources if p.parent.parent.name.startswith(args.theme)]
@@ -114,7 +117,8 @@ def main():
     N=m['width']
     if s:s.close()
     s=Surface(N)
-    assert len(list(folder.glob('*.ani')))==len(list((folder/'Static').glob('*.cur')))==len(m['roles'])==19
+    assert len(list(folder.glob('*.ani')))==len(list((folder/'Static').glob('*.cur')))==len(m['roles'])==(92 if args.extras else 19)
+    if args.extras:assert all(x['system'] is False for x in m['roles'].values())
     with ExitStack() as stack:
      handles={};refs={}
      for role,spec in m['roles'].items():
@@ -123,8 +127,8 @@ def main():
       # handles needed again for dragging, release all others immediately.
       with ExitStack() as current:
        refs[role],still=native_frames(fn,spec)
-       h=(stack if role in DRAG else current).enter_context(handle(fn,N))
-       if role in DRAG:handles[role]=h
+       h=(stack if role in drag else current).enter_context(handle(fn,N))
+       if role in drag:handles[role]=h
        check(h,s,spec,refs[role][0],fn,counts)
        with handle(still,N) as frozen:
         sample=refs[role][spec['staticFrame']]
@@ -143,17 +147,17 @@ def main():
          j=i%120;side=(i//120)%2
          assert render(s,h,j,(24,240)[side])==refs[role][j][side],(fn,i)
          counts['spinner_hold']+=1
-      if role not in DRAG:del refs[role]
+      if role not in drag:del refs[role]
      # Exercise long holds across frame wrap, then alternate handles as
      # a drag crosses edges and corners. Compare every draw against its CUR.
-     for r in DRAG:
+     for r in drag:
       role=r
       for i in range(360):
        j=i%120;side=(i//30)%2
        assert render(s,handles[r],j,(24,240)[side])==refs[r][j][side],(theme,r,i)
        counts['hold']+=1
      for i in range(960):
-      role=r=DRAG[i%len(DRAG)];j=(i//len(DRAG)+i*11)%120;side=(i//5)%2
+      role=r=drag[i%len(drag)];j=(i//len(drag)+i*11)%120;side=(i//5)%2
       assert render(s,handles[r],j,(24,240)[side])==refs[r][j][side],(theme,r,i)
       counts['switch']+=1
     print('OK',theme,N,flush=True)

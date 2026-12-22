@@ -8,20 +8,26 @@
   08  霜羽       箭尖点选
 
 例如，输入 8 选择霜羽动画，输入 S8 选择霜羽静态版。
-C 仅校验文件。R 恢复首次安装前备份的当前用户指针与尺寸。
+C 仅校验各主题的 19 项基础文件。R 恢复首次安装前备份的当前用户指针与尺寸。
 脚本将文件复制到 %LOCALAPPDATA%\AstralCursors\Silk-and-Starlight-V4。
 恢复前请保留其中的 previous.json 和 previous-size.json。
 若系统策略不允许运行脚本，可在鼠标属性的“指针”选项卡中手动浏览文件。
 
 每个下载包按文件名中的像素尺寸独立生成。建议先试 48 px。
-系统显示缩放、辅助功能和应用自身仍可能影响最终显示大小。
-Windows 标准方案含 17 个系统状态。ZoomIn 和 ZoomOut 供支持自定义放大镜的软件使用。
+应用时会核对 17 个系统指针的实际像素尺寸和点击点。系统或其他软件若重新加载了指针，
+可再次运行安装程序，重新选择原尺寸。安装程序不会常驻后台。
+ZoomIn 和 ZoomOut 供支持自定义放大镜的软件使用。另有 92 种工具，见 Extras/README.md。
+例如，青绿 48 px 的箭头点准星是 Extras/Jade/48px/ArrowCrosshair.ani。
+PowerPoint 等应用可使用内置光标，这些扩展不会自动替换应用的原图。
 
 Extract the entire ZIP. Run Apply-or-Restore.cmd and enter a theme number
 for animation, or prefix it with S for static cursors (8 or S8 for Frost).
-C verifies the files without changing settings. R restores the original
+C verifies the 19 core roles without changing settings. R restores the original
 pointer scheme and size saved on first use. Keep both backup files.
 You can also browse for individual .ani or Static/*.cur files in Mouse
-Properties > Pointers. The two zoom cursors are optional app-specific extras.
+Properties > Pointers. The installer verifies all 17 active sizes and hotspots.
+If Windows later reloads a different size, reapply the package.
+The two zoom cursors and 92 tools are optional. See Extras/README.md.
+Apps such as PowerPoint may keep their own built-in shapes.
 
 https://github.com/ffdm12138/silk-starlight-cursors

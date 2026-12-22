@@ -4,6 +4,9 @@ const {pathToFileURL}=require('node:url');
 const {chromium}=require('playwright');
 const {catalog,publicThemes,dataDir,sizes,roles,directory}=require('../src/catalog.cjs');
 const {readcur}=require('../src/formats.cjs');
+const {extraPath}=require('../scripts/extras.cjs');
+const {extraRoles,extraById,paletteFor}=require('../src/extra-catalog.cjs');
+const allRoles=[...roles,...extraRoles];
 const local=process.argv.includes('--local');
 const items=local?catalog:publicThemes;
 const pageFile=path.join(dataDir(local),local?'studio':'','Preview.html');
@@ -23,13 +26,13 @@ function digest(bytes){
   page.on('request',r=>{if(/^https?:/.test(r.url()))issues.push(r.url())});
   await page.goto(pathToFileURL(pageFile).href);
   await page.waitForSelector('#pad.live');
-  assert.deepEqual(await page.evaluate(()=>[slots,allSizes,roles,dim,slots[mode],go]),[items.map(t=>Number(t.slot)),sizes,roles,48,8,false]);
+  assert.deepEqual(await page.evaluate(()=>[slots,allSizes,roles,dim,slots[mode],go]),[items.map(t=>Number(t.slot)),sizes,allRoles,48,8,false]);
   for(const width of [1440,1140,900,721,540,390,320]){
    await page.setViewportSize({width,height:900});
    const clip=await page.evaluate(()=>{
     const issues=[];
     if(document.documentElement.scrollWidth>innerWidth)issues.push('body');
-    for(const el of document.querySelectorAll('#themes button,#sizes button,.bar,.stage-controls,.space,.caption,#roles button,footer')){
+    for(const el of document.querySelectorAll('#themes button,#sizes button,.bar,.stage-controls,.space,.caption,#groups button,#roles button,footer')){
      if(el.scrollWidth>el.clientWidth+2)issues.push(el.id||el.className||el.textContent);
     }
     return issues;
@@ -45,8 +48,9 @@ function digest(bytes){
   await page.locator('#zoomBack').click();
   for(const [m,t] of items.entries()){
    const expected=[];
-   for(const r of roles)for(const w of sizes){
-    const frame=readcur(fs.readFileSync(path.join(directory(t,w),'Static',r+'.cur')));
+   for(const r of allRoles)for(const w of sizes){
+    const root=extraById.has(r)?extraPath(paletteFor(t.id),w):directory(t,w);
+    const frame=readcur(fs.readFileSync(path.join(root,'Static',r+'.cur')));
     expected.push([r,w,frame.x,frame.y,digest(frame.data)]);
    }
    const actual=await page.evaluate(async m=>{
@@ -54,6 +58,10 @@ function digest(bytes){
     const result=[];
     tick=6;showTick();
     for(const [i,r] of roles.entries()){
+     if($('roles').children[i].hidden){
+      $('groups').children[groupOf[i]].click();await pending;
+     }
+     if($('roles').children[i].hidden)throw Error('Unreachable pointer '+r);
      $('roles').children[i].click();await pending;
      for(const [j,w] of allSizes.entries()){
       $('sizes').children[j].click();await pending;
@@ -70,6 +78,41 @@ function digest(bytes){
    assert.deepEqual(actual,expected);
    console.log('OK',t.folder,actual.length,'states with matching pixels and hotspots');
   }
+  await page.locator('#search').fill('PPT');
+  await page.evaluate(()=>pending);
+  assert.deepEqual(await page.evaluate(()=>visible.slice(0,4).map(i=>roles[i])),['ArrowCrosshair','ArrowPrecision','ArrowMove','HandCrosshair']);
+  await page.locator('#search').fill('精准选择');
+  await page.evaluate(()=>pending);
+  assert.equal(await page.locator('#roles button:visible').count(),4);
+  await page.locator('#search').fill('nonexistent');
+  await page.waitForSelector('#empty');
+  await page.locator('#search').press('Escape');
+  await page.evaluate(()=>pending);
+  assert.equal(await page.locator('#empty').isVisible(),false);
+  await page.goto(pathToFileURL(pageFile).href+'#02-48-ArrowCrosshair');
+  await page.reload();
+  await page.waitForSelector('#pad.live');
+  assert.deepEqual(await page.evaluate(()=>[slots[mode],dim,roles[role],visible.length]),[2,48,'ArrowCrosshair',19]);
+  for(const [slot,w,r] of [['02',48,'ArrowCrosshair'],['08',96,'Wait'],['04',32,'LaserPointer'],['01',60,'ZoomOut']]){
+   const item=items.find(t=>t.slot===slot);
+   const root=extraById.has(r)?extraPath(paletteFor(item.id),w):directory(item,w);
+   await page.evaluate(async ([slot,w,r])=>{
+    $('themes').children[slots.indexOf(+slot)].click();await pending;
+    $('roles').children[roles.indexOf(r)].click();await pending;
+    $('sizes').children[allSizes.indexOf(w)].click();await pending;
+    tick=87;showTick();
+   },[slot,w,r]);
+   for(const type of ['ani','cur']){
+    const event=page.waitForEvent('download');
+    await page.locator('#'+type).click();
+    const save=await event;
+    assert.equal(save.suggestedFilename(),slot+'-'+w+'px-'+r+'.'+type);
+    const ref=fs.readFileSync(path.join(root,type==='ani'?'':'Static',r+'.'+type));
+    assert(ref.equals(fs.readFileSync(await save.path())),'Wrong bytes for '+save.suggestedFilename());
+    await save.delete();
+   }
+  }
+  console.log('OK search, deep links and individual ANI / CUR downloads');
   if(local)for(const t of items){
    await page.goto(pathToFileURL(path.join(path.dirname(pageFile),t.folder+'.html')).href);
    await page.waitForSelector('#pad.live');

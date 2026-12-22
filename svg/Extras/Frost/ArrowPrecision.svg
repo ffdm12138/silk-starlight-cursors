@@ -1,0 +1,271 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 32 32" data-hotspot="4.35 2.64" data-frame="6">
+<title>Frost-Pure / ArrowPrecision · 箭头带精确选择</title>
+<path fill="none" stroke="#F5FCFF" stroke-width="3.04" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.95686275" transform="matrix(0.57229 -0.286145 0.332727 0.665454 4.35 2.64)" d="M0 0L7.5599999 13.91L11.3 16L10.83 20.379999L7.0999999 20.1L7.8699999 26.209999L3.54 24.32L0 21.74L-3.54 24.32L-7.8699999 26.209999L-7.0999999 20.1L-10.83 20.379999L-11.3 16L-7.5599999 13.91L0 0Z"/>
+<path fill="none" stroke="#122447" stroke-width="1.76" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0.57229 -0.286145 0.332727 0.665454 4.35 2.64)" d="M0 0L7.5599999 13.91L11.3 16L10.83 20.379999L7.0999999 20.1L7.8699999 26.209999L3.54 24.32L0 21.74L-3.54 24.32L-7.8699999 26.209999L-7.0999999 20.1L-10.83 20.379999L-11.3 16L-7.5599999 13.91L0 0Z"/>
+<defs>
+<linearGradient id="Frost-Pure-ArrowPrecision-6-0" gradientUnits="userSpaceOnUse" x1="0" y1="1" x2="0" y2="24">
+<stop offset="0" stop-color="#FCFDFF"/>
+<stop offset="0.33333334" stop-color="#B9EAFF"/>
+<stop offset="0.66666669" stop-color="#2679D5"/>
+<stop offset="1" stop-color="#2154A5"/>
+</linearGradient>
+</defs>
+<path fill="url(#Frost-Pure-ArrowPrecision-6-0)" transform="matrix(0.57229 -0.286145 0.332727 0.665454 4.35 2.64)" d="M0 0L7.5599999 13.91L11.3 16L10.83 20.379999L7.0999999 20.1L7.8699999 26.209999L3.54 24.32L0 21.74L-3.54 24.32L-7.8699999 26.209999L-7.0999999 20.1L-10.83 20.379999L-11.3 16L-7.5599999 13.91L0 0Z"/>
+<path fill="none" stroke="#122447" stroke-width="1.4784" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0.57229 -0.286145 0.332727 0.665454 4.35 2.64)" d="M0 0L7.5599999 13.91L11.3 16L10.83 20.379999L7.0999999 20.1L7.8699999 26.209999L3.54 24.32L0 21.74L-3.54 24.32L-7.8699999 26.209999L-7.0999999 20.1L-10.83 20.379999L-11.3 16L-7.5599999 13.91L0 0Z"/>
+<clipPath id="Frost-Pure-ArrowPrecision-6-1">
+<path d="M4.3499999 2.6400001L13.304747 9.7332058L16.140512 10.053822L17.328878 13.102997L15.101072 13.983993L17.574697 17.829582L14.467827 17.810884L11.583484 17.106966L10.416012 19.836792L8.5668488 22.333508L6.9745507 18.047253L4.9330707 19.3009L3.2067509 16.520702L4.6517172 14.059721L4.3499999 2.6400001Z"/>
+</clipPath>
+<g clip-path="url(#Frost-Pure-ArrowPrecision-6-1)">
+<defs>
+<linearGradient id="Frost-Pure-ArrowPrecision-6-2" gradientUnits="userSpaceOnUse" x1="0" y1="1" x2="0" y2="18">
+<stop offset="0" stop-color="#FCFDFF"/>
+<stop offset="0.5" stop-color="#EDF8FF"/>
+<stop offset="1" stop-color="#29C7FF"/>
+</linearGradient>
+</defs>
+<path fill="url(#Frost-Pure-ArrowPrecision-6-2)" transform="matrix(0.57229 -0.286145 0.332727 0.665454 4.35 2.64)" d="M0 0.63999999L8.8199997 16.48L0.0099999998 19.85L0 0.63999999Z"/>
+<defs>
+<linearGradient id="Frost-Pure-ArrowPrecision-6-3" gradientUnits="userSpaceOnUse" x1="0" y1="5" x2="0" y2="19">
+<stop offset="0" stop-color="#FFFCF7"/>
+<stop offset="0.5" stop-color="#FCFDFF"/>
+<stop offset="1" stop-color="#B9EAFF"/>
+</linearGradient>
+</defs>
+<path fill="url(#Frost-Pure-ArrowPrecision-6-3)" transform="matrix(0.57229 -0.286145 0.332727 0.665454 4.35 2.64)" d="M0 1.2L5.9200001 14.71L2.5699999 15.55L0 18.65L0 1.2Z"/>
+<defs>
+<linearGradient id="Frost-Pure-ArrowPrecision-6-4" gradientUnits="userSpaceOnUse" x1="8" y1="14" x2="9" y2="21">
+<stop offset="0" stop-color="#EDF8FF"/>
+<stop offset="0.5" stop-color="#29C7FF"/>
+<stop offset="1" stop-color="#2154A5"/>
+</linearGradient>
+</defs>
+<path fill="url(#Frost-Pure-ArrowPrecision-6-4)" transform="matrix(0.57229 -0.286145 0.332727 0.665454 4.35 2.64)" d="M0.0099999998 18.51L7.4499998 13.55L12.3 14.75L11.3 20.709999L5.3099999 20.190001L0.0099999998 18.51Z"/>
+<defs>
+<linearGradient id="Frost-Pure-ArrowPrecision-6-5" gradientUnits="userSpaceOnUse" x1="2" y1="18" x2="11" y2="15">
+<stop offset="0" stop-color="#73F3FF"/>
+<stop offset="0.5" stop-color="#B9EAFF"/>
+<stop offset="1" stop-color="#FCFDFF"/>
+</linearGradient>
+</defs>
+<path fill="url(#Frost-Pure-ArrowPrecision-6-5)" transform="matrix(0.57229 -0.286145 0.332727 0.665454 4.35 2.64)" d="M0.95999998 18.32L10.96 16.049999L8.3999996 18.16L0.95999998 18.32Z"/>
+<defs>
+<linearGradient id="Frost-Pure-ArrowPrecision-6-6" gradientUnits="userSpaceOnUse" x1="1" y1="20" x2="8" y2="26">
+<stop offset="0" stop-color="#2154A5"/>
+<stop offset="0.5" stop-color="#29C7FF"/>
+<stop offset="1" stop-color="#B9EAFF"/>
+</linearGradient>
+</defs>
+<path fill="url(#Frost-Pure-ArrowPrecision-6-6)" transform="matrix(0.57229 -0.286145 0.332727 0.665454 4.35 2.64)" d="M0.18000001 19.219999L7.04 19.799999L8.6300001 26.76L4.0100002 24.559999L0.18000001 19.219999Z"/>
+<defs>
+<linearGradient id="Frost-Pure-ArrowPrecision-6-7" gradientUnits="userSpaceOnUse" x1="3" y1="19" x2="8" y2="25">
+<stop offset="0" stop-color="#2679D5"/>
+<stop offset="0.5" stop-color="#73F3FF"/>
+<stop offset="1" stop-color="#FCFDFF"/>
+</linearGradient>
+</defs>
+<path fill="url(#Frost-Pure-ArrowPrecision-6-7)" transform="matrix(0.57229 -0.286145 0.332727 0.665454 4.35 2.64)" d="M1.14 18.969999L6.7800002 20.700001L7.29 25.27L1.14 18.969999Z"/>
+<path fill="none" stroke="#2154A5" stroke-width="0.83999997" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0.57229 -0.286145 0.332727 0.665454 4.35 2.64)" d="M2 17.41L7.52 13.89"/>
+<path fill="none" stroke="#122447" stroke-width="0.94" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0.57229 -0.286145 0.332727 0.665454 4.35 2.64)" d="M2.8099999 18.66L7.3299999 19.870001"/>
+<path fill="none" stroke="#F1F7FF" stroke-width="0.67000002" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0.57229 -0.286145 0.332727 0.665454 4.35 2.64)" d="M2.48 18.379999L10.96 16.049999M2.24 19.59L7.2199998 25.08"/>
+<path fill="#173B73" transform="matrix(0.57229 -0.286145 0.332727 0.665454 4.35 2.64)" d="M0 13.92L3.54 17.629999L0 21.940001L0 13.92Z"/>
+<defs>
+<linearGradient id="Frost-Pure-ArrowPrecision-6-8" gradientUnits="userSpaceOnUse" x1="0" y1="1" x2="0" y2="18">
+<stop offset="0" stop-color="#FCFDFF"/>
+<stop offset="0.5" stop-color="#EDF8FF"/>
+<stop offset="1" stop-color="#29C7FF"/>
+</linearGradient>
+</defs>
+<path fill="url(#Frost-Pure-ArrowPrecision-6-8)" transform="matrix(-0.57229 0.286145 0.332727 0.665454 4.35 2.64)" d="M0 0.63999999L8.8199997 16.48L0.0099999998 19.85L0 0.63999999Z"/>
+<defs>
+<linearGradient id="Frost-Pure-ArrowPrecision-6-9" gradientUnits="userSpaceOnUse" x1="0" y1="5" x2="0" y2="19">
+<stop offset="0" stop-color="#FFFCF7"/>
+<stop offset="0.5" stop-color="#FCFDFF"/>
+<stop offset="1" stop-color="#B9EAFF"/>
+</linearGradient>
+</defs>
+<path fill="url(#Frost-Pure-ArrowPrecision-6-9)" transform="matrix(-0.57229 0.286145 0.332727 0.665454 4.35 2.64)" d="M0 1.2L5.9200001 14.71L2.5699999 15.55L0 18.65L0 1.2Z"/>
+<defs>
+<linearGradient id="Frost-Pure-ArrowPrecision-6-10" gradientUnits="userSpaceOnUse" x1="8" y1="14" x2="9" y2="21">
+<stop offset="0" stop-color="#EDF8FF"/>
+<stop offset="0.5" stop-color="#29C7FF"/>
+<stop offset="1" stop-color="#2154A5"/>
+</linearGradient>
+</defs>
+<path fill="url(#Frost-Pure-ArrowPrecision-6-10)" transform="matrix(-0.57229 0.286145 0.332727 0.665454 4.35 2.64)" d="M0.0099999998 18.51L7.4499998 13.55L12.3 14.75L11.3 20.709999L5.3099999 20.190001L0.0099999998 18.51Z"/>
+<defs>
+<linearGradient id="Frost-Pure-ArrowPrecision-6-11" gradientUnits="userSpaceOnUse" x1="2" y1="18" x2="11" y2="15">
+<stop offset="0" stop-color="#73F3FF"/>
+<stop offset="0.5" stop-color="#B9EAFF"/>
+<stop offset="1" stop-color="#FCFDFF"/>
+</linearGradient>
+</defs>
+<path fill="url(#Frost-Pure-ArrowPrecision-6-11)" transform="matrix(-0.57229 0.286145 0.332727 0.665454 4.35 2.64)" d="M0.95999998 18.32L10.96 16.049999L8.3999996 18.16L0.95999998 18.32Z"/>
+<defs>
+<linearGradient id="Frost-Pure-ArrowPrecision-6-12" gradientUnits="userSpaceOnUse" x1="1" y1="20" x2="8" y2="26">
+<stop offset="0" stop-color="#2154A5"/>
+<stop offset="0.5" stop-color="#29C7FF"/>
+<stop offset="1" stop-color="#B9EAFF"/>
+</linearGradient>
+</defs>
+<path fill="url(#Frost-Pure-ArrowPrecision-6-12)" transform="matrix(-0.57229 0.286145 0.332727 0.665454 4.35 2.64)" d="M0.18000001 19.219999L7.04 19.799999L8.6300001 26.76L4.0100002 24.559999L0.18000001 19.219999Z"/>
+<defs>
+<linearGradient id="Frost-Pure-ArrowPrecision-6-13" gradientUnits="userSpaceOnUse" x1="3" y1="19" x2="8" y2="25">
+<stop offset="0" stop-color="#2679D5"/>
+<stop offset="0.5" stop-color="#73F3FF"/>
+<stop offset="1" stop-color="#FCFDFF"/>
+</linearGradient>
+</defs>
+<path fill="url(#Frost-Pure-ArrowPrecision-6-13)" transform="matrix(-0.57229 0.286145 0.332727 0.665454 4.35 2.64)" d="M1.14 18.969999L6.7800002 20.700001L7.29 25.27L1.14 18.969999Z"/>
+<path fill="none" stroke="#2154A5" stroke-width="0.83999997" stroke-linecap="round" stroke-linejoin="round" transform="matrix(-0.57229 0.286145 0.332727 0.665454 4.35 2.64)" d="M2 17.41L7.52 13.89"/>
+<path fill="none" stroke="#122447" stroke-width="0.94" stroke-linecap="round" stroke-linejoin="round" transform="matrix(-0.57229 0.286145 0.332727 0.665454 4.35 2.64)" d="M2.8099999 18.66L7.3299999 19.870001"/>
+<path fill="none" stroke="#F1F7FF" stroke-width="0.67000002" stroke-linecap="round" stroke-linejoin="round" transform="matrix(-0.57229 0.286145 0.332727 0.665454 4.35 2.64)" d="M2.48 18.379999L10.96 16.049999M2.24 19.59L7.2199998 25.08"/>
+<path fill="#173B73" transform="matrix(-0.57229 0.286145 0.332727 0.665454 4.35 2.64)" d="M0 13.92L3.54 17.629999L0 21.940001L0 13.92Z"/>
+<defs>
+<linearGradient id="Frost-Pure-ArrowPrecision-6-14" gradientUnits="userSpaceOnUse" x1="0" y1="3" x2="0" y2="17">
+<stop offset="0" stop-color="#FCFDFF"/>
+<stop offset="0.5" stop-color="#EDF8FF"/>
+<stop offset="1" stop-color="#40CDFF"/>
+</linearGradient>
+</defs>
+<path fill="url(#Frost-Pure-ArrowPrecision-6-14)" transform="matrix(0.57229 -0.286145 0.332727 0.665454 4.35 2.64)" d="M0 1.4L1.92 13.82L0 16.49L-1.92 13.82L0 1.4Z"/>
+<defs>
+<linearGradient id="Frost-Pure-ArrowPrecision-6-15" gradientUnits="userSpaceOnUse" x1="0" y1="2.5732" x2="0" y2="8.3232002">
+<stop offset="0" stop-color="white" stop-opacity="0"/>
+<stop offset="0.38999999" stop-color="white" stop-opacity="0.3882353"/>
+<stop offset="0.56999999" stop-color="white" stop-opacity="0.59215689"/>
+<stop offset="1" stop-color="white" stop-opacity="0"/>
+</linearGradient>
+</defs>
+<path fill="url(#Frost-Pure-ArrowPrecision-6-15)" transform="matrix(0.57229 -0.286145 0.332727 0.665454 4.35 2.64)" d="M0 0L7.5599999 13.91L11.3 16L10.83 20.379999L7.0999999 20.1L7.8699999 26.209999L3.54 24.32L0 21.74L-3.54 24.32L-7.8699999 26.209999L-7.0999999 20.1L-10.83 20.379999L-11.3 16L-7.5599999 13.91L0 0Z"/>
+</g>
+<path fill="none" stroke="#122447" stroke-width="1.54" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0.57229 -0.286145 0.332727 0.665454 4.35 2.64)" d="M0 0L7.5599999 13.91L11.3 16L10.83 20.379999L7.0999999 20.1L7.8699999 26.209999L3.54 24.32L0 21.74L-3.54 24.32L-7.8699999 26.209999L-7.0999999 20.1L-10.83 20.379999L-11.3 16L-7.5599999 13.91L0 0Z"/>
+<path fill="none" stroke="#122447" stroke-width="0.93000001" stroke-linecap="round" stroke-linejoin="round" transform="matrix(1.52389 -0.761945 0.761945 1.52389 10.5687 15.0773)" d="M0 -1.23L0.86000001 -0.079999998Q0.88 0.81 0 1.14Q-0.88 0.81 -0.86000001 -0.079999998L0 -1.23Z"/>
+<path fill="none" stroke="#F1F7FF" stroke-width="0.47999999" stroke-linecap="round" stroke-linejoin="round" transform="matrix(1.52389 -0.761945 0.761945 1.52389 10.5687 15.0773)" d="M0 -1.23L0.86000001 -0.079999998Q0.88 0.81 0 1.14Q-0.88 0.81 -0.86000001 -0.079999998L0 -1.23Z"/>
+<path fill="none" stroke="#8C482C" stroke-width="0.18000001" stroke-linecap="round" stroke-linejoin="round" transform="matrix(1.52389 -0.761945 0.761945 1.52389 10.5687 15.0773)" d="M0 -1.23L0.86000001 -0.079999998Q0.88 0.81 0 1.14Q-0.88 0.81 -0.86000001 -0.079999998L0 -1.23Z"/>
+<defs>
+<linearGradient id="Frost-Pure-ArrowPrecision-6-16" gradientUnits="userSpaceOnUse" x1="0" y1="-1.2" x2="0" y2="1.1799999">
+<stop offset="0" stop-color="#B3491B"/>
+<stop offset="0.33333334" stop-color="#FFC560"/>
+<stop offset="0.66666669" stop-color="#FFE083"/>
+<stop offset="1" stop-color="#D36C32"/>
+</linearGradient>
+</defs>
+<path fill="url(#Frost-Pure-ArrowPrecision-6-16)" transform="matrix(1.52389 -0.761945 0.761945 1.52389 10.5687 15.0773)" d="M0 -1.23L0.86000001 -0.079999998Q0.88 0.81 0 1.14Q-0.88 0.81 -0.86000001 -0.079999998L0 -1.23Z"/>
+<path fill="#FFDE99" transform="matrix(1.52389 -0.761945 0.761945 1.52389 10.5687 15.0773)" d="M0 -0.94L0.47999999 0.0099999998L0 0.83999997L-0.47999999 0.0099999998L0 -0.94Z"/>
+<defs>
+<radialGradient id="Frost-Pure-ArrowPrecision-6-17" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1.25">
+<stop offset="0" stop-color="white" stop-opacity="0.89019608"/>
+<stop offset="1" stop-color="white" stop-opacity="0"/>
+</radialGradient>
+</defs>
+<path fill="url(#Frost-Pure-ArrowPrecision-6-17)" transform="matrix(0.842191 -0.421096 0.421096 0.842191 10.2791 14.4983)" d="M1.25 0Q1.2500001 0.061408564 1.243981 0.12252143Q1.2379619 0.1836343 1.2259816 0.2438629Q1.2140014 0.30409151 1.1961755 0.36285585Q1.1783495 0.42162019 1.1548494 0.47835428Q1.1313494 0.53508842 1.1024016 0.58924592Q1.0734539 0.64340341 1.039337 0.69446278Q1.0052203 0.74552214 0.96626318 0.79299164Q0.92730594 0.84046108 0.88388348 0.88388348Q0.84046108 0.92730594 0.79299164 0.96626306Q0.74552214 1.0052202 0.69446278 1.0393369Q0.64340341 1.0734538 0.58924592 1.1024016Q0.53508842 1.1313493 0.47835428 1.1548493Q0.42162019 1.1783495 0.36285585 1.1961755Q0.30409151 1.2140014 0.2438629 1.2259815Q0.1836343 1.2379618 0.12252143 1.243981Q0.061408564 1.25 0 1.25Q-0.061408564 1.25 -0.12252143 1.243981Q-0.1836343 1.2379619 -0.2438629 1.2259816Q-0.30409151 1.2140014 -0.36285585 1.1961755Q-0.42162019 1.1783495 -0.47835428 1.1548494Q-0.53508842 1.1313494 -0.58924592 1.1024016Q-0.64340341 1.0734539 -0.69446278 1.039337Q-0.74552214 1.0052203 -0.79299164 0.96626318Q-0.84046108 0.92730594 -0.88388348 0.88388348Q-0.92730594 0.84046108 -0.96626306 0.79299164Q-1.0052202 0.74552214 -1.0393369 0.69446278Q-1.0734538 0.64340341 -1.1024016 0.58924592Q-1.1313493 0.53508842 -1.1548493 0.47835428Q-1.1783495 0.42162019 -1.1961755 0.36285585Q-1.2140014 0.30409151 -1.2259815 0.2438629Q-1.2379618 0.1836343 -1.243981 0.12252143Q-1.2500001 0.061408564 -1.25 0Q-1.2500001 -0.061408564 -1.243981 -0.12252143Q-1.2379619 -0.1836343 -1.2259816 -0.2438629Q-1.2140014 -0.30409151 -1.1961755 -0.36285585Q-1.1783495 -0.42162019 -1.1548494 -0.47835428Q-1.1313494 -0.53508842 -1.1024016 -0.58924592Q-1.0734539 -0.64340341 -1.039337 -0.69446278Q-1.0052203 -0.74552214 -0.96626318 -0.79299164Q-0.92730594 -0.84046108 -0.88388348 -0.88388348Q-0.84046108 -0.92730594 -0.79299164 -0.96626306Q-0.74552214 -1.0052202 -0.69446278 -1.0393369Q-0.64340341 -1.0734538 -0.58924592 -1.1024016Q-0.53508842 -1.1313493 -0.47835428 -1.1548493Q-0.42162019 -1.1783495 -0.36285585 -1.1961755Q-0.30409151 -1.2140014 -0.2438629 -1.2259815Q-0.1836343 -1.2379618 -0.12252143 -1.243981Q-0.061408564 -1.25 0 -1.25Q0.061408564 -1.25 0.12252143 -1.243981Q0.1836343 -1.2379619 0.2438629 -1.2259816Q0.30409151 -1.2140014 0.36285585 -1.1961755Q0.42162019 -1.1783495 0.47835428 -1.1548494Q0.53508842 -1.1313494 0.58924592 -1.1024016Q0.64340341 -1.0734539 0.69446278 -1.039337Q0.74552214 -1.0052203 0.79299164 -0.96626318Q0.84046108 -0.92730594 0.88388348 -0.88388348Q0.92730594 -0.84046108 0.96626306 -0.79299164Q1.0052202 -0.74552214 1.0393369 -0.69446278Q1.0734538 -0.64340341 1.1024016 -0.58924592Q1.1313493 -0.53508842 1.1548493 -0.47835428Q1.1783495 -0.42162019 1.1961755 -0.36285585Q1.2140014 -0.30409151 1.2259815 -0.2438629Q1.2379618 -0.1836343 1.243981 -0.12252143Q1.2500001 -0.061408564 1.25 0Z"/>
+<path fill="white" fill-opacity="0.98823529" transform="matrix(0.842191 -0.421096 0.421096 0.842191 10.2791 14.4983)" d="M0 -1Q0.1118 -0.1118 0.80000001 0Q0.1118 0.1118 0 1Q-0.1118 0.1118 -0.80000001 0Q-0.1118 -0.1118 0 -1Z"/>
+<defs>
+<radialGradient id="Frost-Pure-ArrowPrecision-6-18" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1.25">
+<stop offset="0" stop-color="white" stop-opacity="0.87058824"/>
+<stop offset="1" stop-color="white" stop-opacity="0"/>
+</radialGradient>
+</defs>
+<path fill="url(#Frost-Pure-ArrowPrecision-6-18)" transform="matrix(0.904741 -0.45237 0.526012 1.05202 13.6665 12.1862)" d="M1.25 0Q1.2500001 0.061408564 1.243981 0.12252143Q1.2379619 0.1836343 1.2259816 0.2438629Q1.2140014 0.30409151 1.1961755 0.36285585Q1.1783495 0.42162019 1.1548494 0.47835428Q1.1313494 0.53508842 1.1024016 0.58924592Q1.0734539 0.64340341 1.039337 0.69446278Q1.0052203 0.74552214 0.96626318 0.79299164Q0.92730594 0.84046108 0.88388348 0.88388348Q0.84046108 0.92730594 0.79299164 0.96626306Q0.74552214 1.0052202 0.69446278 1.0393369Q0.64340341 1.0734538 0.58924592 1.1024016Q0.53508842 1.1313493 0.47835428 1.1548493Q0.42162019 1.1783495 0.36285585 1.1961755Q0.30409151 1.2140014 0.2438629 1.2259815Q0.1836343 1.2379618 0.12252143 1.243981Q0.061408564 1.25 0 1.25Q-0.061408564 1.25 -0.12252143 1.243981Q-0.1836343 1.2379619 -0.2438629 1.2259816Q-0.30409151 1.2140014 -0.36285585 1.1961755Q-0.42162019 1.1783495 -0.47835428 1.1548494Q-0.53508842 1.1313494 -0.58924592 1.1024016Q-0.64340341 1.0734539 -0.69446278 1.039337Q-0.74552214 1.0052203 -0.79299164 0.96626318Q-0.84046108 0.92730594 -0.88388348 0.88388348Q-0.92730594 0.84046108 -0.96626306 0.79299164Q-1.0052202 0.74552214 -1.0393369 0.69446278Q-1.0734538 0.64340341 -1.1024016 0.58924592Q-1.1313493 0.53508842 -1.1548493 0.47835428Q-1.1783495 0.42162019 -1.1961755 0.36285585Q-1.2140014 0.30409151 -1.2259815 0.2438629Q-1.2379618 0.1836343 -1.243981 0.12252143Q-1.2500001 0.061408564 -1.25 0Q-1.2500001 -0.061408564 -1.243981 -0.12252143Q-1.2379619 -0.1836343 -1.2259816 -0.2438629Q-1.2140014 -0.30409151 -1.1961755 -0.36285585Q-1.1783495 -0.42162019 -1.1548494 -0.47835428Q-1.1313494 -0.53508842 -1.1024016 -0.58924592Q-1.0734539 -0.64340341 -1.039337 -0.69446278Q-1.0052203 -0.74552214 -0.96626318 -0.79299164Q-0.92730594 -0.84046108 -0.88388348 -0.88388348Q-0.84046108 -0.92730594 -0.79299164 -0.96626306Q-0.74552214 -1.0052202 -0.69446278 -1.0393369Q-0.64340341 -1.0734538 -0.58924592 -1.1024016Q-0.53508842 -1.1313493 -0.47835428 -1.1548493Q-0.42162019 -1.1783495 -0.36285585 -1.1961755Q-0.30409151 -1.2140014 -0.2438629 -1.2259815Q-0.1836343 -1.2379618 -0.12252143 -1.243981Q-0.061408564 -1.25 0 -1.25Q0.061408564 -1.25 0.12252143 -1.243981Q0.1836343 -1.2379619 0.2438629 -1.2259816Q0.30409151 -1.2140014 0.36285585 -1.1961755Q0.42162019 -1.1783495 0.47835428 -1.1548494Q0.53508842 -1.1313494 0.58924592 -1.1024016Q0.64340341 -1.0734539 0.69446278 -1.039337Q0.74552214 -1.0052203 0.79299164 -0.96626318Q0.84046108 -0.92730594 0.88388348 -0.88388348Q0.92730594 -0.84046108 0.96626306 -0.79299164Q1.0052202 -0.74552214 1.0393369 -0.69446278Q1.0734538 -0.64340341 1.1024016 -0.58924592Q1.1313493 -0.53508842 1.1548493 -0.47835428Q1.1783495 -0.42162019 1.1961755 -0.36285585Q1.2140014 -0.30409151 1.2259815 -0.2438629Q1.2379618 -0.1836343 1.243981 -0.12252143Q1.2500001 -0.061408564 1.25 0Z"/>
+<path fill="white" fill-opacity="0.96862745" transform="matrix(0.904741 -0.45237 0.526012 1.05202 13.6665 12.1862)" d="M0 -1Q0.1118 -0.1118 0.80000001 0Q0.1118 0.1118 0 1Q-0.1118 0.1118 -0.80000001 0Q-0.1118 -0.1118 0 -1Z"/>
+<defs>
+<radialGradient id="Frost-Pure-ArrowPrecision-6-19" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1.25">
+<stop offset="0" stop-color="white" stop-opacity="0.87058824"/>
+<stop offset="1" stop-color="white" stop-opacity="0"/>
+</radialGradient>
+</defs>
+<path fill="url(#Frost-Pure-ArrowPrecision-6-19)" transform="matrix(-0.904741 0.45237 0.526012 1.05202 6.39708 15.8209)" d="M1.25 0Q1.2500001 0.061408564 1.243981 0.12252143Q1.2379619 0.1836343 1.2259816 0.2438629Q1.2140014 0.30409151 1.1961755 0.36285585Q1.1783495 0.42162019 1.1548494 0.47835428Q1.1313494 0.53508842 1.1024016 0.58924592Q1.0734539 0.64340341 1.039337 0.69446278Q1.0052203 0.74552214 0.96626318 0.79299164Q0.92730594 0.84046108 0.88388348 0.88388348Q0.84046108 0.92730594 0.79299164 0.96626306Q0.74552214 1.0052202 0.69446278 1.0393369Q0.64340341 1.0734538 0.58924592 1.1024016Q0.53508842 1.1313493 0.47835428 1.1548493Q0.42162019 1.1783495 0.36285585 1.1961755Q0.30409151 1.2140014 0.2438629 1.2259815Q0.1836343 1.2379618 0.12252143 1.243981Q0.061408564 1.25 0 1.25Q-0.061408564 1.25 -0.12252143 1.243981Q-0.1836343 1.2379619 -0.2438629 1.2259816Q-0.30409151 1.2140014 -0.36285585 1.1961755Q-0.42162019 1.1783495 -0.47835428 1.1548494Q-0.53508842 1.1313494 -0.58924592 1.1024016Q-0.64340341 1.0734539 -0.69446278 1.039337Q-0.74552214 1.0052203 -0.79299164 0.96626318Q-0.84046108 0.92730594 -0.88388348 0.88388348Q-0.92730594 0.84046108 -0.96626306 0.79299164Q-1.0052202 0.74552214 -1.0393369 0.69446278Q-1.0734538 0.64340341 -1.1024016 0.58924592Q-1.1313493 0.53508842 -1.1548493 0.47835428Q-1.1783495 0.42162019 -1.1961755 0.36285585Q-1.2140014 0.30409151 -1.2259815 0.2438629Q-1.2379618 0.1836343 -1.243981 0.12252143Q-1.2500001 0.061408564 -1.25 0Q-1.2500001 -0.061408564 -1.243981 -0.12252143Q-1.2379619 -0.1836343 -1.2259816 -0.2438629Q-1.2140014 -0.30409151 -1.1961755 -0.36285585Q-1.1783495 -0.42162019 -1.1548494 -0.47835428Q-1.1313494 -0.53508842 -1.1024016 -0.58924592Q-1.0734539 -0.64340341 -1.039337 -0.69446278Q-1.0052203 -0.74552214 -0.96626318 -0.79299164Q-0.92730594 -0.84046108 -0.88388348 -0.88388348Q-0.84046108 -0.92730594 -0.79299164 -0.96626306Q-0.74552214 -1.0052202 -0.69446278 -1.0393369Q-0.64340341 -1.0734538 -0.58924592 -1.1024016Q-0.53508842 -1.1313493 -0.47835428 -1.1548493Q-0.42162019 -1.1783495 -0.36285585 -1.1961755Q-0.30409151 -1.2140014 -0.2438629 -1.2259815Q-0.1836343 -1.2379618 -0.12252143 -1.243981Q-0.061408564 -1.25 0 -1.25Q0.061408564 -1.25 0.12252143 -1.243981Q0.1836343 -1.2379619 0.2438629 -1.2259816Q0.30409151 -1.2140014 0.36285585 -1.1961755Q0.42162019 -1.1783495 0.47835428 -1.1548494Q0.53508842 -1.1313494 0.58924592 -1.1024016Q0.64340341 -1.0734539 0.69446278 -1.039337Q0.74552214 -1.0052203 0.79299164 -0.96626318Q0.84046108 -0.92730594 0.88388348 -0.88388348Q0.92730594 -0.84046108 0.96626306 -0.79299164Q1.0052202 -0.74552214 1.0393369 -0.69446278Q1.0734538 -0.64340341 1.1024016 -0.58924592Q1.1313493 -0.53508842 1.1548493 -0.47835428Q1.1783495 -0.42162019 1.1961755 -0.36285585Q1.2140014 -0.30409151 1.2259815 -0.2438629Q1.2379618 -0.1836343 1.243981 -0.12252143Q1.2500001 -0.061408564 1.25 0Z"/>
+<path fill="white" fill-opacity="0.96862745" transform="matrix(-0.904741 0.45237 0.526012 1.05202 6.39708 15.8209)" d="M0 -1Q0.1118 -0.1118 0.80000001 0Q0.1118 0.1118 0 1Q-0.1118 0.1118 -0.80000001 0Q-0.1118 -0.1118 0 -1Z"/>
+<path fill="none" stroke="#F5FCFF" stroke-width="3.96" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.95686275" transform="matrix(0.78862 0 0 0.78862 22.6 22.78)" d="M-2.5599999 -6.1999998Q-5.6199999 -5.2199998 -6.1999998 -2.5599999"/>
+<path fill="none" stroke="#122447" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0.78862 0 0 0.78862 22.6 22.78)" d="M-2.5599999 -6.1999998Q-5.6199999 -5.2199998 -6.1999998 -2.5599999"/>
+<defs>
+<linearGradient id="Frost-Pure-ArrowPrecision-6-20" gradientUnits="userSpaceOnUse" x1="-7" y1="-7" x2="7" y2="7">
+<stop offset="0" stop-color="#FCFDFF"/>
+<stop offset="0.33333334" stop-color="#7EF2FF"/>
+<stop offset="0.66666669" stop-color="#FCFDFF"/>
+<stop offset="1" stop-color="#2EC8FF"/>
+</linearGradient>
+</defs>
+<path fill="none" stroke="url(#Frost-Pure-ArrowPrecision-6-20)" stroke-width="1.16" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0.78862 0 0 0.78862 22.6 22.78)" d="M-2.5599999 -6.1999998Q-5.6199999 -5.2199998 -6.1999998 -2.5599999"/>
+<path fill="none" stroke="#F5FCFF" stroke-width="4.3400002" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.95686275" transform="matrix(0.78862 0 0 0.78862 22.6 22.78)" d="M0 -8.3500004L0 -2.21"/>
+<path fill="none" stroke="#122447" stroke-width="3.1800001" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0.78862 0 0 0.78862 22.6 22.78)" d="M0 -8.3500004L0 -2.21"/>
+<defs>
+<linearGradient id="Frost-Pure-ArrowPrecision-6-21" gradientUnits="userSpaceOnUse" x1="-7" y1="-7" x2="7" y2="7">
+<stop offset="0" stop-color="#FCFDFF"/>
+<stop offset="0.33333334" stop-color="#7EF2FF"/>
+<stop offset="0.66666669" stop-color="#FCFDFF"/>
+<stop offset="1" stop-color="#2EC8FF"/>
+</linearGradient>
+</defs>
+<path fill="none" stroke="url(#Frost-Pure-ArrowPrecision-6-21)" stroke-width="1.42" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0.78862 0 0 0.78862 22.6 22.78)" d="M0 -8.3500004L0 -2.21"/>
+<path fill="none" stroke="#FAFBF7" stroke-width="1.04" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0.78862 0 0 0.78862 22.6 22.78)" d="M0 -7.96L0 -4.5100002"/>
+<path fill="none" stroke="#F5FCFF" stroke-width="3.96" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.95686275" transform="matrix(0 0.78862 -0.78862 0 22.6 22.78)" d="M-2.5599999 -6.1999998Q-5.6199999 -5.2199998 -6.1999998 -2.5599999"/>
+<path fill="none" stroke="#122447" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0 0.78862 -0.78862 0 22.6 22.78)" d="M-2.5599999 -6.1999998Q-5.6199999 -5.2199998 -6.1999998 -2.5599999"/>
+<defs>
+<linearGradient id="Frost-Pure-ArrowPrecision-6-22" gradientUnits="userSpaceOnUse" x1="-7" y1="-7" x2="7" y2="7">
+<stop offset="0" stop-color="#FCFDFF"/>
+<stop offset="0.33333334" stop-color="#7EF2FF"/>
+<stop offset="0.66666669" stop-color="#FCFDFF"/>
+<stop offset="1" stop-color="#2EC8FF"/>
+</linearGradient>
+</defs>
+<path fill="none" stroke="url(#Frost-Pure-ArrowPrecision-6-22)" stroke-width="1.16" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0 0.78862 -0.78862 0 22.6 22.78)" d="M-2.5599999 -6.1999998Q-5.6199999 -5.2199998 -6.1999998 -2.5599999"/>
+<path fill="none" stroke="#F5FCFF" stroke-width="4.3400002" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.95686275" transform="matrix(0 0.78862 -0.78862 0 22.6 22.78)" d="M0 -8.3500004L0 -2.21"/>
+<path fill="none" stroke="#122447" stroke-width="3.1800001" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0 0.78862 -0.78862 0 22.6 22.78)" d="M0 -8.3500004L0 -2.21"/>
+<defs>
+<linearGradient id="Frost-Pure-ArrowPrecision-6-23" gradientUnits="userSpaceOnUse" x1="-7" y1="-7" x2="7" y2="7">
+<stop offset="0" stop-color="#FCFDFF"/>
+<stop offset="0.33333334" stop-color="#7EF2FF"/>
+<stop offset="0.66666669" stop-color="#FCFDFF"/>
+<stop offset="1" stop-color="#2EC8FF"/>
+</linearGradient>
+</defs>
+<path fill="none" stroke="url(#Frost-Pure-ArrowPrecision-6-23)" stroke-width="1.42" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0 0.78862 -0.78862 0 22.6 22.78)" d="M0 -8.3500004L0 -2.21"/>
+<path fill="none" stroke="#73D9FC" stroke-width="1.04" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0 0.78862 -0.78862 0 22.6 22.78)" d="M0 -7.96L0 -4.5100002"/>
+<path fill="none" stroke="#F5FCFF" stroke-width="3.96" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.95686275" transform="matrix(-0.78862 0 0 -0.78862 22.6 22.78)" d="M-2.5599999 -6.1999998Q-5.6199999 -5.2199998 -6.1999998 -2.5599999"/>
+<path fill="none" stroke="#122447" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" transform="matrix(-0.78862 0 0 -0.78862 22.6 22.78)" d="M-2.5599999 -6.1999998Q-5.6199999 -5.2199998 -6.1999998 -2.5599999"/>
+<defs>
+<linearGradient id="Frost-Pure-ArrowPrecision-6-24" gradientUnits="userSpaceOnUse" x1="-7" y1="-7" x2="7" y2="7">
+<stop offset="0" stop-color="#FCFDFF"/>
+<stop offset="0.33333334" stop-color="#7EF2FF"/>
+<stop offset="0.66666669" stop-color="#FCFDFF"/>
+<stop offset="1" stop-color="#2EC8FF"/>
+</linearGradient>
+</defs>
+<path fill="none" stroke="url(#Frost-Pure-ArrowPrecision-6-24)" stroke-width="1.16" stroke-linecap="round" stroke-linejoin="round" transform="matrix(-0.78862 0 0 -0.78862 22.6 22.78)" d="M-2.5599999 -6.1999998Q-5.6199999 -5.2199998 -6.1999998 -2.5599999"/>
+<path fill="none" stroke="#F5FCFF" stroke-width="4.3400002" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.95686275" transform="matrix(-0.78862 0 0 -0.78862 22.6 22.78)" d="M0 -8.3500004L0 -2.21"/>
+<path fill="none" stroke="#122447" stroke-width="3.1800001" stroke-linecap="round" stroke-linejoin="round" transform="matrix(-0.78862 0 0 -0.78862 22.6 22.78)" d="M0 -8.3500004L0 -2.21"/>
+<defs>
+<linearGradient id="Frost-Pure-ArrowPrecision-6-25" gradientUnits="userSpaceOnUse" x1="-7" y1="-7" x2="7" y2="7">
+<stop offset="0" stop-color="#FCFDFF"/>
+<stop offset="0.33333334" stop-color="#7EF2FF"/>
+<stop offset="0.66666669" stop-color="#FCFDFF"/>
+<stop offset="1" stop-color="#2EC8FF"/>
+</linearGradient>
+</defs>
+<path fill="none" stroke="url(#Frost-Pure-ArrowPrecision-6-25)" stroke-width="1.42" stroke-linecap="round" stroke-linejoin="round" transform="matrix(-0.78862 0 0 -0.78862 22.6 22.78)" d="M0 -8.3500004L0 -2.21"/>
+<path fill="none" stroke="#2EC8FF" stroke-width="1.04" stroke-linecap="round" stroke-linejoin="round" transform="matrix(-0.78862 0 0 -0.78862 22.6 22.78)" d="M0 -7.96L0 -4.5100002"/>
+<path fill="none" stroke="#F5FCFF" stroke-width="3.96" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.95686275" transform="matrix(0 -0.78862 0.78862 0 22.6 22.78)" d="M-2.5599999 -6.1999998Q-5.6199999 -5.2199998 -6.1999998 -2.5599999"/>
+<path fill="none" stroke="#122447" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0 -0.78862 0.78862 0 22.6 22.78)" d="M-2.5599999 -6.1999998Q-5.6199999 -5.2199998 -6.1999998 -2.5599999"/>
+<defs>
+<linearGradient id="Frost-Pure-ArrowPrecision-6-26" gradientUnits="userSpaceOnUse" x1="-7" y1="-7" x2="7" y2="7">
+<stop offset="0" stop-color="#FCFDFF"/>
+<stop offset="0.33333334" stop-color="#7EF2FF"/>
+<stop offset="0.66666669" stop-color="#FCFDFF"/>
+<stop offset="1" stop-color="#2EC8FF"/>
+</linearGradient>
+</defs>
+<path fill="none" stroke="url(#Frost-Pure-ArrowPrecision-6-26)" stroke-width="1.16" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0 -0.78862 0.78862 0 22.6 22.78)" d="M-2.5599999 -6.1999998Q-5.6199999 -5.2199998 -6.1999998 -2.5599999"/>
+<path fill="none" stroke="#F5FCFF" stroke-width="4.3400002" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.95686275" transform="matrix(0 -0.78862 0.78862 0 22.6 22.78)" d="M0 -8.3500004L0 -2.21"/>
+<path fill="none" stroke="#122447" stroke-width="3.1800001" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0 -0.78862 0.78862 0 22.6 22.78)" d="M0 -8.3500004L0 -2.21"/>
+<defs>
+<linearGradient id="Frost-Pure-ArrowPrecision-6-27" gradientUnits="userSpaceOnUse" x1="-7" y1="-7" x2="7" y2="7">
+<stop offset="0" stop-color="#FCFDFF"/>
+<stop offset="0.33333334" stop-color="#7EF2FF"/>
+<stop offset="0.66666669" stop-color="#FCFDFF"/>
+<stop offset="1" stop-color="#2EC8FF"/>
+</linearGradient>
+</defs>
+<path fill="none" stroke="url(#Frost-Pure-ArrowPrecision-6-27)" stroke-width="1.42" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0 -0.78862 0.78862 0 22.6 22.78)" d="M0 -8.3500004L0 -2.21"/>
+<path fill="none" stroke="#B5EAFA" stroke-width="1.04" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0 -0.78862 0.78862 0 22.6 22.78)" d="M0 -7.96L0 -4.5100002"/>
+</svg>
