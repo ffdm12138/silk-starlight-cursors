@@ -1,5 +1,6 @@
 'use strict';
-const {Atelier,shape,lozenge,TAU,cos,clamp,tone,fade,circle,starPath}=require('./optics.cjs');
+const {Atelier,shape,TAU,cos,tone,fade,circle}=require('./optics.cjs');
+const {dragonLoop}=require('./dragon.cjs');
 class Glyphs extends Atelier{
  // All radial tools are drawn in opposed pairs so the optical centre remains still.
  resize(x,y,angle=0,four=false,scale=1){
@@ -96,32 +97,18 @@ class Glyphs extends Atelier{
   })
  }
  busy(x,y,sc=1,mini=false){
-  const p=this.p,t=this.t,m=this.wave;
+  if(!this.p.lily)return dragonLoop(this,x,y,sc,mini);
+  const p=this.p,t=this.t;
   this.at(x,y,0,sc,()=>{
    const omega=TAU*t;
-   if(!p.lily){
-    this.at(0,0,omega,1,()=>this.repeat(2,()=>{
-     const q=shape('M -11.96 1.81 C -13.61 -4.62 -9.71 -12.65 -.81 -12.69 C 3.02 -12.73 6.57 -10.5 8.6 -7.19 C 4.11 -9.37 -2.89 -9.28 -6.42 -4.41 Q -8.84 -1.04 -8.36 2.93 L -11.96 1.81 Z');
-     this.rim(q,this.grad(-10,0,4,-12,p.edge,p.accent,p.ice,p.ivory),mini?2.16:1.47,mini?.88:.56);
-     this.clip(q,()=>{
-      this.fill('M -11.72 1.6 Q -12.89 -6.21 -6.08 -10.22 C -9.8 -6.29 -9.17 1.7 -8.5 2.64 Z',this.grad(-10,-9,-9,2,p.ice,p.bright,p.blue));
-      this.line('M -10.2 -.91 Q -8.71 -14.35 4.54 -9.93',fade(p.pearl,.91),1.12);
-      this.glass(q,-12.8,2.5,.78,.2)
-     });
-     this.line(q,p.ink,mini?1.85:1.23);
-     this.at(-9.97,1.79,.26,1,()=>this.fill(lozenge(1.15,1.38,.04),p.metal));
-     if(!mini)this.glint(-6.55,-8.99,1.2+.87*m,.85)
-    }));
-   }else{
-    this.at(0,0,omega,1,()=>this.repeat(6,i=>{
-     const q=shape('M 0 -13.03 C 4.22 -10.61 4.41 -6.72 0 -4.14 C -4.41 -6.72 -4.22 -10.61 0 -13.03 Z');
-     const lit=cos(t+i/3);
-     this.rim(q,this.grad(0,-13,0,-4,p.ivory,tone(p.ice,p.bright,lit),p.blue),mini?1.95:1.27,mini?.62:.46);
-     this.fill('M 0 -11.68 Q 4.41 -8.25 0 -5.03 Z',this.grad(0,-11.89,0,-4.96,p.pearl,p.accent,p.blue));
-     this.fill([[0,-11.49],[.63,-8.37],[0,-6],[-.63,-8.37]],fade(p.ivory,.68+.31*lit));
-     if(!mini)this.glint(0,-9.35,1.38*lit,.86)
-    }));
-   }
+   this.at(0,0,omega,1,()=>this.repeat(6,i=>{
+    const q=shape('M 0 -13.03 C 4.22 -10.61 4.41 -6.72 0 -4.14 C -4.41 -6.72 -4.22 -10.61 0 -13.03 Z');
+    const lit=cos(t+i/3);
+    this.rim(q,this.grad(0,-13,0,-4,p.ivory,tone(p.ice,p.bright,lit),p.blue),mini?1.95:1.27,mini?.62:.46);
+    this.fill('M 0 -11.68 Q 4.41 -8.25 0 -5.03 Z',this.grad(0,-11.89,0,-4.96,p.pearl,p.accent,p.blue));
+    this.fill([[0,-11.49],[.63,-8.37],[0,-6],[-.63,-8.37]],fade(p.ivory,.68+.31*lit));
+    if(!mini)this.glint(0,-9.35,1.38*lit,.86)
+   }));
    this.jewel(0,0,mini?4.5:3.87,0,'diamond')
   })
  }

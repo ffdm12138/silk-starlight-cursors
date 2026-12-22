@@ -9,18 +9,30 @@
 
 五套 Windows 指针，三种配色，两种点击方式。喜欢把星芒对准目标，可以先试 **01 翠星**。习惯用箭尖点选，可以先试 **08 霜羽**。每套含 17 个系统状态和 2 枚放大镜，动画每轮 120 帧，时长 2 秒。
 
+**衔尾龙**在「忙碌」和「后台运行」时出现。01 翠星和 02 青珀翼用青龙，08 霜羽用蓝龙。龙衔着自己的尾尖，绕方形宝石顺时针转动，宝石始终朝上。04 绮星和 05 琉璃花信保留花瓣动画。
+
+<details>
+<summary>对比青龙和蓝龙的两种动画</summary>
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="docs/dragons.png">
+  <img src="docs/dragons.webp" alt="青龙与蓝龙围绕方形宝石旋转。每组左侧为忙碌，右侧为带箭头的后台运行。" width="100%">
+</picture>
+
+</details>
+
 ## 选择尺寸
 
 [32 px](https://github.com/ffdm12138/silk-starlight-cursors/releases/latest/download/Silk-Starlight-32px.zip) · [40 px](https://github.com/ffdm12138/silk-starlight-cursors/releases/latest/download/Silk-Starlight-40px.zip) · **[48 px（默认）](https://github.com/ffdm12138/silk-starlight-cursors/releases/latest/download/Silk-Starlight-48px.zip)** · [60 px](https://github.com/ffdm12138/silk-starlight-cursors/releases/latest/download/Silk-Starlight-60px.zip) · [64 px](https://github.com/ffdm12138/silk-starlight-cursors/releases/latest/download/Silk-Starlight-64px.zip) · [72 px](https://github.com/ffdm12138/silk-starlight-cursors/releases/latest/download/Silk-Starlight-72px.zip) · [96 px](https://github.com/ffdm12138/silk-starlight-cursors/releases/latest/download/Silk-Starlight-96px.zip)
 
 每个 ZIP 都有五套主题、动态 `.ani` 和静态 `.cur`。每档从矢量路径单独绘制，按该尺寸计算点击位置。第一次使用建议选 48 px。Windows 的显示缩放、辅助功能和应用自带的指针仍可能影响实际大小。
 
-想先比较尺寸，可以下载 [离线试用页](https://github.com/ffdm12138/silk-starlight-cursors/releases/latest/download/Silk-Starlight-Preview.html)（约 63 MiB），用 Edge 或 Chrome 打开。切换尺寸后把鼠标移到右侧，点击圆心测试落点。点击左侧大图，能同时查看七档动画在深浅底色上的原始帧。试用页不修改系统设置。
+想先比较尺寸，可以下载 [离线试用页](https://github.com/ffdm12138/silk-starlight-cursors/releases/latest/download/Silk-Starlight-Preview.html)（约 71.5 MiB），用 Edge 或 Chrome 打开。切换尺寸后把鼠标移到右侧，点击圆心测试落点。点击左侧大图，能同时查看七档动画在深浅底色上的原始帧。试用页不修改系统设置。
 
 ## 安装和恢复
 
 1. 完整解压选好的 ZIP，双击 `Apply-or-Restore.cmd`。
-2. 输入下表中的编号并回车。比如输入 `8` 应用霜羽动画，输入 `S8` 应用霜羽静态版。
+2. 输入下表中的编号并回车。比如输入 `2` 应用青珀翼动画，输入 `S2` 应用青珀翼静态版。
 3. 以后可重新运行同一入口，输入 `C` 只检查文件，输入 `R` 恢复首次应用前备份的指针和尺寸。
 
 | 主题 | 动画 | 静态 | 常规指针的点击位置 | 图稿 |

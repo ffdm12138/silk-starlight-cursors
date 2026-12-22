@@ -1,6 +1,6 @@
 'use strict';
 const {Center}=require('./center.cjs');
-const {Firefly,shape,circle,lozenge,tone,cos,fade,starPath,TAU,bladeAngle}=require('./optics.cjs');
+const {Firefly,shape,circle,lozenge,tone,cos,fade,starPath,bladeAngle}=require('./optics.cjs');
 const Ice={
  ...Firefly,iceMode:true,ink:'#122447',deep:'#173b73',edge:'#2154a5',blue:'#2679d5',
  accent:'#29c7ff',bright:'#73f3ff',ice:'#b9eaff',pearl:'#fcfdff',frost:'#edf8ff',ivory:'#fffcf7',
@@ -49,25 +49,6 @@ class Frost extends Center{
    this.at(0,18.69,0,1/span,()=>this.clasp(0,0,mini?2.83:2.29),1);
    if(!mini)this.pair(()=>{let k=cos(t-.34);this.glint(4.27+5.54*k,17.73-1.74*k,.82+.78*cos(t-.1),.97)})
   },sc)
- }
- // Four glass wings turn round a stationary centre. Opposite pairs share a phase.
- busy(x,y,sc=1,mini=false){
-  const p=this.p,t=this.t;
-  this.at(x,y,0,sc,()=>{
-   this.at(0,0,TAU*t-Math.PI/4,1,()=>{
-    this.repeat(4,i=>{
-     let m=cos(t+(i%2)*.5),q=shape('M -2.24 -3.4 L -4.56 -8.24 L -.66 -12.63 L 3.87 -8.06 L 2.04 -4.38 L .01 -2.09 Z');
-     this.rim(q,this.grad(0,-12.66,0,-3,p.pearl,tone(p.ice,p.accent,m),p.edge),mini?1.97:1.4,mini?.79:.57);
-     this.fill([[-.6,-11.64],[3.15,-7.91],[.27,-3.34]],this.grad(0,-11,2,-4,p.frost,p.accent,p.edge));
-     this.fill([[-.6,-11.57],[-3.81,-8.08],[-.05,-6.6]],tone(p.pearl,p.bright,m));
-     this.line('M-.6 -11.35 L.21 -3.65',p.rim,mini?.98:.73);
-     this.line('M-3.49 -7.95 L-.08 -6.55 L2.82 -7.89',fade(p.pearl,.80),.5);
-     if(!mini){this.glint(-.32,-7.14-2.8*m,.63+1.2*m,.94)}
-    });
-   });
-   this.jewel(0,0,mini?3.62:3.18,Math.PI/4,'square');
-   this.fill(lozenge(1.06,1.58,.02),tone('#ffe6a5',p.pearl,this.wave))
-  })
  }
  resize(x,y,angle=0,four=false,scale=1){
   const p=this.p,t=this.t,m=this.wave;

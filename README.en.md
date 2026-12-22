@@ -9,17 +9,29 @@
 
 Use the centre of a star or the tip of a faceted arrow to point and click. Each theme includes 17 Windows cursor roles, two additional magnifiers, 120-frame loops lasting two seconds and a complete static set.
 
+**Coiled dragons** mark the Busy and Working in Background states. The jade dragon in 01 and 02 and the blue dragon in 08 each clasp their tail and circle a stationary square gem clockwise. Themes 04 and 05 keep their petal animations.
+
+<details>
+<summary>Compare the jade and blue dragons in both states</summary>
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="docs/dragons.png">
+  <img src="docs/dragons.webp" alt="Jade and blue dragons circling square gems. Each pair shows Busy on the left and Working in Background with an arrow on the right." width="100%">
+</picture>
+
+</details>
+
 ## Pick a size
 
 [32 px](https://github.com/ffdm12138/silk-starlight-cursors/releases/latest/download/Silk-Starlight-32px.zip) · [40 px](https://github.com/ffdm12138/silk-starlight-cursors/releases/latest/download/Silk-Starlight-40px.zip) · **[48 px (default)](https://github.com/ffdm12138/silk-starlight-cursors/releases/latest/download/Silk-Starlight-48px.zip)** · [60 px](https://github.com/ffdm12138/silk-starlight-cursors/releases/latest/download/Silk-Starlight-60px.zip) · [64 px](https://github.com/ffdm12138/silk-starlight-cursors/releases/latest/download/Silk-Starlight-64px.zip) · [72 px](https://github.com/ffdm12138/silk-starlight-cursors/releases/latest/download/Silk-Starlight-72px.zip) · [96 px](https://github.com/ffdm12138/silk-starlight-cursors/releases/latest/download/Silk-Starlight-96px.zip)
 
 Every ZIP contains all five themes at one size. Each size is rendered separately from vector geometry with its own hotspots. Display scaling, accessibility settings and app-specific cursors can affect the final size.
 
-To compare before installing, open the [offline preview](https://github.com/ffdm12138/silk-starlight-cursors/releases/latest/download/Silk-Starlight-Preview.html) (about 63 MiB) in Edge or Chrome. Choose a theme, move over the test area and click a target. Select the large illustration to compare actual frames on dark and light backgrounds. The preview runs locally and makes no system changes.
+To compare before installing, open the [offline preview](https://github.com/ffdm12138/silk-starlight-cursors/releases/latest/download/Silk-Starlight-Preview.html) (about 71.5 MiB) in Edge or Chrome. Choose a theme, move over the test area and click a target. Select the large illustration to compare actual frames on dark and light backgrounds. The preview runs locally and makes no system changes.
 
 ## Install or restore
 
-Extract the entire ZIP. Run `Apply-or-Restore.cmd`, type one of the commands below and press Enter. For example, `8` selects animated Frost and `S8` selects static Frost. The menu is in Chinese. The commands work in any display language.
+Extract the entire ZIP. Run `Apply-or-Restore.cmd`, type one of the commands below and press Enter. For example, `2` selects the animated jade arrow and `S2` selects its static version. The menu is in Chinese. The commands work in any display language.
 
 | Theme | Animated | Static | Normal pointer | Artwork |
 | --- | --- | --- | --- | --- |

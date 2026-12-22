@@ -136,6 +136,13 @@ def main():
         for side,bg in enumerate((24,240)):
          assert render(s,h,i,bg)==pair[side],(fn,i,bg)
          counts['animated']+=1
+       # A rotating outline uses a different mask on every frame. Hold
+       # the same handle through two more loops, including both wraps.
+       if role in ('Wait','AppStarting'):
+        for i in range(120,360):
+         j=i%120;side=(i//120)%2
+         assert render(s,h,j,(24,240)[side])==refs[role][j][side],(fn,i)
+         counts['spinner_hold']+=1
       if role not in DRAG:del refs[role]
      # Exercise long holds across frame wrap, then alternate handles as
      # a drag crosses edges and corners. Compare every draw against its CUR.

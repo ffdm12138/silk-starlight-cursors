@@ -44,6 +44,9 @@ function regular(a,r){
  }
 }
 function sym(theme,r){
+ // A single dragon has a head and a tail. Averaging opposite pixels would
+ // give it two heads and erase the outline of the horns during rotation.
+ if(!theme.startsWith('Cyrene')&&(r==='Wait'||r==='AppStarting'))return null;
  if(zoomRoles.includes(r))return null;
  if(theme.endsWith('Center'))return 'turn';
  if(theme.endsWith('Portrait')&&framed.includes(r))return null;

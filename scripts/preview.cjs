@@ -52,7 +52,7 @@ async function sprites(items){
 }
 function renderer(sheets){
  const local=Object.keys(sheets).length>0;
- const modules=['optics','glyphs','tools','center','frost','magnifier'];
+ const modules=['optics','dragon','glyphs','tools','center','frost','magnifier'];
  if(local)modules.push('eyelids','rose-eyes','portraits');
  let code=[...modules,'collection'].map(canvasCode).join('\n').split('class Painter')[0];
  code=code.replace(/^const (themes|names|labels)=.*$/gm,'');

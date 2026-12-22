@@ -32,7 +32,10 @@ async function main(){
    pad.addEventListener('lostpointercapture',()=>stats.lost++);
   });
   const box=await page.locator('#pad').boundingBox();
+  const dragonThemes=['Firefly-Center','Firefly-Pure','Frost-Pure'];
+  if(local)dragonThemes.push('Firefly-Portrait','Frost-Portrait');
   const cycles=[
+   ...dragonThemes.flatMap(theme=>['Wait','AppStarting'].map(role=>[theme,role,2200])),
    ['Frost-Pure','SizeNWSE',6200],['Frost-Pure','SizeWE',2200],['Frost-Pure','Arrow',2200],
    ['Frost-Pure','Hand',2200],[local?'Frost-Portrait':'Firefly-Center','ZoomIn',2200],[local?'Cyrene-Portrait':'Cyrene-Pure','ZoomOut',2200],
   ];

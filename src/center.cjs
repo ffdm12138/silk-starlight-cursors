@@ -1,12 +1,14 @@
 'use strict';
-const {shape,lozenge,TAU,cos,clamp,tone,fade,circle,starPath}=require('./optics.cjs');
+const {shape,TAU,cos,tone,circle}=require('./optics.cjs');
 const {Tools}=require('./tools.cjs');
+const {dragonLoop}=require('./dragon.cjs');
 class Center extends Tools{
  centerRole(r){
   const p=this.p,t=this.t,m=this.wave;
   switch(r){
    case 'Arrow':this.star(16,16,1,1);return;
    case 'AppStarting':
+    if(!p.lily)return dragonLoop(this,16,16,1,false,true);
     this.at(16,16,TAU*t,1,()=>this.repeat(2,()=>{
      const arc=shape('M -12.49 -1.7 C -11.95 -10.13 -3.16 -15.99 6.20 -11.5 C .44 -12.48 -7.52 -9.24 -8.16 -2.85 L -10.8 .38 Z');
      this.rim(arc,this.grad(-12,0,0,-12,p.accent,p.bright,p.pearl),1.33,.56);
